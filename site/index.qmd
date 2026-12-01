@@ -1,5 +1,6 @@
 ---
 title: "DATABASE NAME"
+page-layout: full
 ---
 
 ```{r}
@@ -11,7 +12,7 @@ release_url <- sprintf("https://github.com/%s/releases/latest/download", repo)
 fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
 stat_block <- function(value, label) {
   sprintf(
-    '<div style="text-align:center; margin:0 2rem 1rem;"><div style="font-size:4rem; font-weight:700; line-height:1.1;">%s</div><div style="font-size:1.5rem;">%s</div></div>',
+    '<div style="text-align:center; margin:0 2rem 1rem;"><div style="font-size:4rem; font-weight:700; line-height:1.1;">%s</div><div style="font-size:1.25rem;">%s</div></div>',
     value, label
   )
 }
