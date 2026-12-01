@@ -2,6 +2,10 @@
 title: "How to utilize"
 ---
 
+The ITC Database serves as a centralized repository for data pertaining to choices and response times derived from intertemporal choice studies, implementing a standardized formatting approach.
+
+
+
 ## Downloading the data
 
 The aggregated database is available on the [main page](index.qmd) as an RData file (recommended) and as a CSV file with one row per trial. The CSV file is large, so loading it takes a while.
@@ -16,8 +20,7 @@ The aggregated files can be rebuilt from the individual study folders. To do so,
 
 ## Codebook
 
-For a codebook, please refer to our [data descriptor][1]: Pongratz & Schoemann (2025). The ITC database: A large-scale compilation of choice-rt data in intertemporal choice. OSF Preprint. DOI: [10.31219/osf.io/nezgk_v1][2]
+For a codebook, please refer to our [data descriptor][1]: Pongratz, H., Schoemann, M. A large-scale dataset of choice and response-time data in intertemporal choice. *Sci Data* **13**, 323 (2026). https://doi.org/10.1038/s41597-026-06947-4
 
 
-  [1]: https://osf.io/3wsae/
-  [2]: https://doi.org/10.31219/osf.io/nezgk_v1
+  [1]: https://www.nature.com/articles/s41597-026-06947-4

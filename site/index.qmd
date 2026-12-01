@@ -1,5 +1,5 @@
 ---
-title: "DATABASE NAME"
+title: "ITC Database"
 page-layout: full
 ---
 
@@ -19,10 +19,30 @@ stat_block <- function(value, label) {
 ```
 
 
-UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
-UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
-UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
-UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
+<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - -->
+<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - -->
+<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - -->
+<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION -->
+
+
+```{r}
+#| results: asis
+cat(sprintf(
+  '<p>Version %s &middot; updated %s</p>',
+  version, format(Sys.Date(), "%d %B %Y")
+))
+```
+
+### Welcome to our ITC Database!
+The ITC Database serves as a centralized repository for data pertaining to choices and response times derived from intertemporal choice studies, implementing a standardized formatting approach.
+
+The ITC Database is distributed under the CC-BY-SA (Creative Commons Attribution-ShareAlike 4.0 International) license. Therefore, when utilizing any data from the database, it is essential to cite the release  (DOI:) along with the paper that describes the database.
+
+Pongratz & Schoemann (2026). A large-scale dataset of choice and response-time data in intertemporal choice. Scientific Data. DOI: 10.1038/s41597-026-06947-4
+
+Additionally, it is advisable to reference the specific publications from which the data originated, which can be found in the README files. Preregistration of future secondary analyses is strongly recommended. Preregistration templates for these analyses can be accessed at osf.io/x4gzt. 
+
+For more information on how to utilize or contribute to the database, please refer to the corresponding pages.
 
 ```{r}
 #| results: asis
@@ -38,12 +58,9 @@ cat('</div>')
 
 ![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
 
+
+
 ```{r}
-#| results: asis
-cat(sprintf(
-  '<p>Version %s &middot; updated %s</p>',
-  version, format(Sys.Date(), "%d %B %Y")
-))
 cat(sprintf(
   '<p>
 <a class="btn btn-primary btn-lg me-2 mb-2" href="%s/all_data.csv">Download CSV</a>
@@ -54,8 +71,4 @@ cat(sprintf(
 ))
 ```
 
-## How to cite
 
-Please cite the database as: AUTHORS (YEAR). DATABASE NAME [Data set]. Zenodo. [https://doi.org/`r concept_doi`](https://doi.org/`r concept_doi`)
-
-This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`), which should be cited when the exact version matters.
