@@ -1,0 +1,24 @@
+Package: databasebuild
+Title: Build Environment for the Database
+Version: 0.0.1
+Description: Lists the R packages needed to combine the data and build the overview page.
+License: MIT
+Encoding: UTF-8
+Imports:
+    plyr,
+    dplyr,
+    readxl,
+    stringr,
+    sf,
+    rnaturalearth,
+    rnaturalearthdata,
+    ggplot2,
+    countrycode,
+    here,
+    ggpubr,
+    cowplot,
+    RColorBrewer,
+    scales,
+    ragg,
+    knitr,
+    rmarkdown

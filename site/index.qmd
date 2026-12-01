@@ -1,0 +1,65 @@
+---
+title: "DATABASE NAME"
+format:
+  html:
+    theme: cosmo
+    toc: false
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+stats <- readRDS("stats.rds")
+repo <- Sys.getenv("GITHUB_REPOSITORY", "hannahpongratz/ITC-database")
+version <- Sys.getenv("DB_VERSION", "unreleased")
+concept_doi <- "10.5281/zenodo.XXXXXXX"
+release_url <- sprintf("https://github.com/%s/releases/latest/download", repo)
+fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
+```
+
+Short description of the database goes here.
+
+```{r}
+#| results: asis
+cat(sprintf(
+  '<p><strong>Version %s</strong> &middot; %s studies &middot; %s participants &middot; %s trials &middot; updated %s</p>',
+  version, fmt(stats$n_studies), fmt(stats$n_participants), fmt(stats$n_trials),
+  format(Sys.Date(), "%d %B %Y")
+))
+cat(sprintf(
+  '<p>
+<a class="btn btn-primary btn-lg me-2 mb-2" href="%s/all_data.csv">Download CSV</a>
+<a class="btn btn-primary btn-lg me-2 mb-2" href="%s/all_data.RData">Download RData</a>
+<a class="btn btn-outline-secondary btn-lg mb-2" href="https://github.com/%s/tree/main/data">Individual studies on GitHub</a>
+</p>',
+  release_url, release_url, repo
+))
+```
+
+## Overview
+
+![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
+
+## How to use
+
+The database combines the data of all included studies in one table with one row per trial. The aggregated data are available as an RData file (recommended) and as a CSV file. The CSV file is large (several hundred MB), so loading it can take a while.
+
+```r
+load("all_data.RData")
+```
+
+Every study is also available individually in the `data` folder on GitHub, as a CSV file with the trial data and a text file with the meta-data. The script `scripts/combine_all.R` rebuilds the aggregated files from these individual files. Every release has a version number, which should be reported when the data are used.
+
+Descriptions of all variables go here.
+
+## How to contribute
+
+New studies are welcome. To contribute, fork the repository, add a folder for your study to the `data` folder containing the data file (`data_<foldername>.csv`) and a text file with the meta-data, add the study's row to `data/data_readme.xlsx`, and open a pull request. Every submission is checked by the maintainers before it is merged. Once a study is accepted, the aggregated files, this overview and a new version of the database are created automatically. Questions can be sent to EMAIL ADDRESS.
+
+## How to cite
+
+Please cite the database as: Hannah Pongratz & Martin Schomeann (2026). ITC Database. Zenodo. [https://doi.org/`r concept_doi`](https://doi.org/`r concept_doi`)
+
+This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`), which should be cited when the exact version matters.

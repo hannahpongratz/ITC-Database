@@ -1,1 +1,12 @@
 data/all_data.csv
+data/all_data.RData
+SHA256SUMS.txt
+site/overview.png
+site/stats.rds
+site/_site/
+site/.quarto/
+site/*_files/
+.Rproj.user/
+.Rhistory
+.RData
+.Rapp.history
