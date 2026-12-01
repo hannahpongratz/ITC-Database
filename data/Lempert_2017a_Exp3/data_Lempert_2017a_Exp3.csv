@@ -1,0 +1,4201 @@
+"Subj_idx","SS_value","SS_time","LL_value","LL_time","Choice","RT","Additional_Interventions","Trial_idx"
+301,10,0,32,180,1,1.335,NA,NA
+301,10,0,32,7,1,1.125,NA,NA
+301,10,0,11,180,0,1.205,NA,NA
+301,10,0,40,4,1,1.242,NA,NA
+301,10,0,15,4,1,1.135,NA,NA
+301,10,0,35,7,1,1.016,NA,NA
+301,10,0,35,60,1,0.957,NA,NA
+301,10,0,20,30,1,1.19,NA,NA
+301,10,0,15,30,1,1.464,NA,NA
+301,10,0,15,100,0,1.347,NA,NA
+301,10,0,40,7,1,1.198,NA,NA
+301,10,0,28,100,0,1.382,NA,NA
+301,10,0,28,60,1,1.967,NA,NA
+301,10,0,28,180,0,1.373,NA,NA
+301,10,0,18,30,1,1.126,NA,NA
+301,10,0,35,4,1,1.31,NA,NA
+301,10,0,25,4,1,1.456,NA,NA
+301,10,0,15,7,1,1.104,NA,NA
+301,10,0,22,60,1,3.374,NA,NA
+301,10,0,25,30,1,1.715,NA,NA
+301,10,0,20,4,1,1.313,NA,NA
+301,10,0,18,100,0,1.468,NA,NA
+301,10,0,20,7,1,0.963,NA,NA
+301,10,0,22,4,1,1.125,NA,NA
+301,10,0,22,180,1,3.081,NA,NA
+301,10,0,11,30,0,2.602,NA,NA
+301,10,0,11,100,0,0.898,NA,NA
+301,10,0,22,30,1,1.886,NA,NA
+301,10,0,40,30,1,1.025,NA,NA
+301,10,0,25,7,1,1.271,NA,NA
+301,10,0,35,180,1,1.054,NA,NA
+301,10,0,25,180,1,1.493,NA,NA
+301,10,0,20,100,0,1.751,NA,NA
+301,10,0,25,7,1,0.961,NA,NA
+301,10,0,20,180,0,1.959,NA,NA
+301,10,0,35,7,1,2.616,NA,NA
+301,10,0,40,60,1,1.527,NA,NA
+301,10,0,11,30,0,2.279,NA,NA
+301,10,0,32,30,1,1.791,NA,NA
+301,10,0,18,4,1,1.237,NA,NA
+301,10,0,15,4,1,1.895,NA,NA
+301,10,0,35,4,1,1.108,NA,NA
+301,10,0,40,7,1,1.329,NA,NA
+301,10,0,15,7,1,1.965,NA,NA
+301,10,0,25,4,1,0.921,NA,NA
+301,10,0,32,4,1,1.531,NA,NA
+301,10,0,15,100,0,1.178,NA,NA
+301,10,0,20,60,1,1.83,NA,NA
+301,10,0,15,60,0,1.451,NA,NA
+301,10,0,28,30,1,1.498,NA,NA
+301,10,0,20,7,1,1.01,NA,NA
+301,10,0,28,60,0,1.26,NA,NA
+301,10,0,22,7,1,1.766,NA,NA
+301,10,0,18,30,1,2.643,NA,NA
+301,10,0,32,7,1,2.06,NA,NA
+301,10,0,11,100,0,1.875,NA,NA
+301,10,0,22,60,0,2.061,NA,NA
+301,10,0,25,100,0,1.373,NA,NA
+301,10,0,28,7,1,1.807,NA,NA
+301,10,0,11,7,1,1.664,NA,NA
+301,10,0,22,7,1,3.242,"Positive non-mnemonic imagery",NA
+301,10,0,32,30,1,3.014,"Positive non-mnemonic imagery",NA
+301,10,0,28,7,1,1.845,"Positive non-mnemonic imagery",NA
+301,10,0,15,180,0,1.302,"Positive non-mnemonic imagery",NA
+301,10,0,35,30,1,1.787,"Positive non-mnemonic imagery",NA
+301,10,0,28,4,1,1.204,"Positive non-mnemonic imagery",NA
+301,10,0,40,180,0,4.033,"Positive non-mnemonic imagery",NA
+301,10,0,22,100,0,1.608,"Positive non-mnemonic imagery",NA
+301,10,0,25,100,0,1.439,"Positive non-mnemonic imagery",NA
+301,10,0,20,100,0,1.844,"Positive non-mnemonic imagery",NA
+301,10,0,40,100,1,2.185,"Positive non-mnemonic imagery",NA
+301,10,0,32,100,0,1.808,"Positive non-mnemonic imagery",NA
+301,10,0,32,60,1,2.111,"Positive non-mnemonic imagery",NA
+301,10,0,35,100,0,1.384,"Positive non-mnemonic imagery",NA
+301,10,0,18,60,0,1.336,"Positive non-mnemonic imagery",NA
+301,10,0,25,180,0,1.227,"Positive non-mnemonic imagery",NA
+301,10,0,11,7,1,1.424,"Positive non-mnemonic imagery",NA
+301,10,0,18,7,1,1.358,"Positive non-mnemonic imagery",NA
+301,10,0,18,180,0,1.69,"Positive non-mnemonic imagery",NA
+301,10,0,11,4,1,2.241,"Positive non-mnemonic imagery",NA
+301,10,0,11,60,0,1.289,"Positive non-mnemonic imagery",NA
+301,10,0,15,60,0,1.302,"Positive non-mnemonic imagery",NA
+301,10,0,20,180,0,1.622,"Positive non-mnemonic imagery",NA
+301,10,0,28,30,1,1.338,"Positive non-mnemonic imagery",NA
+301,10,0,35,180,1,1.571,"Positive non-mnemonic imagery",NA
+301,10,0,25,60,1,1.162,"Positive non-mnemonic imagery",NA
+301,10,0,32,4,1,1.284,"Positive non-mnemonic imagery",NA
+301,10,0,18,4,1,1.195,"Positive non-mnemonic imagery",NA
+301,10,0,40,60,1,1.152,"Positive non-mnemonic imagery",NA
+301,10,0,20,60,0,3.314,"Positive non-mnemonic imagery",NA
+301,10,0,22,30,1,1.915,"Positive non-mnemonic imagery",NA
+301,10,0,35,60,1,1.443,"Positive non-mnemonic imagery",NA
+301,10,0,25,30,1,1.052,"Positive non-mnemonic imagery",NA
+301,10,0,11,180,0,1.062,"Positive non-mnemonic imagery",NA
+301,10,0,18,7,1,1.183,"Positive non-mnemonic imagery",NA
+301,10,0,40,4,1,1.248,"Positive non-mnemonic imagery",NA
+301,10,0,25,60,1,1.781,"Positive non-mnemonic imagery",NA
+301,10,0,35,30,1,1.098,"Positive non-mnemonic imagery",NA
+301,10,0,28,100,1,3.26,"Positive non-mnemonic imagery",NA
+301,10,0,20,4,1,1.164,"Positive non-mnemonic imagery",NA
+301,10,0,40,30,1,0.964,"Positive non-mnemonic imagery",NA
+301,10,0,20,30,1,2.342,"Positive non-mnemonic imagery",NA
+301,10,0,32,60,1,1.309,"Positive non-mnemonic imagery",NA
+301,10,0,18,180,0,1.254,"Positive non-mnemonic imagery",NA
+301,10,0,22,4,1,1.351,"Positive non-mnemonic imagery",NA
+301,10,0,15,30,1,2.817,"Positive non-mnemonic imagery",NA
+301,10,0,15,180,1,2.782,"Positive non-mnemonic imagery",NA
+301,10,0,32,100,1,3.263,"Positive non-mnemonic imagery",NA
+301,10,0,22,180,0,1.819,"Positive non-mnemonic imagery",NA
+301,10,0,18,60,0,1.119,"Positive non-mnemonic imagery",NA
+301,10,0,18,100,0,0.822,"Positive non-mnemonic imagery",NA
+301,10,0,28,4,1,1.042,"Positive non-mnemonic imagery",NA
+301,10,0,35,100,0,1.019,"Positive non-mnemonic imagery",NA
+301,10,0,40,100,1,0.968,"Positive non-mnemonic imagery",NA
+301,10,0,40,180,1,1.856,"Positive non-mnemonic imagery",NA
+301,10,0,32,180,1,1.28,"Positive non-mnemonic imagery",NA
+301,10,0,11,60,0,1.272,"Positive non-mnemonic imagery",NA
+301,10,0,22,100,0,1.458,"Positive non-mnemonic imagery",NA
+301,10,0,28,180,0,1.272,"Positive non-mnemonic imagery",NA
+301,10,0,11,4,1,1.319,"Positive non-mnemonic imagery",NA
+302,10,0,22,30,1,5.545,NA,NA
+302,10,0,18,180,1,4.528,NA,NA
+302,10,0,18,4,1,2.189,NA,NA
+302,10,0,11,30,1,4.092,NA,NA
+302,10,0,32,4,1,2.901,NA,NA
+302,10,0,40,60,1,2.972,NA,NA
+302,10,0,28,100,0,2.361,NA,NA
+302,10,0,11,180,0,5.453,NA,NA
+302,10,0,20,100,0,4.026,NA,NA
+302,10,0,25,100,1,3.364,NA,NA
+302,10,0,18,30,1,2.318,NA,NA
+302,10,0,11,7,1,2.153,NA,NA
+302,10,0,35,60,1,2.957,NA,NA
+302,10,0,28,60,1,2.592,NA,NA
+302,10,0,32,30,1,2.809,NA,NA
+302,10,0,35,180,0,2.487,NA,NA
+302,10,0,15,180,0,2.888,NA,NA
+302,10,0,40,100,0,2.326,NA,NA
+302,10,0,35,100,1,4.201,NA,NA
+302,10,0,22,7,1,1.856,NA,NA
+302,10,0,22,4,1,1.588,NA,NA
+302,10,0,11,4,0,3.28,NA,NA
+302,10,0,35,4,1,1.324,NA,NA
+302,10,0,40,4,1,2.148,NA,NA
+302,10,0,25,30,1,2.428,NA,NA
+302,10,0,11,100,0,3.376,NA,NA
+302,10,0,32,7,1,1.197,NA,NA
+302,10,0,28,7,1,1.123,NA,NA
+302,10,0,20,30,1,2.825,NA,NA
+302,10,0,20,180,0,1.999,NA,NA
+302,10,0,18,7,1,1.241,NA,NA
+302,10,0,22,7,1,1.927,NA,NA
+302,10,0,28,60,1,2.515,NA,NA
+302,10,0,20,60,0,2.802,NA,NA
+302,10,0,25,30,1,1.168,NA,NA
+302,10,0,35,4,1,1.313,NA,NA
+302,10,0,22,60,0,1.822,NA,NA
+302,10,0,35,100,0,2.297,NA,NA
+302,10,0,20,4,1,1.175,NA,NA
+302,10,0,15,7,1,1.392,NA,NA
+302,10,0,15,100,0,1.969,NA,NA
+302,10,0,28,30,1,2.306,NA,NA
+302,10,0,32,60,1,2.787,NA,NA
+302,10,0,28,100,0,1.815,NA,NA
+302,10,0,11,7,1,1.586,NA,NA
+302,10,0,35,180,0,1.374,NA,NA
+302,10,0,15,4,1,2.358,NA,NA
+302,10,0,25,100,0,2.496,NA,NA
+302,10,0,18,30,1,2.441,NA,NA
+302,10,0,25,180,0,2.762,NA,NA
+302,10,0,22,4,1,1.767,NA,NA
+302,10,0,28,180,0,1.724,NA,NA
+302,10,0,35,60,1,2.974,NA,NA
+302,10,0,18,100,0,2.792,NA,NA
+302,10,0,28,4,1,1.647,NA,NA
+302,10,0,15,30,0,1.968,NA,NA
+302,10,0,35,7,1,2.067,NA,NA
+302,10,0,18,4,1,1.397,NA,NA
+302,10,0,11,180,0,1.63,NA,NA
+302,10,0,35,30,1,1.872,NA,NA
+302,10,0,35,7,1,2.085,"Positive non-mnemonic imagery",NA
+302,10,0,28,4,1,2.664,"Positive non-mnemonic imagery",NA
+302,10,0,40,180,1,2.314,"Positive non-mnemonic imagery",NA
+302,10,0,25,180,0,1.835,"Positive non-mnemonic imagery",NA
+302,10,0,40,30,1,1.573,"Positive non-mnemonic imagery",NA
+302,10,0,15,60,0,2.789,"Positive non-mnemonic imagery",NA
+302,10,0,32,100,0,1.911,"Positive non-mnemonic imagery",NA
+302,10,0,11,60,0,1.616,"Positive non-mnemonic imagery",NA
+302,10,0,22,60,0,3.42,"Positive non-mnemonic imagery",NA
+302,10,0,25,7,1,2.38,"Positive non-mnemonic imagery",NA
+302,10,0,18,7,1,1.667,"Positive non-mnemonic imagery",NA
+302,10,0,20,4,1,1.532,"Positive non-mnemonic imagery",NA
+302,10,0,15,7,1,2.101,"Positive non-mnemonic imagery",NA
+302,10,0,15,100,0,1.636,"Positive non-mnemonic imagery",NA
+302,10,0,32,180,0,3.309,"Positive non-mnemonic imagery",NA
+302,10,0,25,60,1,2.675,"Positive non-mnemonic imagery",NA
+302,10,0,35,30,1,1.889,"Positive non-mnemonic imagery",NA
+302,10,0,32,60,0,3.549,"Positive non-mnemonic imagery",NA
+302,10,0,22,180,0,1.712,"Positive non-mnemonic imagery",NA
+302,10,0,15,30,0,3.394,"Positive non-mnemonic imagery",NA
+302,10,0,15,4,1,1.946,"Positive non-mnemonic imagery",NA
+302,10,0,22,100,0,2.404,"Positive non-mnemonic imagery",NA
+302,10,0,25,4,1,1.671,"Positive non-mnemonic imagery",NA
+302,10,0,28,180,0,2.972,"Positive non-mnemonic imagery",NA
+302,10,0,18,100,0,2.151,"Positive non-mnemonic imagery",NA
+302,10,0,20,60,0,2.51,"Positive non-mnemonic imagery",NA
+302,10,0,40,7,1,1.73,"Positive non-mnemonic imagery",NA
+302,10,0,28,30,1,2.749,"Positive non-mnemonic imagery",NA
+302,10,0,18,60,0,1.788,"Positive non-mnemonic imagery",NA
+302,10,0,20,7,1,1.737,"Positive non-mnemonic imagery",NA
+302,10,0,11,60,0,1.876,"Positive non-mnemonic imagery",NA
+302,10,0,18,180,0,1.34,"Positive non-mnemonic imagery",NA
+302,10,0,20,100,0,1.274,"Positive non-mnemonic imagery",NA
+302,10,0,15,60,0,1.891,"Positive non-mnemonic imagery",NA
+302,10,0,25,60,0,2.378,"Positive non-mnemonic imagery",NA
+302,10,0,20,7,1,2.123,"Positive non-mnemonic imagery",NA
+302,10,0,32,30,1,2.509,"Positive non-mnemonic imagery",NA
+302,10,0,40,4,1,1.324,"Positive non-mnemonic imagery",NA
+302,10,0,40,100,0,1.408,"Positive non-mnemonic imagery",NA
+302,10,0,18,60,0,1.781,"Positive non-mnemonic imagery",NA
+302,10,0,40,180,0,2.449,"Positive non-mnemonic imagery",NA
+302,10,0,25,4,1,1.5,"Positive non-mnemonic imagery",NA
+302,10,0,28,7,1,2.142,"Positive non-mnemonic imagery",NA
+302,10,0,40,7,1,0.966,"Positive non-mnemonic imagery",NA
+302,10,0,15,180,0,1.62,"Positive non-mnemonic imagery",NA
+302,10,0,40,60,1,3.347,"Positive non-mnemonic imagery",NA
+302,10,0,40,30,1,1.285,"Positive non-mnemonic imagery",NA
+302,10,0,22,180,0,1.47,"Positive non-mnemonic imagery",NA
+302,10,0,32,100,0,1.754,"Positive non-mnemonic imagery",NA
+302,10,0,32,7,1,1.438,"Positive non-mnemonic imagery",NA
+302,10,0,22,30,1,2.86,"Positive non-mnemonic imagery",NA
+302,10,0,22,100,0,1.831,"Positive non-mnemonic imagery",NA
+302,10,0,20,180,0,1.436,"Positive non-mnemonic imagery",NA
+302,10,0,11,4,1,1.816,"Positive non-mnemonic imagery",NA
+302,10,0,11,30,0,3.303,"Positive non-mnemonic imagery",NA
+302,10,0,32,4,1,1.344,"Positive non-mnemonic imagery",NA
+302,10,0,25,7,1,1.693,"Positive non-mnemonic imagery",NA
+302,10,0,32,180,0,1.719,"Positive non-mnemonic imagery",NA
+302,10,0,20,30,1,2.411,"Positive non-mnemonic imagery",NA
+302,10,0,11,100,0,1.506,"Positive non-mnemonic imagery",NA
+304,10,0,18,100,0,3.796,NA,NA
+304,10,0,11,60,0,2.182,NA,NA
+304,10,0,20,100,0,2.588,NA,NA
+304,10,0,22,4,1,2.278,NA,NA
+304,10,0,32,100,0,2.226,NA,NA
+304,10,0,40,4,1,2.223,NA,NA
+304,10,0,28,180,0,1.491,NA,NA
+304,10,0,32,4,1,1.453,NA,NA
+304,10,0,22,180,0,1.528,NA,NA
+304,10,0,15,100,0,1.91,NA,NA
+304,10,0,15,4,1,2.153,NA,NA
+304,10,0,15,60,0,1.506,NA,NA
+304,10,0,35,30,1,2.553,NA,NA
+304,10,0,15,30,1,2.485,NA,NA
+304,10,0,18,180,0,1.505,NA,NA
+304,10,0,25,100,0,1.741,NA,NA
+304,10,0,18,4,1,1.241,NA,NA
+304,10,0,11,4,1,1.371,NA,NA
+304,10,0,18,30,1,1.635,NA,NA
+304,10,0,15,180,0,1.763,NA,NA
+304,10,0,35,4,1,1.031,NA,NA
+304,10,0,25,4,1,1.411,NA,NA
+304,10,0,11,180,0,1.329,NA,NA
+304,10,0,11,100,0,1.405,NA,NA
+304,10,0,40,100,0,1.549,NA,NA
+304,10,0,32,7,1,1.766,NA,NA
+304,10,0,20,7,1,1.652,NA,NA
+304,10,0,15,7,1,1.158,NA,NA
+304,10,0,32,180,0,1.439,NA,NA
+304,10,0,22,30,1,1.565,NA,NA
+304,10,0,35,60,0,2.036,NA,NA
+304,10,0,11,60,0,1.368,NA,NA
+304,10,0,20,100,0,1.321,NA,NA
+304,10,0,28,100,0,1.863,NA,NA
+304,10,0,22,7,1,2.521,NA,NA
+304,10,0,32,60,0,1.882,NA,NA
+304,10,0,40,7,1,1.234,NA,NA
+304,10,0,40,60,0,1.553,NA,NA
+304,10,0,18,30,1,2.412,NA,NA
+304,10,0,18,7,1,2.725,NA,NA
+304,10,0,25,180,0,1.511,NA,NA
+304,10,0,15,4,1,2.841,NA,NA
+304,10,0,25,100,0,1.77,NA,NA
+304,10,0,11,180,0,2.078,NA,NA
+304,10,0,25,7,1,1.433,NA,NA
+304,10,0,15,60,0,1.352,NA,NA
+304,10,0,32,4,1,2.779,NA,NA
+304,10,0,25,60,0,1.598,NA,NA
+304,10,0,15,30,1,2.202,NA,NA
+304,10,0,25,4,1,1.534,NA,NA
+304,10,0,32,100,0,1.599,NA,NA
+304,10,0,32,7,1,1.244,NA,NA
+304,10,0,18,100,0,1.567,NA,NA
+304,10,0,22,180,0,1.624,NA,NA
+304,10,0,35,30,1,2.217,NA,NA
+304,10,0,35,100,0,1.441,NA,NA
+304,10,0,32,180,0,2.242,NA,NA
+304,10,0,11,30,0,1.179,NA,NA
+304,10,0,28,4,1,1.618,NA,NA
+304,10,0,18,180,0,2.236,NA,NA
+304,10,0,18,60,0,2.172,"Positive non-mnemonic imagery",NA
+304,10,0,32,60,0,1.991,"Positive non-mnemonic imagery",NA
+304,10,0,18,7,1,1.937,"Positive non-mnemonic imagery",NA
+304,10,0,25,60,0,1.68,"Positive non-mnemonic imagery",NA
+304,10,0,20,30,1,1.335,"Positive non-mnemonic imagery",NA
+304,10,0,28,7,1,1.306,"Positive non-mnemonic imagery",NA
+304,10,0,35,7,1,1.303,"Positive non-mnemonic imagery",NA
+304,10,0,25,180,0,1.27,"Positive non-mnemonic imagery",NA
+304,10,0,40,60,0,1.733,"Positive non-mnemonic imagery",NA
+304,10,0,20,4,1,2.159,"Positive non-mnemonic imagery",NA
+304,10,0,28,100,0,0.946,"Positive non-mnemonic imagery",NA
+304,10,0,40,30,1,2.448,"Positive non-mnemonic imagery",NA
+304,10,0,28,4,1,1.331,"Positive non-mnemonic imagery",NA
+304,10,0,35,180,0,1.337,"Positive non-mnemonic imagery",NA
+304,10,0,25,7,1,1.255,"Positive non-mnemonic imagery",NA
+304,10,0,11,30,0,2.179,"Positive non-mnemonic imagery",NA
+304,10,0,11,7,1,1.877,"Positive non-mnemonic imagery",NA
+304,10,0,35,100,0,1.512,"Positive non-mnemonic imagery",NA
+304,10,0,20,180,0,1.714,"Positive non-mnemonic imagery",NA
+304,10,0,20,60,0,1.859,"Positive non-mnemonic imagery",NA
+304,10,0,35,60,0,1.575,"Positive non-mnemonic imagery",NA
+304,10,0,40,7,1,1.781,"Positive non-mnemonic imagery",NA
+304,10,0,22,100,0,1.695,"Positive non-mnemonic imagery",NA
+304,10,0,22,60,0,2.059,"Positive non-mnemonic imagery",NA
+304,10,0,28,30,1,1.6,"Positive non-mnemonic imagery",NA
+304,10,0,40,180,0,1.9,"Positive non-mnemonic imagery",NA
+304,10,0,28,60,0,1.271,"Positive non-mnemonic imagery",NA
+304,10,0,32,30,1,1.917,"Positive non-mnemonic imagery",NA
+304,10,0,25,30,1,1.359,"Positive non-mnemonic imagery",NA
+304,10,0,22,7,1,1.121,"Positive non-mnemonic imagery",NA
+304,10,0,11,7,1,2.283,"Positive non-mnemonic imagery",NA
+304,10,0,20,60,0,2.184,"Positive non-mnemonic imagery",NA
+304,10,0,11,4,1,2.766,"Positive non-mnemonic imagery",NA
+304,10,0,20,180,0,1.898,"Positive non-mnemonic imagery",NA
+304,10,0,22,4,1,1.773,"Positive non-mnemonic imagery",NA
+304,10,0,28,180,0,1.443,"Positive non-mnemonic imagery",NA
+304,10,0,20,4,1,1.542,"Positive non-mnemonic imagery",NA
+304,10,0,35,7,1,1.136,"Positive non-mnemonic imagery",NA
+304,10,0,40,4,1,1.23,"Positive non-mnemonic imagery",NA
+304,10,0,20,7,1,1.524,"Positive non-mnemonic imagery",NA
+304,10,0,11,100,0,1.108,"Positive non-mnemonic imagery",NA
+304,10,0,40,30,1,1.479,"Positive non-mnemonic imagery",NA
+304,10,0,18,60,0,1.817,"Positive non-mnemonic imagery",NA
+304,10,0,28,60,1,1.366,"Positive non-mnemonic imagery",NA
+304,10,0,28,7,1,1.673,"Positive non-mnemonic imagery",NA
+304,10,0,20,30,1,1.631,"Positive non-mnemonic imagery",NA
+304,10,0,22,30,1,1.569,"Positive non-mnemonic imagery",NA
+304,10,0,32,30,1,2.27,"Positive non-mnemonic imagery",NA
+304,10,0,40,100,0,2.324,"Positive non-mnemonic imagery",NA
+304,10,0,22,100,0,1.417,"Positive non-mnemonic imagery",NA
+304,10,0,28,30,1,1.851,"Positive non-mnemonic imagery",NA
+304,10,0,35,180,0,1.48,"Positive non-mnemonic imagery",NA
+304,10,0,15,180,0,1.062,"Positive non-mnemonic imagery",NA
+304,10,0,18,4,1,1.853,"Positive non-mnemonic imagery",NA
+304,10,0,40,180,0,1.482,"Positive non-mnemonic imagery",NA
+304,10,0,15,100,0,2.223,"Positive non-mnemonic imagery",NA
+304,10,0,35,4,1,1.796,"Positive non-mnemonic imagery",NA
+304,10,0,15,7,1,1.61,"Positive non-mnemonic imagery",NA
+304,10,0,22,60,0,3.075,"Positive non-mnemonic imagery",NA
+304,10,0,25,30,1,1.8,"Positive non-mnemonic imagery",NA
+305,10,0,20,60,0,4.161,NA,NA
+305,10,0,11,100,0,1.132,NA,NA
+305,10,0,15,30,0,1.716,NA,NA
+305,10,0,28,7,1,1.222,NA,NA
+305,10,0,15,7,1,2.89,NA,NA
+305,10,0,25,60,1,3.096,NA,NA
+305,10,0,40,30,1,1.682,NA,NA
+305,10,0,28,30,1,1.243,NA,NA
+305,10,0,22,30,0,2.884,NA,NA
+305,10,0,22,60,0,1.971,NA,NA
+305,10,0,11,4,0,1.014,NA,NA
+305,10,0,40,60,1,2.287,NA,NA
+305,10,0,18,60,0,1.638,NA,NA
+305,10,0,11,30,0,1.533,NA,NA
+305,10,0,35,4,1,1.16,NA,NA
+305,10,0,20,7,1,1.491,NA,NA
+305,10,0,32,180,0,1.405,NA,NA
+305,10,0,22,100,0,3.175,NA,NA
+305,10,0,25,4,1,1.989,NA,NA
+305,10,0,35,60,1,2.117,NA,NA
+305,10,0,20,100,0,1.055,NA,NA
+305,10,0,22,180,0,1.163,NA,NA
+305,10,0,25,100,0,1.405,NA,NA
+305,10,0,15,60,0,1.459,NA,NA
+305,10,0,40,100,1,4.03,NA,NA
+305,10,0,35,7,1,0.979,NA,NA
+305,10,0,15,4,1,1.72,NA,NA
+305,10,0,28,60,1,2.53,NA,NA
+305,10,0,20,30,0,5.382,NA,NA
+305,10,0,11,7,0,1.42,NA,NA
+305,10,0,15,60,0,1.838,NA,NA
+305,10,0,28,100,0,2.459,NA,NA
+305,10,0,22,100,0,1.402,NA,NA
+305,10,0,20,30,1,2.401,NA,NA
+305,10,0,15,30,0,2.608,NA,NA
+305,10,0,15,7,1,1.214,NA,NA
+305,10,0,25,7,1,1.049,NA,NA
+305,10,0,40,180,0,1.053,NA,NA
+305,10,0,11,100,0,0.969,NA,NA
+305,10,0,18,7,1,1.272,NA,NA
+305,10,0,35,180,0,1.026,NA,NA
+305,10,0,32,60,1,1.533,NA,NA
+305,10,0,40,60,1,1.226,NA,NA
+305,10,0,15,4,1,1.221,NA,NA
+305,10,0,32,180,0,0.837,NA,NA
+305,10,0,20,7,1,1.084,NA,NA
+305,10,0,11,60,0,1.127,NA,NA
+305,10,0,28,7,1,0.846,NA,NA
+305,10,0,32,30,1,1.09,NA,NA
+305,10,0,22,30,1,2.34,NA,NA
+305,10,0,22,60,1,2.192,NA,NA
+305,10,0,40,100,0,1.104,NA,NA
+305,10,0,25,100,0,1.551,NA,NA
+305,10,0,32,100,1,2.547,NA,NA
+305,10,0,35,7,1,1.119,NA,NA
+305,10,0,28,60,1,1.154,NA,NA
+305,10,0,20,180,0,1.122,NA,NA
+305,10,0,15,100,0,1.121,NA,NA
+305,10,0,35,4,1,1.005,NA,NA
+305,10,0,20,100,0,1.222,NA,NA
+305,10,0,28,180,0,2.49,"Positive non-mnemonic imagery",NA
+305,10,0,18,7,1,1.919,"Positive non-mnemonic imagery",NA
+305,10,0,20,4,1,1.917,"Positive non-mnemonic imagery",NA
+305,10,0,32,30,1,2.879,"Positive non-mnemonic imagery",NA
+305,10,0,25,180,0,1.354,"Positive non-mnemonic imagery",NA
+305,10,0,15,100,0,1.553,"Positive non-mnemonic imagery",NA
+305,10,0,11,60,0,1.42,"Positive non-mnemonic imagery",NA
+305,10,0,35,100,1,3.717,"Positive non-mnemonic imagery",NA
+305,10,0,22,4,1,1.251,"Positive non-mnemonic imagery",NA
+305,10,0,40,7,1,1.218,"Positive non-mnemonic imagery",NA
+305,10,0,11,180,0,1.293,"Positive non-mnemonic imagery",NA
+305,10,0,32,60,1,1.898,"Positive non-mnemonic imagery",NA
+305,10,0,40,180,1,1.868,"Positive non-mnemonic imagery",NA
+305,10,0,35,30,1,1.049,"Positive non-mnemonic imagery",NA
+305,10,0,20,180,0,1.126,"Positive non-mnemonic imagery",NA
+305,10,0,18,4,1,1.669,"Positive non-mnemonic imagery",NA
+305,10,0,40,4,1,0.987,"Positive non-mnemonic imagery",NA
+305,10,0,32,7,1,1.151,"Positive non-mnemonic imagery",NA
+305,10,0,32,4,1,1,"Positive non-mnemonic imagery",NA
+305,10,0,28,4,1,0.958,"Positive non-mnemonic imagery",NA
+305,10,0,18,30,1,3.497,"Positive non-mnemonic imagery",NA
+305,10,0,18,180,0,1.089,"Positive non-mnemonic imagery",NA
+305,10,0,18,100,0,1.805,"Positive non-mnemonic imagery",NA
+305,10,0,35,180,0,1.501,"Positive non-mnemonic imagery",NA
+305,10,0,25,30,1,2.347,"Positive non-mnemonic imagery",NA
+305,10,0,15,180,0,0.969,"Positive non-mnemonic imagery",NA
+305,10,0,28,100,1,2.634,"Positive non-mnemonic imagery",NA
+305,10,0,25,7,1,1.243,"Positive non-mnemonic imagery",NA
+305,10,0,22,7,1,0.997,"Positive non-mnemonic imagery",NA
+305,10,0,32,100,1,2.06,"Positive non-mnemonic imagery",NA
+305,10,0,28,4,1,1.377,"Positive non-mnemonic imagery",NA
+305,10,0,40,30,1,1.204,"Positive non-mnemonic imagery",NA
+305,10,0,35,30,1,1.984,"Positive non-mnemonic imagery",NA
+305,10,0,15,180,0,1.629,"Positive non-mnemonic imagery",NA
+305,10,0,25,4,1,1.441,"Positive non-mnemonic imagery",NA
+305,10,0,20,4,1,1.218,"Positive non-mnemonic imagery",NA
+305,10,0,11,4,0,3.63,"Positive non-mnemonic imagery",NA
+305,10,0,22,7,1,0.98,"Positive non-mnemonic imagery",NA
+305,10,0,22,4,1,0.832,"Positive non-mnemonic imagery",NA
+305,10,0,32,4,1,1.187,"Positive non-mnemonic imagery",NA
+305,10,0,18,60,0,1.569,"Positive non-mnemonic imagery",NA
+305,10,0,25,180,0,1.372,"Positive non-mnemonic imagery",NA
+305,10,0,22,180,0,0.936,"Positive non-mnemonic imagery",NA
+305,10,0,11,180,0,0.795,"Positive non-mnemonic imagery",NA
+305,10,0,25,30,1,1.783,"Positive non-mnemonic imagery",NA
+305,10,0,32,7,1,1.072,"Positive non-mnemonic imagery",NA
+305,10,0,11,7,0,1.201,"Positive non-mnemonic imagery",NA
+305,10,0,35,60,1,1.652,"Positive non-mnemonic imagery",NA
+305,10,0,18,100,0,0.956,"Positive non-mnemonic imagery",NA
+305,10,0,11,30,0,1.425,"Positive non-mnemonic imagery",NA
+305,10,0,35,100,1,3.227,"Positive non-mnemonic imagery",NA
+305,10,0,40,7,1,1.145,"Positive non-mnemonic imagery",NA
+305,10,0,20,60,0,2.1,"Positive non-mnemonic imagery",NA
+305,10,0,18,4,1,1.169,"Positive non-mnemonic imagery",NA
+305,10,0,40,4,1,1.54,"Positive non-mnemonic imagery",NA
+305,10,0,18,30,0,2.207,"Positive non-mnemonic imagery",NA
+305,10,0,28,30,1,0.991,"Positive non-mnemonic imagery",NA
+305,10,0,18,180,0,1.028,"Positive non-mnemonic imagery",NA
+305,10,0,28,180,0,1.462,"Positive non-mnemonic imagery",NA
+305,10,0,25,60,1,1.941,"Positive non-mnemonic imagery",NA
+306,10,0,35,7,1,1.836,NA,NA
+306,10,0,32,7,1,1.666,NA,NA
+306,10,0,35,4,1,1.424,NA,NA
+306,10,0,22,60,1,2.168,NA,NA
+306,10,0,11,60,0,1.996,NA,NA
+306,10,0,22,7,1,1.82,NA,NA
+306,10,0,28,60,0,1.916,NA,NA
+306,10,0,18,100,0,2.03,NA,NA
+306,10,0,11,100,0,1.275,NA,NA
+306,10,0,15,30,0,2.507,NA,NA
+306,10,0,25,30,1,2.092,NA,NA
+306,10,0,32,4,1,1.74,NA,NA
+306,10,0,11,4,1,2.297,NA,NA
+306,10,0,20,7,1,1.848,NA,NA
+306,10,0,11,180,0,1.032,NA,NA
+306,10,0,18,180,0,1.44,NA,NA
+306,10,0,22,4,1,1.605,NA,NA
+306,10,0,20,100,0,1.734,NA,NA
+306,10,0,28,7,1,1.47,NA,NA
+306,10,0,28,30,1,2.006,NA,NA
+306,10,0,35,60,0,1.741,NA,NA
+306,10,0,35,180,0,1.412,NA,NA
+306,10,0,15,7,0,1.509,NA,NA
+306,10,0,40,100,0,1.481,NA,NA
+306,10,0,22,180,0,1.557,NA,NA
+306,10,0,35,100,0,1.338,NA,NA
+306,10,0,25,60,0,1.358,NA,NA
+306,10,0,22,30,0,0.999,NA,NA
+306,10,0,22,100,0,0.844,NA,NA
+306,10,0,15,4,1,2.094,NA,NA
+306,10,0,20,60,0,1.664,NA,NA
+306,10,0,32,7,1,2.656,NA,NA
+306,10,0,28,30,0,2.022,NA,NA
+306,10,0,11,60,0,1.629,NA,NA
+306,10,0,28,60,0,1.64,NA,NA
+306,10,0,25,180,0,1.457,NA,NA
+306,10,0,25,7,1,2.212,NA,NA
+306,10,0,18,100,0,1.628,NA,NA
+306,10,0,22,7,0,2.301,NA,NA
+306,10,0,40,30,0,1.457,NA,NA
+306,10,0,15,100,0,1.802,NA,NA
+306,10,0,28,4,1,1.675,NA,NA
+306,10,0,32,180,0,0.981,NA,NA
+306,10,0,40,100,0,1.545,NA,NA
+306,10,0,32,60,0,1.549,NA,NA
+306,10,0,25,60,0,1.151,NA,NA
+306,10,0,28,7,1,2.467,NA,NA
+306,10,0,15,4,1,1.837,NA,NA
+306,10,0,35,7,1,1.864,NA,NA
+306,10,0,32,100,0,1.699,NA,NA
+306,10,0,40,60,0,1.901,NA,NA
+306,10,0,40,7,0,2.926,NA,NA
+306,10,0,20,4,1,1.952,NA,NA
+306,10,0,22,180,0,2.27,NA,NA
+306,10,0,22,60,0,1.907,NA,NA
+306,10,0,40,4,1,2.247,NA,NA
+306,10,0,25,4,1,1.659,NA,NA
+306,10,0,20,30,0,2.405,NA,NA
+306,10,0,35,4,1,1.907,NA,NA
+306,10,0,35,180,0,1.578,NA,NA
+306,10,0,18,30,0,2.511,"Positive non-mnemonic imagery",NA
+306,10,0,32,100,0,1.621,"Positive non-mnemonic imagery",NA
+306,10,0,18,60,0,1.804,"Positive non-mnemonic imagery",NA
+306,10,0,25,180,0,1.205,"Positive non-mnemonic imagery",NA
+306,10,0,20,30,0,1.218,"Positive non-mnemonic imagery",NA
+306,10,0,25,7,1,1.949,"Positive non-mnemonic imagery",NA
+306,10,0,32,30,0,1.432,"Positive non-mnemonic imagery",NA
+306,10,0,25,4,1,1.521,"Positive non-mnemonic imagery",NA
+306,10,0,20,4,1,1.526,"Positive non-mnemonic imagery",NA
+306,10,0,32,180,0,1.384,"Positive non-mnemonic imagery",NA
+306,10,0,40,4,1,1.727,"Positive non-mnemonic imagery",NA
+306,10,0,28,4,1,1.853,"Positive non-mnemonic imagery",NA
+306,10,0,40,60,0,2.029,"Positive non-mnemonic imagery",NA
+306,10,0,25,100,0,1.387,"Positive non-mnemonic imagery",NA
+306,10,0,28,100,0,1.292,"Positive non-mnemonic imagery",NA
+306,10,0,35,30,0,2.193,"Positive non-mnemonic imagery",NA
+306,10,0,20,60,0,2.026,"Positive non-mnemonic imagery",NA
+306,10,0,40,30,0,1.701,"Positive non-mnemonic imagery",NA
+306,10,0,40,7,1,1.841,"Positive non-mnemonic imagery",NA
+306,10,0,40,180,0,1.467,"Positive non-mnemonic imagery",NA
+306,10,0,18,7,1,2.116,"Positive non-mnemonic imagery",NA
+306,10,0,11,30,0,1.785,"Positive non-mnemonic imagery",NA
+306,10,0,15,180,0,1.239,"Positive non-mnemonic imagery",NA
+306,10,0,18,4,1,2.238,"Positive non-mnemonic imagery",NA
+306,10,0,11,7,0,2.021,"Positive non-mnemonic imagery",NA
+306,10,0,15,60,0,1.598,"Positive non-mnemonic imagery",NA
+306,10,0,15,100,0,2.264,"Positive non-mnemonic imagery",NA
+306,10,0,32,60,0,1.193,"Positive non-mnemonic imagery",NA
+306,10,0,28,180,0,1.14,"Positive non-mnemonic imagery",NA
+306,10,0,20,180,0,1.475,"Positive non-mnemonic imagery",NA
+306,10,0,15,7,0,1.982,"Positive non-mnemonic imagery",NA
+306,10,0,11,4,0,2.033,"Positive non-mnemonic imagery",NA
+306,10,0,22,100,0,1.4,"Positive non-mnemonic imagery",NA
+306,10,0,18,30,0,1.513,"Positive non-mnemonic imagery",NA
+306,10,0,11,180,0,1.558,"Positive non-mnemonic imagery",NA
+306,10,0,28,180,0,1.917,"Positive non-mnemonic imagery",NA
+306,10,0,15,180,0,1.578,"Positive non-mnemonic imagery",NA
+306,10,0,11,100,0,1.049,"Positive non-mnemonic imagery",NA
+306,10,0,20,100,0,2.124,"Positive non-mnemonic imagery",NA
+306,10,0,35,100,0,1.376,"Positive non-mnemonic imagery",NA
+306,10,0,28,100,0,1.75,"Positive non-mnemonic imagery",NA
+306,10,0,11,7,0,1.623,"Positive non-mnemonic imagery",NA
+306,10,0,25,30,0,2.082,"Positive non-mnemonic imagery",NA
+306,10,0,15,30,0,1.632,"Positive non-mnemonic imagery",NA
+306,10,0,40,180,0,1.163,"Positive non-mnemonic imagery",NA
+306,10,0,25,100,0,1.411,"Positive non-mnemonic imagery",NA
+306,10,0,11,30,0,1.033,"Positive non-mnemonic imagery",NA
+306,10,0,22,4,0,1.146,"Positive non-mnemonic imagery",NA
+306,10,0,20,180,0,1.216,"Positive non-mnemonic imagery",NA
+306,10,0,32,30,0,1.644,"Positive non-mnemonic imagery",NA
+306,10,0,18,7,0,0.952,"Positive non-mnemonic imagery",NA
+306,10,0,35,60,0,1.908,"Positive non-mnemonic imagery",NA
+306,10,0,20,7,0,1.005,"Positive non-mnemonic imagery",NA
+306,10,0,18,60,0,0.634,"Positive non-mnemonic imagery",NA
+306,10,0,18,180,0,1.74,"Positive non-mnemonic imagery",NA
+306,10,0,15,60,0,2.048,"Positive non-mnemonic imagery",NA
+306,10,0,32,4,0,1.286,"Positive non-mnemonic imagery",NA
+306,10,0,22,30,0,1.561,"Positive non-mnemonic imagery",NA
+306,10,0,18,4,1,2.609,"Positive non-mnemonic imagery",NA
+306,10,0,35,30,0,1.873,"Positive non-mnemonic imagery",NA
+307,10,0,20,30,1,1.86,NA,NA
+307,10,0,18,180,1,1.492,NA,NA
+307,10,0,35,4,1,1,NA,NA
+307,10,0,28,7,1,1.708,NA,NA
+307,10,0,11,60,0,1.962,NA,NA
+307,10,0,28,100,1,1.674,NA,NA
+307,10,0,28,60,1,2.048,NA,NA
+307,10,0,18,30,1,1.403,NA,NA
+307,10,0,22,7,1,0.789,NA,NA
+307,10,0,11,180,0,1.38,NA,NA
+307,10,0,15,100,1,2.608,NA,NA
+307,10,0,25,60,1,1.314,NA,NA
+307,10,0,28,180,1,2.463,NA,NA
+307,10,0,22,180,1,1.908,NA,NA
+307,10,0,20,4,1,2.156,NA,NA
+307,10,0,32,100,1,1.978,NA,NA
+307,10,0,15,60,1,2.336,NA,NA
+307,10,0,32,30,1,1.641,NA,NA
+307,10,0,22,100,1,1.437,NA,NA
+307,10,0,32,7,1,1.032,NA,NA
+307,10,0,18,7,1,1.255,NA,NA
+307,10,0,25,100,1,1.05,NA,NA
+307,10,0,15,4,1,1.944,NA,NA
+307,10,0,18,4,1,1.818,NA,NA
+307,10,0,25,30,1,2.299,NA,NA
+307,10,0,22,30,1,1.375,NA,NA
+307,10,0,20,100,1,2.093,NA,NA
+307,10,0,15,30,1,3.707,NA,NA
+307,10,0,40,60,1,2.06,NA,NA
+307,10,0,35,60,1,0.767,NA,NA
+307,10,0,32,30,1,2.796,NA,NA
+307,10,0,18,30,1,2.724,NA,NA
+307,10,0,40,180,1,2.035,NA,NA
+307,10,0,20,60,1,2.01,NA,NA
+307,10,0,35,4,1,1.272,NA,NA
+307,10,0,40,7,1,1.72,NA,NA
+307,10,0,22,30,1,1.609,NA,NA
+307,10,0,15,100,0,3.503,NA,NA
+307,10,0,35,100,1,1.434,NA,NA
+307,10,0,25,4,1,2.475,NA,NA
+307,10,0,15,180,0,1.693,NA,NA
+307,10,0,15,7,1,1.702,NA,NA
+307,10,0,35,180,1,1.693,NA,NA
+307,10,0,20,4,1,2.254,NA,NA
+307,10,0,22,60,1,2.533,NA,NA
+307,10,0,32,4,1,1.551,NA,NA
+307,10,0,25,100,1,3.583,NA,NA
+307,10,0,18,180,0,3.925,NA,NA
+307,10,0,28,4,1,2.417,NA,NA
+307,10,0,11,4,0,1.44,NA,NA
+307,10,0,25,180,0,2.349,NA,NA
+307,10,0,22,100,0,1.646,NA,NA
+307,10,0,15,30,1,1.775,NA,NA
+307,10,0,15,60,1,2.181,NA,NA
+307,10,0,40,30,1,1.752,NA,NA
+307,10,0,20,100,0,1.39,NA,NA
+307,10,0,18,100,0,1.648,NA,NA
+307,10,0,32,100,0,2.571,NA,NA
+307,10,0,40,100,1,2.647,NA,NA
+307,10,0,40,4,1,4.744,NA,NA
+307,10,0,22,4,1,3.098,"Positive non-mnemonic imagery",NA
+307,10,0,32,4,1,1.859,"Positive non-mnemonic imagery",NA
+307,10,0,11,4,0,1.789,"Positive non-mnemonic imagery",NA
+307,10,0,40,4,1,1.998,"Positive non-mnemonic imagery",NA
+307,10,0,35,30,1,1.758,"Positive non-mnemonic imagery",NA
+307,10,0,25,4,1,1.51,"Positive non-mnemonic imagery",NA
+307,10,0,40,100,1,2.175,"Positive non-mnemonic imagery",NA
+307,10,0,15,7,0,2.247,"Positive non-mnemonic imagery",NA
+307,10,0,11,7,0,2.041,"Positive non-mnemonic imagery",NA
+307,10,0,28,30,1,1.708,"Positive non-mnemonic imagery",NA
+307,10,0,40,180,1,1.146,"Positive non-mnemonic imagery",NA
+307,10,0,15,180,1,1.646,"Positive non-mnemonic imagery",NA
+307,10,0,32,180,1,1.639,"Positive non-mnemonic imagery",NA
+307,10,0,35,7,1,1.483,"Positive non-mnemonic imagery",NA
+307,10,0,11,30,0,2.317,"Positive non-mnemonic imagery",NA
+307,10,0,35,100,0,0.751,"Positive non-mnemonic imagery",NA
+307,10,0,40,30,1,1.327,"Positive non-mnemonic imagery",NA
+307,10,0,25,7,1,2.278,"Positive non-mnemonic imagery",NA
+307,10,0,25,180,1,1.567,"Positive non-mnemonic imagery",NA
+307,10,0,22,60,1,1.276,"Positive non-mnemonic imagery",NA
+307,10,0,11,100,0,2.506,"Positive non-mnemonic imagery",NA
+307,10,0,32,60,1,2.62,"Positive non-mnemonic imagery",NA
+307,10,0,20,60,1,1.391,"Positive non-mnemonic imagery",NA
+307,10,0,35,180,1,0.934,"Positive non-mnemonic imagery",NA
+307,10,0,18,100,1,1.406,"Positive non-mnemonic imagery",NA
+307,10,0,40,7,1,1.034,"Positive non-mnemonic imagery",NA
+307,10,0,20,7,1,1.528,"Positive non-mnemonic imagery",NA
+307,10,0,18,60,1,1.515,"Positive non-mnemonic imagery",NA
+307,10,0,20,180,1,1.59,"Positive non-mnemonic imagery",NA
+307,10,0,28,4,1,1.075,"Positive non-mnemonic imagery",NA
+307,10,0,35,30,1,1.82,"Positive non-mnemonic imagery",NA
+307,10,0,28,180,1,1.038,"Positive non-mnemonic imagery",NA
+307,10,0,28,7,1,1.662,"Positive non-mnemonic imagery",NA
+307,10,0,28,100,1,2.008,"Positive non-mnemonic imagery",NA
+307,10,0,20,7,1,1.337,"Positive non-mnemonic imagery",NA
+307,10,0,25,60,1,1.625,"Positive non-mnemonic imagery",NA
+307,10,0,18,7,1,4.248,"Positive non-mnemonic imagery",NA
+307,10,0,35,7,1,1.385,"Positive non-mnemonic imagery",NA
+307,10,0,20,30,1,1.119,"Positive non-mnemonic imagery",NA
+307,10,0,22,4,1,0.974,"Positive non-mnemonic imagery",NA
+307,10,0,32,60,1,2.806,"Positive non-mnemonic imagery",NA
+307,10,0,11,7,0,2.397,"Positive non-mnemonic imagery",NA
+307,10,0,20,180,1,3.092,"Positive non-mnemonic imagery",NA
+307,10,0,40,60,1,1.92,"Positive non-mnemonic imagery",NA
+307,10,0,25,7,1,2.256,"Positive non-mnemonic imagery",NA
+307,10,0,32,7,1,2.485,"Positive non-mnemonic imagery",NA
+307,10,0,18,60,0,5.042,"Positive non-mnemonic imagery",NA
+307,10,0,22,7,1,1.956,"Positive non-mnemonic imagery",NA
+307,10,0,32,180,1,2.948,"Positive non-mnemonic imagery",NA
+307,10,0,18,4,1,2.745,"Positive non-mnemonic imagery",NA
+307,10,0,22,180,1,3.562,"Positive non-mnemonic imagery",NA
+307,10,0,11,30,0,1.256,"Positive non-mnemonic imagery",NA
+307,10,0,28,30,1,2.4,"Positive non-mnemonic imagery",NA
+307,10,0,11,60,0,1.102,"Positive non-mnemonic imagery",NA
+307,10,0,11,180,0,1.434,"Positive non-mnemonic imagery",NA
+307,10,0,11,100,0,1.665,"Positive non-mnemonic imagery",NA
+307,10,0,25,30,1,2.855,"Positive non-mnemonic imagery",NA
+307,10,0,35,60,1,2.642,"Positive non-mnemonic imagery",NA
+307,10,0,15,4,1,4.095,"Positive non-mnemonic imagery",NA
+307,10,0,28,60,1,1.478,"Positive non-mnemonic imagery",NA
+308,10,0,35,60,1,5.167,NA,NA
+308,10,0,20,30,0,2.684,NA,NA
+308,10,0,28,100,0,1.778,NA,NA
+308,10,0,40,100,0,1.379,NA,NA
+308,10,0,28,7,1,4.91,NA,NA
+308,10,0,25,180,0,1.052,NA,NA
+308,10,0,18,30,0,2.824,NA,NA
+308,10,0,25,4,1,2.101,NA,NA
+308,10,0,15,30,0,1.882,NA,NA
+308,10,0,32,4,1,1.765,NA,NA
+308,10,0,25,100,0,1.178,NA,NA
+308,10,0,15,4,0,2.066,NA,NA
+308,10,0,40,4,1,2.058,NA,NA
+308,10,0,32,100,0,1.573,NA,NA
+308,10,0,35,4,1,1.222,NA,NA
+308,10,0,11,60,0,1.471,NA,NA
+308,10,0,32,7,0,3.446,NA,NA
+308,10,0,15,180,0,1.14,NA,NA
+308,10,0,22,60,0,1.97,NA,NA
+308,10,0,40,30,1,5.731,NA,NA
+308,10,0,28,30,0,4.888,NA,NA
+308,10,0,22,100,0,1.038,NA,NA
+308,10,0,20,7,1,5.623,NA,NA
+308,10,0,32,30,0,5.569,NA,NA
+308,10,0,32,180,0,2.177,NA,NA
+308,10,0,22,7,1,1.743,NA,NA
+308,10,0,25,60,0,1.374,NA,NA
+308,10,0,35,7,1,1.437,NA,NA
+308,10,0,11,100,0,1.093,NA,NA
+308,10,0,20,60,0,1.657,NA,NA
+308,10,0,35,180,0,1.593,NA,NA
+308,10,0,11,100,0,1.159,NA,NA
+308,10,0,18,60,0,1.468,NA,NA
+308,10,0,15,30,0,1.237,NA,NA
+308,10,0,15,4,1,1.202,NA,NA
+308,10,0,28,7,1,1.837,NA,NA
+308,10,0,32,30,1,3.392,NA,NA
+308,10,0,28,100,0,1.316,NA,NA
+308,10,0,40,60,0,1.625,NA,NA
+308,10,0,20,30,0,3.137,NA,NA
+308,10,0,20,7,1,1.69,NA,NA
+308,10,0,35,100,0,1.623,NA,NA
+308,10,0,32,100,0,1.192,NA,NA
+308,10,0,11,30,0,1.172,NA,NA
+308,10,0,15,100,0,1.057,NA,NA
+308,10,0,28,180,0,1.355,NA,NA
+308,10,0,15,7,1,1.835,NA,NA
+308,10,0,25,30,1,2.267,NA,NA
+308,10,0,35,4,1,1.54,NA,NA
+308,10,0,15,180,0,0.882,NA,NA
+308,10,0,18,180,0,0.744,NA,NA
+308,10,0,25,60,0,1.543,NA,NA
+308,10,0,40,180,0,1.401,NA,NA
+308,10,0,35,60,0,4.867,NA,NA
+308,10,0,22,100,0,0.989,NA,NA
+308,10,0,22,60,0,1.45,NA,NA
+308,10,0,20,180,0,0.947,NA,NA
+308,10,0,20,60,0,1.133,NA,NA
+308,10,0,20,4,1,0.851,NA,NA
+308,10,0,40,30,1,1.302,NA,NA
+308,10,0,35,180,0,2.518,"Positive non-mnemonic imagery",NA
+308,10,0,28,60,0,2.429,"Positive non-mnemonic imagery",NA
+308,10,0,22,4,1,1.853,"Positive non-mnemonic imagery",NA
+308,10,0,15,7,1,4.238,"Positive non-mnemonic imagery",NA
+308,10,0,40,60,0,3.721,"Positive non-mnemonic imagery",NA
+308,10,0,35,30,1,4.985,"Positive non-mnemonic imagery",NA
+308,10,0,20,180,0,2.082,"Positive non-mnemonic imagery",NA
+308,10,0,18,100,0,1.095,"Positive non-mnemonic imagery",NA
+308,10,0,22,30,0,3.027,"Positive non-mnemonic imagery",NA
+308,10,0,25,7,1,1.566,"Positive non-mnemonic imagery",NA
+308,10,0,28,180,0,0.951,"Positive non-mnemonic imagery",NA
+308,10,0,11,30,0,1.814,"Positive non-mnemonic imagery",NA
+308,10,0,22,180,0,1.804,"Positive non-mnemonic imagery",NA
+308,10,0,18,180,0,1.75,"Positive non-mnemonic imagery",NA
+308,10,0,35,100,0,0.815,"Positive non-mnemonic imagery",NA
+308,10,0,40,7,1,1.123,"Positive non-mnemonic imagery",NA
+308,10,0,40,180,0,1.302,"Positive non-mnemonic imagery",NA
+308,10,0,20,4,1,1.589,"Positive non-mnemonic imagery",NA
+308,10,0,11,7,0,2.378,"Positive non-mnemonic imagery",NA
+308,10,0,11,180,0,0.991,"Positive non-mnemonic imagery",NA
+308,10,0,28,4,1,1.814,"Positive non-mnemonic imagery",NA
+308,10,0,15,100,0,0.989,"Positive non-mnemonic imagery",NA
+308,10,0,15,60,0,1.568,"Positive non-mnemonic imagery",NA
+308,10,0,25,30,0,5.421,"Positive non-mnemonic imagery",NA
+308,10,0,32,60,0,4.502,"Positive non-mnemonic imagery",NA
+308,10,0,18,4,1,1.901,"Positive non-mnemonic imagery",NA
+308,10,0,20,100,0,1.072,"Positive non-mnemonic imagery",NA
+308,10,0,18,60,0,4.233,"Positive non-mnemonic imagery",NA
+308,10,0,18,7,1,1.693,"Positive non-mnemonic imagery",NA
+308,10,0,11,4,0,1.975,"Positive non-mnemonic imagery",NA
+308,10,0,22,180,0,1.288,"Positive non-mnemonic imagery",NA
+308,10,0,25,100,0,0.898,"Positive non-mnemonic imagery",NA
+308,10,0,25,7,1,1.264,"Positive non-mnemonic imagery",NA
+308,10,0,22,30,0,2,"Positive non-mnemonic imagery",NA
+308,10,0,32,60,0,0.936,"Positive non-mnemonic imagery",NA
+308,10,0,18,7,1,1.394,"Positive non-mnemonic imagery",NA
+308,10,0,11,4,0,1.368,"Positive non-mnemonic imagery",NA
+308,10,0,32,7,1,1.454,"Positive non-mnemonic imagery",NA
+308,10,0,35,7,1,2.12,"Positive non-mnemonic imagery",NA
+308,10,0,28,4,1,0.959,"Positive non-mnemonic imagery",NA
+308,10,0,20,100,0,1.007,"Positive non-mnemonic imagery",NA
+308,10,0,15,60,0,0.74,"Positive non-mnemonic imagery",NA
+308,10,0,22,4,1,1.15,"Positive non-mnemonic imagery",NA
+308,10,0,11,60,0,1.032,"Positive non-mnemonic imagery",NA
+308,10,0,11,180,0,0.871,"Positive non-mnemonic imagery",NA
+308,10,0,22,7,1,1.338,"Positive non-mnemonic imagery",NA
+308,10,0,25,4,1,0.846,"Positive non-mnemonic imagery",NA
+308,10,0,18,30,0,1.012,"Positive non-mnemonic imagery",NA
+308,10,0,18,4,1,1.306,"Positive non-mnemonic imagery",NA
+308,10,0,28,60,0,0.725,"Positive non-mnemonic imagery",NA
+308,10,0,28,30,0,1.636,"Positive non-mnemonic imagery",NA
+308,10,0,40,7,1,0.63,"Positive non-mnemonic imagery",NA
+308,10,0,40,100,0,0.697,"Positive non-mnemonic imagery",NA
+308,10,0,11,7,0,1.204,"Positive non-mnemonic imagery",NA
+308,10,0,18,100,0,1.349,"Positive non-mnemonic imagery",NA
+308,10,0,32,4,1,1.018,"Positive non-mnemonic imagery",NA
+308,10,0,32,180,0,0.66,"Positive non-mnemonic imagery",NA
+308,10,0,35,30,1,2.161,"Positive non-mnemonic imagery",NA
+308,10,0,40,4,1,0.931,"Positive non-mnemonic imagery",NA
+308,10,0,25,180,0,1.124,"Positive non-mnemonic imagery",NA
+309,10,0,11,180,0,2.251,NA,NA
+309,10,0,28,60,1,3.753,NA,NA
+309,10,0,18,4,1,2.355,NA,NA
+309,10,0,35,180,1,5.856,NA,NA
+309,10,0,35,4,1,4.037,NA,NA
+309,10,0,22,4,1,3.098,NA,NA
+309,10,0,15,4,1,2.097,NA,NA
+309,10,0,28,30,1,2.024,NA,NA
+309,10,0,32,180,1,4.513,NA,NA
+309,10,0,28,180,1,5.435,NA,NA
+309,10,0,35,7,1,1.783,NA,NA
+309,10,0,18,60,1,2.688,NA,NA
+309,10,0,11,60,0,3.849,NA,NA
+309,10,0,22,7,1,2,NA,NA
+309,10,0,40,7,1,1.808,NA,NA
+309,10,0,20,7,1,2.028,NA,NA
+309,10,0,15,60,0,6.312,NA,NA
+309,10,0,18,7,1,1.97,NA,NA
+309,10,0,25,30,1,1.961,NA,NA
+309,10,0,20,180,0,2.832,NA,NA
+309,10,0,15,100,0,1.845,NA,NA
+309,10,0,11,30,0,2.838,NA,NA
+309,10,0,40,100,1,2.793,NA,NA
+309,10,0,18,100,0,3.802,NA,NA
+309,10,0,22,100,1,6.826,NA,NA
+309,10,0,35,60,1,1.963,NA,NA
+309,10,0,15,30,1,7.604,NA,NA
+309,10,0,25,60,1,2.904,NA,NA
+309,10,0,32,60,1,1.92,NA,NA
+309,10,0,20,60,1,2.128,NA,NA
+309,10,0,18,7,1,1.738,NA,NA
+309,10,0,15,30,1,2.979,NA,NA
+309,10,0,11,180,0,1.111,NA,NA
+309,10,0,22,180,1,4.694,NA,NA
+309,10,0,15,60,1,3.174,NA,NA
+309,10,0,25,4,1,1.204,NA,NA
+309,10,0,35,100,1,1.829,NA,NA
+309,10,0,22,30,1,1.379,NA,NA
+309,10,0,11,4,0,2.328,NA,NA
+309,10,0,40,30,1,1.449,NA,NA
+309,10,0,35,7,1,0.958,NA,NA
+309,10,0,20,4,1,0.886,NA,NA
+309,10,0,15,4,1,1.571,NA,NA
+309,10,0,40,180,1,2.196,NA,NA
+309,10,0,25,30,1,1.363,NA,NA
+309,10,0,18,4,1,1.532,NA,NA
+309,10,0,18,60,1,3.71,NA,NA
+309,10,0,20,180,1,2.921,NA,NA
+309,10,0,35,30,1,1.072,NA,NA
+309,10,0,15,7,1,1.162,NA,NA
+309,10,0,35,60,1,1.162,NA,NA
+309,10,0,18,180,0,2.08,NA,NA
+309,10,0,28,4,1,1.439,NA,NA
+309,10,0,35,4,1,1.246,NA,NA
+309,10,0,32,100,1,2.502,NA,NA
+309,10,0,25,100,1,2.983,NA,NA
+309,10,0,35,180,1,1.796,NA,NA
+309,10,0,11,7,0,2.534,NA,NA
+309,10,0,32,30,1,2.572,NA,NA
+309,10,0,20,60,1,1.58,NA,NA
+309,10,0,40,30,1,3.059,"Positive non-mnemonic imagery",NA
+309,10,0,28,7,1,2.824,"Positive non-mnemonic imagery",NA
+309,10,0,28,4,1,2.771,"Positive non-mnemonic imagery",NA
+309,10,0,32,100,0,4.315,"Positive non-mnemonic imagery",NA
+309,10,0,40,180,0,7.594,"Positive non-mnemonic imagery",NA
+309,10,0,11,7,1,2.176,"Positive non-mnemonic imagery",NA
+309,10,0,32,4,1,2.169,"Positive non-mnemonic imagery",NA
+309,10,0,25,180,0,1.943,"Positive non-mnemonic imagery",NA
+309,10,0,20,30,1,2.636,"Positive non-mnemonic imagery",NA
+309,10,0,32,30,1,3.153,"Positive non-mnemonic imagery",NA
+309,10,0,25,100,0,3.299,"Positive non-mnemonic imagery",NA
+309,10,0,25,4,1,1.907,"Positive non-mnemonic imagery",NA
+309,10,0,22,60,1,7.27,"Positive non-mnemonic imagery",NA
+309,10,0,32,7,1,2.429,"Positive non-mnemonic imagery",NA
+309,10,0,11,100,0,2,"Positive non-mnemonic imagery",NA
+309,10,0,11,4,1,2.384,"Positive non-mnemonic imagery",NA
+309,10,0,22,180,0,2.462,"Positive non-mnemonic imagery",NA
+309,10,0,18,30,1,5.15,"Positive non-mnemonic imagery",NA
+309,10,0,15,7,1,2.057,"Positive non-mnemonic imagery",NA
+309,10,0,22,30,1,3.673,"Positive non-mnemonic imagery",NA
+309,10,0,15,180,0,2.237,"Positive non-mnemonic imagery",NA
+309,10,0,28,100,1,9.617,"Positive non-mnemonic imagery",NA
+309,10,0,20,100,1,10.309,"Positive non-mnemonic imagery",NA
+309,10,0,18,180,0,2.774,"Positive non-mnemonic imagery",NA
+309,10,0,35,100,1,2.52,"Positive non-mnemonic imagery",NA
+309,10,0,25,7,1,2.001,"Positive non-mnemonic imagery",NA
+309,10,0,20,4,1,2.28,"Positive non-mnemonic imagery",NA
+309,10,0,35,30,1,2.391,"Positive non-mnemonic imagery",NA
+309,10,0,40,60,1,2.957,"Positive non-mnemonic imagery",NA
+309,10,0,40,4,1,2.293,"Positive non-mnemonic imagery",NA
+309,10,0,11,60,0,2.331,"Positive non-mnemonic imagery",NA
+309,10,0,22,4,1,1.96,"Positive non-mnemonic imagery",NA
+309,10,0,22,7,1,1.661,"Positive non-mnemonic imagery",NA
+309,10,0,40,4,1,1.419,"Positive non-mnemonic imagery",NA
+309,10,0,11,100,0,3.962,"Positive non-mnemonic imagery",NA
+309,10,0,18,100,0,1.998,"Positive non-mnemonic imagery",NA
+309,10,0,32,60,1,2.589,"Positive non-mnemonic imagery",NA
+309,10,0,40,7,1,2.53,"Positive non-mnemonic imagery",NA
+309,10,0,32,180,1,4.71,"Positive non-mnemonic imagery",NA
+309,10,0,20,100,1,4.907,"Positive non-mnemonic imagery",NA
+309,10,0,25,180,1,4.959,"Positive non-mnemonic imagery",NA
+309,10,0,18,30,1,4.895,"Positive non-mnemonic imagery",NA
+309,10,0,28,30,1,2.438,"Positive non-mnemonic imagery",NA
+309,10,0,22,100,1,3.561,"Positive non-mnemonic imagery",NA
+309,10,0,28,100,1,3.134,"Positive non-mnemonic imagery",NA
+309,10,0,40,100,1,1.821,"Positive non-mnemonic imagery",NA
+309,10,0,11,30,0,2.185,"Positive non-mnemonic imagery",NA
+309,10,0,40,60,1,2.138,"Positive non-mnemonic imagery",NA
+309,10,0,28,7,1,2.388,"Positive non-mnemonic imagery",NA
+309,10,0,25,60,1,3.447,"Positive non-mnemonic imagery",NA
+309,10,0,22,60,1,1.881,"Positive non-mnemonic imagery",NA
+309,10,0,25,7,1,2.158,"Positive non-mnemonic imagery",NA
+309,10,0,15,180,0,2.3,"Positive non-mnemonic imagery",NA
+309,10,0,20,30,1,1.858,"Positive non-mnemonic imagery",NA
+309,10,0,20,7,1,3.797,"Positive non-mnemonic imagery",NA
+309,10,0,15,100,0,1.969,"Positive non-mnemonic imagery",NA
+309,10,0,32,7,1,1.252,"Positive non-mnemonic imagery",NA
+309,10,0,28,60,1,1.808,"Positive non-mnemonic imagery",NA
+309,10,0,32,4,1,1.561,"Positive non-mnemonic imagery",NA
+309,10,0,28,180,1,3.609,"Positive non-mnemonic imagery",NA
+310,10,0,15,7,1,3.283,NA,NA
+310,10,0,28,4,1,2.327,NA,NA
+310,10,0,35,4,1,2.333,NA,NA
+310,10,0,11,60,0,2.051,NA,NA
+310,10,0,11,7,0,2.351,NA,NA
+310,10,0,15,4,1,1.926,NA,NA
+310,10,0,15,60,0,2.288,NA,NA
+310,10,0,18,180,0,2.433,NA,NA
+310,10,0,22,4,1,1.693,NA,NA
+310,10,0,28,180,0,2.942,NA,NA
+310,10,0,22,30,1,2.69,NA,NA
+310,10,0,28,7,1,1.78,NA,NA
+310,10,0,40,30,1,1.464,NA,NA
+310,10,0,15,100,0,1.777,NA,NA
+310,10,0,28,30,1,2.169,NA,NA
+310,10,0,32,4,1,2.019,NA,NA
+310,10,0,18,7,1,1.886,NA,NA
+310,10,0,20,180,0,1.765,NA,NA
+310,10,0,35,100,1,2.774,NA,NA
+310,10,0,40,7,1,1.44,NA,NA
+310,10,0,35,60,1,2.708,NA,NA
+310,10,0,25,180,0,2.037,NA,NA
+310,10,0,25,100,1,4.066,NA,NA
+310,10,0,32,100,1,2.424,NA,NA
+310,10,0,40,100,1,2.789,NA,NA
+310,10,0,40,180,1,3.193,NA,NA
+310,10,0,25,60,1,2.583,NA,NA
+310,10,0,20,7,1,1.625,NA,NA
+310,10,0,15,30,1,2.331,NA,NA
+310,10,0,32,180,0,2.099,NA,NA
+310,10,0,22,4,1,1.538,NA,NA
+310,10,0,18,180,0,1.146,NA,NA
+310,10,0,18,60,1,2.785,NA,NA
+310,10,0,40,180,1,3.553,NA,NA
+310,10,0,20,4,1,1.63,NA,NA
+310,10,0,35,30,1,2.47,NA,NA
+310,10,0,25,30,1,1.497,NA,NA
+310,10,0,32,4,1,1.344,NA,NA
+310,10,0,15,180,0,1.449,NA,NA
+310,10,0,22,100,0,2.846,NA,NA
+310,10,0,25,7,1,1.614,NA,NA
+310,10,0,22,7,1,1.831,NA,NA
+310,10,0,28,30,1,2.254,NA,NA
+310,10,0,40,4,1,1.33,NA,NA
+310,10,0,18,100,0,1.49,NA,NA
+310,10,0,35,100,1,3.29,NA,NA
+310,10,0,11,180,0,1.21,NA,NA
+310,10,0,22,180,0,1.698,NA,NA
+310,10,0,25,180,0,2.163,NA,NA
+310,10,0,35,4,1,1.15,NA,NA
+310,10,0,32,30,1,1.465,NA,NA
+310,10,0,35,60,1,1.469,NA,NA
+310,10,0,35,7,1,1.05,NA,NA
+310,10,0,11,7,1,1.384,NA,NA
+310,10,0,22,30,1,1.524,NA,NA
+310,10,0,28,180,0,1.61,NA,NA
+310,10,0,15,7,1,1.492,NA,NA
+310,10,0,28,60,1,1.565,NA,NA
+310,10,0,40,100,1,3.665,NA,NA
+310,10,0,40,7,1,1.587,NA,NA
+310,10,0,35,30,1,2.869,"Positive non-mnemonic imagery",NA
+310,10,0,32,7,1,1.404,"Positive non-mnemonic imagery",NA
+310,10,0,18,4,1,1.72,"Positive non-mnemonic imagery",NA
+310,10,0,25,30,1,1.9,"Positive non-mnemonic imagery",NA
+310,10,0,22,180,0,2.749,"Positive non-mnemonic imagery",NA
+310,10,0,32,60,1,2.053,"Positive non-mnemonic imagery",NA
+310,10,0,40,4,1,1.756,"Positive non-mnemonic imagery",NA
+310,10,0,32,30,1,1.497,"Positive non-mnemonic imagery",NA
+310,10,0,28,60,1,2.156,"Positive non-mnemonic imagery",NA
+310,10,0,28,100,0,3.677,"Positive non-mnemonic imagery",NA
+310,10,0,20,60,0,14.746,"Positive non-mnemonic imagery",NA
+310,10,0,25,4,1,1.631,"Positive non-mnemonic imagery",NA
+310,10,0,18,30,1,2.987,"Positive non-mnemonic imagery",NA
+310,10,0,22,60,1,5.54,"Positive non-mnemonic imagery",NA
+310,10,0,15,180,0,1.711,"Positive non-mnemonic imagery",NA
+310,10,0,22,7,1,1.158,"Positive non-mnemonic imagery",NA
+310,10,0,35,7,1,1.269,"Positive non-mnemonic imagery",NA
+310,10,0,20,100,0,1.703,"Positive non-mnemonic imagery",NA
+310,10,0,11,180,0,2.454,"Positive non-mnemonic imagery",NA
+310,10,0,11,100,0,1.336,"Positive non-mnemonic imagery",NA
+310,10,0,20,30,1,1.852,"Positive non-mnemonic imagery",NA
+310,10,0,18,60,1,2.762,"Positive non-mnemonic imagery",NA
+310,10,0,11,30,0,1.519,"Positive non-mnemonic imagery",NA
+310,10,0,35,180,1,2.348,"Positive non-mnemonic imagery",NA
+310,10,0,20,4,1,2.404,"Positive non-mnemonic imagery",NA
+310,10,0,11,4,1,2.602,"Positive non-mnemonic imagery",NA
+310,10,0,25,7,1,1.93,"Positive non-mnemonic imagery",NA
+310,10,0,18,100,0,2.177,"Positive non-mnemonic imagery",NA
+310,10,0,22,100,0,2.025,"Positive non-mnemonic imagery",NA
+310,10,0,40,60,1,1.763,"Positive non-mnemonic imagery",NA
+310,10,0,32,180,0,3.169,"Positive non-mnemonic imagery",NA
+310,10,0,28,4,1,1.176,"Positive non-mnemonic imagery",NA
+310,10,0,32,7,1,1.183,"Positive non-mnemonic imagery",NA
+310,10,0,15,100,0,1.384,"Positive non-mnemonic imagery",NA
+310,10,0,35,180,0,2.097,"Positive non-mnemonic imagery",NA
+310,10,0,11,100,0,1.377,"Positive non-mnemonic imagery",NA
+310,10,0,18,7,1,1.268,"Positive non-mnemonic imagery",NA
+310,10,0,20,180,0,1.486,"Positive non-mnemonic imagery",NA
+310,10,0,20,60,1,2.168,"Positive non-mnemonic imagery",NA
+310,10,0,32,60,1,1.85,"Positive non-mnemonic imagery",NA
+310,10,0,11,60,0,1.006,"Positive non-mnemonic imagery",NA
+310,10,0,22,60,1,1.56,"Positive non-mnemonic imagery",NA
+310,10,0,11,4,1,1.236,"Positive non-mnemonic imagery",NA
+310,10,0,40,60,1,1.281,"Positive non-mnemonic imagery",NA
+310,10,0,28,100,0,2.114,"Positive non-mnemonic imagery",NA
+310,10,0,20,100,0,1.293,"Positive non-mnemonic imagery",NA
+310,10,0,32,100,1,4.409,"Positive non-mnemonic imagery",NA
+310,10,0,40,30,1,1.62,"Positive non-mnemonic imagery",NA
+310,10,0,25,4,1,1.404,"Positive non-mnemonic imagery",NA
+310,10,0,25,60,1,2.311,"Positive non-mnemonic imagery",NA
+310,10,0,20,30,1,1.616,"Positive non-mnemonic imagery",NA
+310,10,0,25,100,0,2.093,"Positive non-mnemonic imagery",NA
+310,10,0,20,7,1,1.282,"Positive non-mnemonic imagery",NA
+310,10,0,15,60,0,2.229,"Positive non-mnemonic imagery",NA
+310,10,0,18,30,1,1.913,"Positive non-mnemonic imagery",NA
+310,10,0,18,4,1,1.935,"Positive non-mnemonic imagery",NA
+310,10,0,15,4,1,1.054,"Positive non-mnemonic imagery",NA
+310,10,0,11,30,0,2.236,"Positive non-mnemonic imagery",NA
+310,10,0,28,7,1,1.056,"Positive non-mnemonic imagery",NA
+310,10,0,15,30,1,1.852,"Positive non-mnemonic imagery",NA
+311,10,0,22,7,1,2.93,NA,NA
+311,10,0,18,7,1,1.972,NA,NA
+311,10,0,28,100,0,2.221,NA,NA
+311,10,0,28,60,0,1.875,NA,NA
+311,10,0,28,7,1,1.625,NA,NA
+311,10,0,32,4,1,1.912,NA,NA
+311,10,0,22,100,0,2.064,NA,NA
+311,10,0,20,7,1,2.255,NA,NA
+311,10,0,15,30,0,2.322,NA,NA
+311,10,0,11,7,0,2.148,NA,NA
+311,10,0,20,4,1,1.931,NA,NA
+311,10,0,20,180,0,1.823,NA,NA
+311,10,0,15,60,0,3.173,NA,NA
+311,10,0,28,30,0,2.061,NA,NA
+311,10,0,11,100,0,1.872,NA,NA
+311,10,0,15,100,0,1.732,NA,NA
+311,10,0,32,60,0,1.882,NA,NA
+311,10,0,25,100,0,1.408,NA,NA
+311,10,0,22,180,0,1.755,NA,NA
+311,10,0,35,100,0,2.176,NA,NA
+311,10,0,40,180,0,3.141,NA,NA
+311,10,0,35,180,0,2.213,NA,NA
+311,10,0,28,180,0,1.781,NA,NA
+311,10,0,25,30,0,2.987,NA,NA
+311,10,0,11,60,0,2.775,NA,NA
+311,10,0,22,4,1,3.535,NA,NA
+311,10,0,40,30,1,3.78,NA,NA
+311,10,0,40,100,0,1.737,NA,NA
+311,10,0,15,4,1,3.919,NA,NA
+311,10,0,20,100,0,1.937,NA,NA
+311,10,0,40,30,1,3.897,NA,NA
+311,10,0,35,60,0,1.772,NA,NA
+311,10,0,22,60,0,1.52,NA,NA
+311,10,0,32,4,1,1.72,NA,NA
+311,10,0,40,180,0,1.638,NA,NA
+311,10,0,32,30,1,5.127,NA,NA
+311,10,0,28,7,1,4.386,NA,NA
+311,10,0,15,60,0,2.392,NA,NA
+311,10,0,20,4,1,1.828,NA,NA
+311,10,0,25,180,0,1.322,NA,NA
+311,10,0,18,60,0,2.149,NA,NA
+311,10,0,40,4,1,1.742,NA,NA
+311,10,0,11,180,0,1.762,NA,NA
+311,10,0,28,4,1,1.686,NA,NA
+311,10,0,18,180,0,1.505,NA,NA
+311,10,0,22,30,0,1.978,NA,NA
+311,10,0,20,180,0,1.427,NA,NA
+311,10,0,11,100,0,1.505,NA,NA
+311,10,0,25,60,0,3.007,NA,NA
+311,10,0,15,7,1,1.761,NA,NA
+311,10,0,18,7,1,1.705,NA,NA
+311,10,0,25,100,0,1.515,NA,NA
+311,10,0,18,4,1,2.543,NA,NA
+311,10,0,22,7,1,1.616,NA,NA
+311,10,0,22,100,0,1.654,NA,NA
+311,10,0,20,30,0,2.427,NA,NA
+311,10,0,28,60,0,2.037,NA,NA
+311,10,0,15,100,0,1.464,NA,NA
+311,10,0,15,180,0,1.918,NA,NA
+311,10,0,28,30,0,3.918,NA,NA
+311,10,0,11,180,0,4.19,"Positive non-mnemonic imagery",NA
+311,10,0,25,60,0,5.638,"Positive non-mnemonic imagery",NA
+311,10,0,40,4,1,6.735,"Positive non-mnemonic imagery",NA
+311,10,0,35,7,1,2.699,"Positive non-mnemonic imagery",NA
+311,10,0,15,180,0,2.632,"Positive non-mnemonic imagery",NA
+311,10,0,25,7,1,2.882,"Positive non-mnemonic imagery",NA
+311,10,0,35,4,1,2.945,"Positive non-mnemonic imagery",NA
+311,10,0,18,100,0,2.415,"Positive non-mnemonic imagery",NA
+311,10,0,32,30,1,9.343,"Positive non-mnemonic imagery",NA
+311,10,0,35,60,0,2.947,"Positive non-mnemonic imagery",NA
+311,10,0,18,180,0,2.055,"Positive non-mnemonic imagery",NA
+311,10,0,32,7,1,2.16,"Positive non-mnemonic imagery",NA
+311,10,0,35,30,1,3.224,"Positive non-mnemonic imagery",NA
+311,10,0,32,100,0,1.913,"Positive non-mnemonic imagery",NA
+311,10,0,15,7,1,3.738,"Positive non-mnemonic imagery",NA
+311,10,0,32,180,0,2.519,"Positive non-mnemonic imagery",NA
+311,10,0,20,60,0,2.421,"Positive non-mnemonic imagery",NA
+311,10,0,22,30,0,2.236,"Positive non-mnemonic imagery",NA
+311,10,0,25,180,0,1.787,"Positive non-mnemonic imagery",NA
+311,10,0,11,30,0,2.669,"Positive non-mnemonic imagery",NA
+311,10,0,25,4,1,3.066,"Positive non-mnemonic imagery",NA
+311,10,0,18,4,1,3.058,"Positive non-mnemonic imagery",NA
+311,10,0,40,60,0,4.69,"Positive non-mnemonic imagery",NA
+311,10,0,11,4,0,2.916,"Positive non-mnemonic imagery",NA
+311,10,0,22,60,0,1.95,"Positive non-mnemonic imagery",NA
+311,10,0,40,7,1,2.663,"Positive non-mnemonic imagery",NA
+311,10,0,18,60,0,2.579,"Positive non-mnemonic imagery",NA
+311,10,0,18,30,0,2.32,"Positive non-mnemonic imagery",NA
+311,10,0,28,4,1,3.349,"Positive non-mnemonic imagery",NA
+311,10,0,20,30,0,2.581,"Positive non-mnemonic imagery",NA
+311,10,0,35,100,0,3.664,"Positive non-mnemonic imagery",NA
+311,10,0,32,7,1,2.096,"Positive non-mnemonic imagery",NA
+311,10,0,40,60,0,2.582,"Positive non-mnemonic imagery",NA
+311,10,0,18,30,0,2.508,"Positive non-mnemonic imagery",NA
+311,10,0,35,30,1,21.972,"Positive non-mnemonic imagery",NA
+311,10,0,40,100,0,2.051,"Positive non-mnemonic imagery",NA
+311,10,0,35,4,1,2.109,"Positive non-mnemonic imagery",NA
+311,10,0,11,30,0,2.466,"Positive non-mnemonic imagery",NA
+311,10,0,35,7,1,2.013,"Positive non-mnemonic imagery",NA
+311,10,0,18,100,0,1.593,"Positive non-mnemonic imagery",NA
+311,10,0,11,7,0,2.187,"Positive non-mnemonic imagery",NA
+311,10,0,22,4,1,1.945,"Positive non-mnemonic imagery",NA
+311,10,0,20,100,0,1.823,"Positive non-mnemonic imagery",NA
+311,10,0,25,30,0,3.31,"Positive non-mnemonic imagery",NA
+311,10,0,32,180,0,2.801,"Positive non-mnemonic imagery",NA
+311,10,0,32,60,0,5.177,"Positive non-mnemonic imagery",NA
+311,10,0,25,4,1,2.076,"Positive non-mnemonic imagery",NA
+311,10,0,35,180,0,1.577,"Positive non-mnemonic imagery",NA
+311,10,0,15,4,1,2.55,"Positive non-mnemonic imagery",NA
+311,10,0,25,7,1,2.08,"Positive non-mnemonic imagery",NA
+311,10,0,22,180,0,1.821,"Positive non-mnemonic imagery",NA
+311,10,0,20,7,1,1.807,"Positive non-mnemonic imagery",NA
+311,10,0,32,100,0,1.738,"Positive non-mnemonic imagery",NA
+311,10,0,40,7,1,2.073,"Positive non-mnemonic imagery",NA
+311,10,0,15,30,0,2.322,"Positive non-mnemonic imagery",NA
+311,10,0,28,180,0,1.481,"Positive non-mnemonic imagery",NA
+311,10,0,20,60,0,1.855,"Positive non-mnemonic imagery",NA
+311,10,0,28,100,0,1.396,"Positive non-mnemonic imagery",NA
+311,10,0,11,4,0,1.876,"Positive non-mnemonic imagery",NA
+311,10,0,11,60,0,1.678,"Positive non-mnemonic imagery",NA
+312,10,0,15,4,1,2.899,NA,NA
+312,10,0,18,30,0,3.092,NA,NA
+312,10,0,28,4,1,1.573,NA,NA
+312,10,0,22,4,1,1.433,NA,NA
+312,10,0,20,100,0,1.247,NA,NA
+312,10,0,11,4,0,2.386,NA,NA
+312,10,0,20,180,0,2.365,NA,NA
+312,10,0,25,30,0,1.456,NA,NA
+312,10,0,15,7,0,3.104,NA,NA
+312,10,0,40,4,1,2.033,NA,NA
+312,10,0,32,180,0,2.111,NA,NA
+312,10,0,11,100,0,2.102,NA,NA
+312,10,0,32,100,0,3.238,NA,NA
+312,10,0,32,4,1,1.785,NA,NA
+312,10,0,25,60,0,2.108,NA,NA
+312,10,0,15,100,0,1.145,NA,NA
+312,10,0,25,180,0,1.481,NA,NA
+312,10,0,28,180,0,1.477,NA,NA
+312,10,0,35,100,0,2.617,NA,NA
+312,10,0,18,180,0,1.719,NA,NA
+312,10,0,35,30,1,2.004,NA,NA
+312,10,0,28,30,1,1.863,NA,NA
+312,10,0,11,30,0,1.854,NA,NA
+312,10,0,22,30,1,2.893,NA,NA
+312,10,0,22,7,1,2.023,NA,NA
+312,10,0,28,7,1,1.654,NA,NA
+312,10,0,40,30,1,2.363,NA,NA
+312,10,0,18,60,0,1.407,NA,NA
+312,10,0,25,4,1,2.035,NA,NA
+312,10,0,22,60,0,1.79,NA,NA
+312,10,0,20,100,0,2.333,NA,NA
+312,10,0,35,60,1,2.537,NA,NA
+312,10,0,20,60,0,3.176,NA,NA
+312,10,0,20,7,1,3.332,NA,NA
+312,10,0,18,4,1,1.774,NA,NA
+312,10,0,11,60,0,2.119,NA,NA
+312,10,0,25,180,0,1.528,NA,NA
+312,10,0,40,7,1,1.376,NA,NA
+312,10,0,15,30,0,1.874,NA,NA
+312,10,0,32,180,0,2.428,NA,NA
+312,10,0,15,180,0,1.569,NA,NA
+312,10,0,28,100,0,1.777,NA,NA
+312,10,0,22,7,1,1.611,NA,NA
+312,10,0,25,60,0,2.118,NA,NA
+312,10,0,40,30,1,1.382,NA,NA
+312,10,0,18,60,0,1.651,NA,NA
+312,10,0,40,4,1,1.794,NA,NA
+312,10,0,11,4,0,1.814,NA,NA
+312,10,0,15,7,0,1.869,NA,NA
+312,10,0,22,30,0,1.264,NA,NA
+312,10,0,11,100,0,1.462,NA,NA
+312,10,0,22,100,0,1.207,NA,NA
+312,10,0,18,30,0,1.336,NA,NA
+312,10,0,35,4,1,2.211,NA,NA
+312,10,0,40,100,0,1.766,NA,NA
+312,10,0,32,100,0,1.556,NA,NA
+312,10,0,40,180,0,1.508,NA,NA
+312,10,0,11,180,0,1.003,NA,NA
+312,10,0,35,100,0,1.079,NA,NA
+312,10,0,35,30,1,1.463,NA,NA
+312,10,0,20,7,1,1.955,"Positive non-mnemonic imagery",NA
+312,10,0,11,180,0,1.28,"Positive non-mnemonic imagery",NA
+312,10,0,15,60,0,0.993,"Positive non-mnemonic imagery",NA
+312,10,0,15,180,0,1.468,"Positive non-mnemonic imagery",NA
+312,10,0,32,7,1,1.845,"Positive non-mnemonic imagery",NA
+312,10,0,18,100,0,1.905,"Positive non-mnemonic imagery",NA
+312,10,0,11,60,0,1.582,"Positive non-mnemonic imagery",NA
+312,10,0,35,180,0,1.822,"Positive non-mnemonic imagery",NA
+312,10,0,28,60,0,1.639,"Positive non-mnemonic imagery",NA
+312,10,0,11,7,0,2.026,"Positive non-mnemonic imagery",NA
+312,10,0,18,7,1,1.826,"Positive non-mnemonic imagery",NA
+312,10,0,25,100,0,1.437,"Positive non-mnemonic imagery",NA
+312,10,0,28,100,0,1.474,"Positive non-mnemonic imagery",NA
+312,10,0,22,180,0,1.349,"Positive non-mnemonic imagery",NA
+312,10,0,40,7,1,2.561,"Positive non-mnemonic imagery",NA
+312,10,0,40,60,1,3.241,"Positive non-mnemonic imagery",NA
+312,10,0,20,4,1,2.073,"Positive non-mnemonic imagery",NA
+312,10,0,18,4,1,3.631,"Positive non-mnemonic imagery",NA
+312,10,0,35,4,1,1.757,"Positive non-mnemonic imagery",NA
+312,10,0,15,30,0,1.847,"Positive non-mnemonic imagery",NA
+312,10,0,22,100,0,2.374,"Positive non-mnemonic imagery",NA
+312,10,0,32,60,1,2.962,"Positive non-mnemonic imagery",NA
+312,10,0,35,60,1,1.838,"Positive non-mnemonic imagery",NA
+312,10,0,35,7,1,1.43,"Positive non-mnemonic imagery",NA
+312,10,0,40,100,0,1.814,"Positive non-mnemonic imagery",NA
+312,10,0,32,30,1,2.16,"Positive non-mnemonic imagery",NA
+312,10,0,25,7,1,2.316,"Positive non-mnemonic imagery",NA
+312,10,0,20,60,0,2.431,"Positive non-mnemonic imagery",NA
+312,10,0,40,180,0,1.852,"Positive non-mnemonic imagery",NA
+312,10,0,20,30,1,2.581,"Positive non-mnemonic imagery",NA
+312,10,0,20,4,1,2.079,"Positive non-mnemonic imagery",NA
+312,10,0,18,100,0,1.674,"Positive non-mnemonic imagery",NA
+312,10,0,35,7,1,1.004,"Positive non-mnemonic imagery",NA
+312,10,0,11,7,0,1.76,"Positive non-mnemonic imagery",NA
+312,10,0,18,7,0,1.241,"Positive non-mnemonic imagery",NA
+312,10,0,32,30,1,1.288,"Positive non-mnemonic imagery",NA
+312,10,0,32,4,1,1.533,"Positive non-mnemonic imagery",NA
+312,10,0,22,4,1,1.356,"Positive non-mnemonic imagery",NA
+312,10,0,28,180,0,0.935,"Positive non-mnemonic imagery",NA
+312,10,0,28,60,0,1.282,"Positive non-mnemonic imagery",NA
+312,10,0,15,100,0,0.974,"Positive non-mnemonic imagery",NA
+312,10,0,25,100,0,1.166,"Positive non-mnemonic imagery",NA
+312,10,0,22,60,0,1.57,"Positive non-mnemonic imagery",NA
+312,10,0,25,7,1,1.042,"Positive non-mnemonic imagery",NA
+312,10,0,15,4,1,1.932,"Positive non-mnemonic imagery",NA
+312,10,0,35,180,0,2.831,"Positive non-mnemonic imagery",NA
+312,10,0,25,30,1,1.958,"Positive non-mnemonic imagery",NA
+312,10,0,15,60,0,2.038,"Positive non-mnemonic imagery",NA
+312,10,0,25,4,1,1.141,"Positive non-mnemonic imagery",NA
+312,10,0,28,4,1,1.061,"Positive non-mnemonic imagery",NA
+312,10,0,22,180,0,1.611,"Positive non-mnemonic imagery",NA
+312,10,0,18,180,0,1.471,"Positive non-mnemonic imagery",NA
+312,10,0,28,7,1,2.424,"Positive non-mnemonic imagery",NA
+312,10,0,40,60,0,3.443,"Positive non-mnemonic imagery",NA
+312,10,0,32,60,0,1.797,"Positive non-mnemonic imagery",NA
+312,10,0,11,30,0,1.502,"Positive non-mnemonic imagery",NA
+312,10,0,20,30,0,1.742,"Positive non-mnemonic imagery",NA
+312,10,0,28,30,1,2.828,"Positive non-mnemonic imagery",NA
+312,10,0,32,7,1,1.773,"Positive non-mnemonic imagery",NA
+312,10,0,20,180,0,1.824,"Positive non-mnemonic imagery",NA
+313,10,0,18,100,0,2.315,NA,NA
+313,10,0,32,180,0,1.823,NA,NA
+313,10,0,22,100,0,1.736,NA,NA
+313,10,0,18,7,1,2.003,NA,NA
+313,10,0,22,7,1,1.727,NA,NA
+313,10,0,25,60,1,1.875,NA,NA
+313,10,0,20,180,0,2.182,NA,NA
+313,10,0,18,30,1,3.602,NA,NA
+313,10,0,35,180,0,3.235,NA,NA
+313,10,0,28,4,1,1.552,NA,NA
+313,10,0,22,4,1,1.471,NA,NA
+313,10,0,22,30,1,2.045,NA,NA
+313,10,0,18,60,0,2.039,NA,NA
+313,10,0,18,4,1,1.605,NA,NA
+313,10,0,11,100,0,1.653,NA,NA
+313,10,0,32,60,1,1.892,NA,NA
+313,10,0,20,30,1,1.959,NA,NA
+313,10,0,32,30,1,1.417,NA,NA
+313,10,0,35,60,1,2.899,NA,NA
+313,10,0,15,100,0,1.729,NA,NA
+313,10,0,11,7,0,1.942,NA,NA
+313,10,0,25,180,0,1.854,NA,NA
+313,10,0,40,60,1,1.571,NA,NA
+313,10,0,18,180,0,1.711,NA,NA
+313,10,0,11,4,0,1.939,NA,NA
+313,10,0,11,180,0,1.377,NA,NA
+313,10,0,28,60,1,1.563,NA,NA
+313,10,0,28,7,1,1.658,NA,NA
+313,10,0,15,60,0,1.959,NA,NA
+313,10,0,15,4,1,1.808,NA,NA
+313,10,0,22,4,1,2.451,NA,NA
+313,10,0,35,4,1,1.947,NA,NA
+313,10,0,35,180,0,1.857,NA,NA
+313,10,0,35,100,0,1.482,NA,NA
+313,10,0,22,180,0,2.312,NA,NA
+313,10,0,25,60,1,1.878,NA,NA
+313,10,0,18,7,1,2.104,NA,NA
+313,10,0,18,4,1,1.654,NA,NA
+313,10,0,40,4,1,0.818,NA,NA
+313,10,0,20,60,1,1.079,NA,NA
+313,10,0,18,100,0,1.122,NA,NA
+313,10,0,11,4,0,1.453,NA,NA
+313,10,0,32,30,1,1.897,NA,NA
+313,10,0,11,7,0,1.74,NA,NA
+313,10,0,32,60,1,2.389,NA,NA
+313,10,0,15,30,0,1.957,NA,NA
+313,10,0,40,7,1,1.493,NA,NA
+313,10,0,11,30,0,1.711,NA,NA
+313,10,0,22,60,0,1.8,NA,NA
+313,10,0,28,60,1,1.655,NA,NA
+313,10,0,15,180,0,1.092,NA,NA
+313,10,0,15,7,0,1.717,NA,NA
+313,10,0,22,30,1,2.466,NA,NA
+313,10,0,20,100,0,1.595,NA,NA
+313,10,0,28,100,0,1.876,NA,NA
+313,10,0,11,100,0,1.36,NA,NA
+313,10,0,20,4,1,1.667,NA,NA
+313,10,0,11,180,0,2.16,NA,NA
+313,10,0,28,180,0,2.604,NA,NA
+313,10,0,28,30,1,1.885,NA,NA
+313,10,0,35,30,1,2.178,"Positive non-mnemonic imagery",NA
+313,10,0,25,30,1,1.783,"Positive non-mnemonic imagery",NA
+313,10,0,35,7,1,1.754,"Positive non-mnemonic imagery",NA
+313,10,0,35,4,1,2.148,"Positive non-mnemonic imagery",NA
+313,10,0,32,7,1,2.138,"Positive non-mnemonic imagery",NA
+313,10,0,22,180,0,2.806,"Positive non-mnemonic imagery",NA
+313,10,0,20,4,1,2.189,"Positive non-mnemonic imagery",NA
+313,10,0,40,100,1,3.534,"Positive non-mnemonic imagery",NA
+313,10,0,28,180,0,2.098,"Positive non-mnemonic imagery",NA
+313,10,0,11,60,0,2.156,"Positive non-mnemonic imagery",NA
+313,10,0,40,7,1,2.219,"Positive non-mnemonic imagery",NA
+313,10,0,25,100,0,1.781,"Positive non-mnemonic imagery",NA
+313,10,0,40,30,1,2.354,"Positive non-mnemonic imagery",NA
+313,10,0,15,180,0,1.799,"Positive non-mnemonic imagery",NA
+313,10,0,25,7,1,1.998,"Positive non-mnemonic imagery",NA
+313,10,0,11,30,0,2.04,"Positive non-mnemonic imagery",NA
+313,10,0,32,4,1,2.166,"Positive non-mnemonic imagery",NA
+313,10,0,40,180,0,2.133,"Positive non-mnemonic imagery",NA
+313,10,0,32,100,0,2.007,"Positive non-mnemonic imagery",NA
+313,10,0,25,4,1,2.367,"Positive non-mnemonic imagery",NA
+313,10,0,22,60,0,2.117,"Positive non-mnemonic imagery",NA
+313,10,0,20,100,0,2.291,"Positive non-mnemonic imagery",NA
+313,10,0,20,60,0,2.175,"Positive non-mnemonic imagery",NA
+313,10,0,35,100,0,1.767,"Positive non-mnemonic imagery",NA
+313,10,0,20,7,1,1.991,"Positive non-mnemonic imagery",NA
+313,10,0,15,7,1,1.28,"Positive non-mnemonic imagery",NA
+313,10,0,15,30,0,2.291,"Positive non-mnemonic imagery",NA
+313,10,0,28,100,0,2.44,"Positive non-mnemonic imagery",NA
+313,10,0,40,4,1,1.233,"Positive non-mnemonic imagery",NA
+313,10,0,28,30,1,1.756,"Positive non-mnemonic imagery",NA
+313,10,0,25,180,0,1.821,"Positive non-mnemonic imagery",NA
+313,10,0,11,60,0,1.913,"Positive non-mnemonic imagery",NA
+313,10,0,32,4,1,1.843,"Positive non-mnemonic imagery",NA
+313,10,0,20,30,1,2.321,"Positive non-mnemonic imagery",NA
+313,10,0,15,100,0,2.011,"Positive non-mnemonic imagery",NA
+313,10,0,15,60,0,1.92,"Positive non-mnemonic imagery",NA
+313,10,0,32,100,0,1.762,"Positive non-mnemonic imagery",NA
+313,10,0,40,30,1,1.227,"Positive non-mnemonic imagery",NA
+313,10,0,35,30,1,1.223,"Positive non-mnemonic imagery",NA
+313,10,0,28,7,1,1.852,"Positive non-mnemonic imagery",NA
+313,10,0,18,60,1,3.218,"Positive non-mnemonic imagery",NA
+313,10,0,22,7,1,1.927,"Positive non-mnemonic imagery",NA
+313,10,0,25,30,1,1.567,"Positive non-mnemonic imagery",NA
+313,10,0,40,100,1,2.247,"Positive non-mnemonic imagery",NA
+313,10,0,25,7,1,1.362,"Positive non-mnemonic imagery",NA
+313,10,0,28,4,1,1.63,"Positive non-mnemonic imagery",NA
+313,10,0,35,7,1,1.483,"Positive non-mnemonic imagery",NA
+313,10,0,22,100,0,2.639,"Positive non-mnemonic imagery",NA
+313,10,0,18,30,1,3.333,"Positive non-mnemonic imagery",NA
+313,10,0,15,4,1,2.215,"Positive non-mnemonic imagery",NA
+313,10,0,32,7,1,1.576,"Positive non-mnemonic imagery",NA
+313,10,0,32,180,0,1.998,"Positive non-mnemonic imagery",NA
+313,10,0,35,60,1,1.808,"Positive non-mnemonic imagery",NA
+313,10,0,40,60,1,1.618,"Positive non-mnemonic imagery",NA
+313,10,0,25,4,1,2.105,"Positive non-mnemonic imagery",NA
+313,10,0,20,7,1,1.831,"Positive non-mnemonic imagery",NA
+313,10,0,20,180,0,1.273,"Positive non-mnemonic imagery",NA
+313,10,0,25,100,0,1.321,"Positive non-mnemonic imagery",NA
+313,10,0,18,180,0,1.59,"Positive non-mnemonic imagery",NA
+313,10,0,40,180,1,1.429,"Positive non-mnemonic imagery",NA
+314,10,0,22,4,1,3.698,NA,NA
+314,10,0,25,180,0,2.885,NA,NA
+314,10,0,18,60,0,2.796,NA,NA
+314,10,0,32,100,0,5.849,NA,NA
+314,10,0,18,30,1,4.842,NA,NA
+314,10,0,15,100,0,2.106,NA,NA
+314,10,0,18,7,1,5.174,NA,NA
+314,10,0,32,7,1,1.893,NA,NA
+314,10,0,11,180,0,1.918,NA,NA
+314,10,0,11,60,0,1.633,NA,NA
+314,10,0,40,4,1,1.946,NA,NA
+314,10,0,22,60,0,5.585,NA,NA
+314,10,0,18,100,0,1.176,NA,NA
+314,10,0,15,180,0,0.903,NA,NA
+314,10,0,11,100,0,0.775,NA,NA
+314,10,0,40,60,1,2.433,NA,NA
+314,10,0,28,7,1,1.636,NA,NA
+314,10,0,40,100,0,4.101,NA,NA
+314,10,0,22,7,1,3.686,NA,NA
+314,10,0,35,180,0,1.311,NA,NA
+314,10,0,18,180,0,1.887,NA,NA
+314,10,0,32,180,0,1.116,NA,NA
+314,10,0,20,30,0,2.784,NA,NA
+314,10,0,32,30,1,2.46,NA,NA
+314,10,0,11,30,0,3.071,NA,NA
+314,10,0,25,30,1,5.264,NA,NA
+314,10,0,20,4,1,1.372,NA,NA
+314,10,0,20,180,0,0.976,NA,NA
+314,10,0,28,180,0,1.243,NA,NA
+314,10,0,35,60,1,4.444,NA,NA
+314,10,0,18,30,0,3.978,NA,NA
+314,10,0,11,180,0,1.169,NA,NA
+314,10,0,18,100,0,1.09,NA,NA
+314,10,0,32,60,1,2.507,NA,NA
+314,10,0,25,4,1,1.033,NA,NA
+314,10,0,18,60,0,1.529,NA,NA
+314,10,0,15,30,0,2.005,NA,NA
+314,10,0,28,180,0,1.52,NA,NA
+314,10,0,28,100,0,0.952,NA,NA
+314,10,0,32,100,0,0.966,NA,NA
+314,10,0,35,7,1,1.18,NA,NA
+314,10,0,20,4,1,1.079,NA,NA
+314,10,0,18,4,1,4.571,NA,NA
+314,10,0,35,100,0,1.86,NA,NA
+314,10,0,22,100,0,1.841,NA,NA
+314,10,0,32,30,1,3.336,NA,NA
+314,10,0,22,60,0,2.089,NA,NA
+314,10,0,25,180,0,2.216,NA,NA
+314,10,0,28,30,1,2.231,NA,NA
+314,10,0,15,100,0,1.152,NA,NA
+314,10,0,25,30,1,1.859,NA,NA
+314,10,0,15,180,0,1.191,NA,NA
+314,10,0,40,100,0,1.338,NA,NA
+314,10,0,11,60,0,1.547,NA,NA
+314,10,0,32,4,1,2.093,NA,NA
+314,10,0,40,60,1,3.183,NA,NA
+314,10,0,25,60,0,1.483,NA,NA
+314,10,0,18,180,0,0.692,NA,NA
+314,10,0,32,7,1,1.153,NA,NA
+314,10,0,28,60,0,2.059,NA,NA
+314,10,0,18,4,1,3.274,"Positive non-mnemonic imagery",NA
+314,10,0,15,7,1,4.395,"Positive non-mnemonic imagery",NA
+314,10,0,28,4,1,1.63,"Positive non-mnemonic imagery",NA
+314,10,0,15,30,0,2.433,"Positive non-mnemonic imagery",NA
+314,10,0,11,7,0,1.102,"Positive non-mnemonic imagery",NA
+314,10,0,22,30,0,2.201,"Positive non-mnemonic imagery",NA
+314,10,0,25,4,1,2.081,"Positive non-mnemonic imagery",NA
+314,10,0,28,60,0,1.708,"Positive non-mnemonic imagery",NA
+314,10,0,20,100,0,1.029,"Positive non-mnemonic imagery",NA
+314,10,0,35,4,1,2.18,"Positive non-mnemonic imagery",NA
+314,10,0,32,4,1,2.111,"Positive non-mnemonic imagery",NA
+314,10,0,11,4,0,1.048,"Positive non-mnemonic imagery",NA
+314,10,0,15,4,1,1.763,"Positive non-mnemonic imagery",NA
+314,10,0,25,60,0,3.099,"Positive non-mnemonic imagery",NA
+314,10,0,15,60,0,0.951,"Positive non-mnemonic imagery",NA
+314,10,0,40,30,1,2.256,"Positive non-mnemonic imagery",NA
+314,10,0,25,100,0,1.142,"Positive non-mnemonic imagery",NA
+314,10,0,40,7,1,1.022,"Positive non-mnemonic imagery",NA
+314,10,0,20,7,1,1.48,"Positive non-mnemonic imagery",NA
+314,10,0,32,60,1,2.508,"Positive non-mnemonic imagery",NA
+314,10,0,28,100,0,1.105,"Positive non-mnemonic imagery",NA
+314,10,0,35,30,1,1.503,"Positive non-mnemonic imagery",NA
+314,10,0,20,60,0,1.446,"Positive non-mnemonic imagery",NA
+314,10,0,22,100,0,1.131,"Positive non-mnemonic imagery",NA
+314,10,0,40,180,0,2.145,"Positive non-mnemonic imagery",NA
+314,10,0,28,30,1,2.918,"Positive non-mnemonic imagery",NA
+314,10,0,25,7,1,1.133,"Positive non-mnemonic imagery",NA
+314,10,0,35,7,1,0.983,"Positive non-mnemonic imagery",NA
+314,10,0,35,100,1,1.218,"Positive non-mnemonic imagery",NA
+314,10,0,22,180,0,0.923,"Positive non-mnemonic imagery",NA
+314,10,0,22,30,1,3.693,"Positive non-mnemonic imagery",NA
+314,10,0,20,7,1,1.441,"Positive non-mnemonic imagery",NA
+314,10,0,20,60,0,3.042,"Positive non-mnemonic imagery",NA
+314,10,0,35,180,0,3.123,"Positive non-mnemonic imagery",NA
+314,10,0,35,60,1,5.497,"Positive non-mnemonic imagery",NA
+314,10,0,40,30,1,3.184,"Positive non-mnemonic imagery",NA
+314,10,0,15,60,0,2.283,"Positive non-mnemonic imagery",NA
+314,10,0,25,100,0,1.645,"Positive non-mnemonic imagery",NA
+314,10,0,25,7,1,1.794,"Positive non-mnemonic imagery",NA
+314,10,0,18,7,1,2.673,"Positive non-mnemonic imagery",NA
+314,10,0,15,4,1,1.784,"Positive non-mnemonic imagery",NA
+314,10,0,22,180,0,3.373,"Positive non-mnemonic imagery",NA
+314,10,0,20,180,0,1.852,"Positive non-mnemonic imagery",NA
+314,10,0,40,7,1,2.68,"Positive non-mnemonic imagery",NA
+314,10,0,11,100,0,1.753,"Positive non-mnemonic imagery",NA
+314,10,0,40,180,0,2.231,"Positive non-mnemonic imagery",NA
+314,10,0,11,30,0,4.978,"Positive non-mnemonic imagery",NA
+314,10,0,32,180,0,0.976,"Positive non-mnemonic imagery",NA
+314,10,0,15,7,1,1.333,"Positive non-mnemonic imagery",NA
+314,10,0,40,4,1,0.988,"Positive non-mnemonic imagery",NA
+314,10,0,35,4,1,1.73,"Positive non-mnemonic imagery",NA
+314,10,0,22,4,1,1.461,"Positive non-mnemonic imagery",NA
+314,10,0,22,7,1,0.977,"Positive non-mnemonic imagery",NA
+314,10,0,11,7,0,0.931,"Positive non-mnemonic imagery",NA
+314,10,0,28,4,1,1.975,"Positive non-mnemonic imagery",NA
+314,10,0,35,30,1,1.21,"Positive non-mnemonic imagery",NA
+314,10,0,20,100,0,1.39,"Positive non-mnemonic imagery",NA
+314,10,0,11,4,0,0.914,"Positive non-mnemonic imagery",NA
+314,10,0,20,30,1,1.257,"Positive non-mnemonic imagery",NA
+314,10,0,28,7,1,0.962,"Positive non-mnemonic imagery",NA
+315,10,0,35,60,1,1.667,NA,NA
+315,10,0,40,30,1,1.646,NA,NA
+315,10,0,18,100,0,1.691,NA,NA
+315,10,0,15,180,0,2.207,NA,NA
+315,10,0,25,180,1,2.022,NA,NA
+315,10,0,40,100,1,0.742,NA,NA
+315,10,0,18,60,1,3.029,NA,NA
+315,10,0,22,4,1,1.501,NA,NA
+315,10,0,40,4,1,0.808,NA,NA
+315,10,0,20,4,1,1.29,NA,NA
+315,10,0,40,180,1,2.131,NA,NA
+315,10,0,18,7,1,1.42,NA,NA
+315,10,0,11,7,1,1.758,NA,NA
+315,10,0,28,7,1,1.561,NA,NA
+315,10,0,22,100,1,2.123,NA,NA
+315,10,0,32,4,1,2.093,NA,NA
+315,10,0,25,60,1,1.7,NA,NA
+315,10,0,35,180,1,1.309,NA,NA
+315,10,0,20,180,1,2.771,NA,NA
+315,10,0,35,100,1,1.031,NA,NA
+315,10,0,35,7,1,1.272,NA,NA
+315,10,0,15,7,1,1.917,NA,NA
+315,10,0,40,7,1,1.028,NA,NA
+315,10,0,32,60,1,1.718,NA,NA
+315,10,0,35,30,1,1.824,NA,NA
+315,10,0,32,7,1,1.399,NA,NA
+315,10,0,28,30,1,1.095,NA,NA
+315,10,0,25,4,1,1.048,NA,NA
+315,10,0,18,30,1,1.627,NA,NA
+315,10,0,11,30,0,1.906,NA,NA
+315,10,0,32,7,1,1.944,NA,NA
+315,10,0,15,180,0,2.005,NA,NA
+315,10,0,20,7,1,1.553,NA,NA
+315,10,0,28,180,1,2.143,NA,NA
+315,10,0,20,30,1,1.264,NA,NA
+315,10,0,20,180,1,2.317,NA,NA
+315,10,0,25,30,1,1.471,NA,NA
+315,10,0,22,7,1,1.809,NA,NA
+315,10,0,18,180,1,2.744,NA,NA
+315,10,0,11,180,0,1.783,NA,NA
+315,10,0,35,60,1,1.496,NA,NA
+315,10,0,32,180,1,1.341,NA,NA
+315,10,0,40,100,1,1.397,NA,NA
+315,10,0,25,60,1,1.462,NA,NA
+315,10,0,18,30,1,1.994,NA,NA
+315,10,0,40,30,1,1.084,NA,NA
+315,10,0,22,4,1,1.04,NA,NA
+315,10,0,15,60,0,2.108,NA,NA
+315,10,0,32,60,1,1.948,NA,NA
+315,10,0,28,30,1,1.138,NA,NA
+315,10,0,25,180,1,1.591,NA,NA
+315,10,0,35,4,1,1.037,NA,NA
+315,10,0,15,30,1,2.816,NA,NA
+315,10,0,25,100,0,2.948,NA,NA
+315,10,0,15,4,1,2,NA,NA
+315,10,0,28,4,1,0.886,NA,NA
+315,10,0,40,180,1,1.406,NA,NA
+315,10,0,35,100,1,2.097,NA,NA
+315,10,0,32,4,1,0.946,NA,NA
+315,10,0,20,100,1,2.542,NA,NA
+315,10,0,11,60,0,3.144,"Positive non-mnemonic imagery",NA
+315,10,0,28,180,1,2.615,"Positive non-mnemonic imagery",NA
+315,10,0,18,4,1,1.874,"Positive non-mnemonic imagery",NA
+315,10,0,20,30,1,2.433,"Positive non-mnemonic imagery",NA
+315,10,0,11,4,1,3.038,"Positive non-mnemonic imagery",NA
+315,10,0,32,30,1,2.887,"Positive non-mnemonic imagery",NA
+315,10,0,15,100,0,2.352,"Positive non-mnemonic imagery",NA
+315,10,0,22,60,1,2.201,"Positive non-mnemonic imagery",NA
+315,10,0,20,7,1,2.088,"Positive non-mnemonic imagery",NA
+315,10,0,22,7,1,1.865,"Positive non-mnemonic imagery",NA
+315,10,0,28,60,1,1.459,"Positive non-mnemonic imagery",NA
+315,10,0,15,4,1,2.117,"Positive non-mnemonic imagery",NA
+315,10,0,35,4,1,1.856,"Positive non-mnemonic imagery",NA
+315,10,0,28,100,1,2.319,"Positive non-mnemonic imagery",NA
+315,10,0,15,30,1,3.241,"Positive non-mnemonic imagery",NA
+315,10,0,15,60,0,1.656,"Positive non-mnemonic imagery",NA
+315,10,0,20,100,1,2.716,"Positive non-mnemonic imagery",NA
+315,10,0,25,30,1,1.573,"Positive non-mnemonic imagery",NA
+315,10,0,22,180,1,2.363,"Positive non-mnemonic imagery",NA
+315,10,0,32,100,1,1.488,"Positive non-mnemonic imagery",NA
+315,10,0,28,4,1,1.309,"Positive non-mnemonic imagery",NA
+315,10,0,32,180,1,1.408,"Positive non-mnemonic imagery",NA
+315,10,0,11,100,0,1.762,"Positive non-mnemonic imagery",NA
+315,10,0,18,180,0,1.981,"Positive non-mnemonic imagery",NA
+315,10,0,22,30,1,1.356,"Positive non-mnemonic imagery",NA
+315,10,0,25,100,1,1.391,"Positive non-mnemonic imagery",NA
+315,10,0,11,180,0,1.508,"Positive non-mnemonic imagery",NA
+315,10,0,20,60,1,1.632,"Positive non-mnemonic imagery",NA
+315,10,0,25,7,1,1.398,"Positive non-mnemonic imagery",NA
+315,10,0,40,60,1,1.193,"Positive non-mnemonic imagery",NA
+315,10,0,11,100,0,1.297,"Positive non-mnemonic imagery",NA
+315,10,0,32,100,1,1.922,"Positive non-mnemonic imagery",NA
+315,10,0,22,100,1,1.234,"Positive non-mnemonic imagery",NA
+315,10,0,18,60,1,2.43,"Positive non-mnemonic imagery",NA
+315,10,0,35,180,1,1.567,"Positive non-mnemonic imagery",NA
+315,10,0,11,60,0,1.368,"Positive non-mnemonic imagery",NA
+315,10,0,11,30,0,1.591,"Positive non-mnemonic imagery",NA
+315,10,0,40,60,1,1.225,"Positive non-mnemonic imagery",NA
+315,10,0,35,30,1,1.06,"Positive non-mnemonic imagery",NA
+315,10,0,18,100,1,1.831,"Positive non-mnemonic imagery",NA
+315,10,0,15,7,1,1.414,"Positive non-mnemonic imagery",NA
+315,10,0,11,4,1,1.58,"Positive non-mnemonic imagery",NA
+315,10,0,28,7,1,1.967,"Positive non-mnemonic imagery",NA
+315,10,0,18,7,1,1.604,"Positive non-mnemonic imagery",NA
+315,10,0,20,4,1,1.083,"Positive non-mnemonic imagery",NA
+315,10,0,40,4,1,0.963,"Positive non-mnemonic imagery",NA
+315,10,0,40,7,1,0.863,"Positive non-mnemonic imagery",NA
+315,10,0,22,60,1,1.704,"Positive non-mnemonic imagery",NA
+315,10,0,25,4,1,1.325,"Positive non-mnemonic imagery",NA
+315,10,0,28,100,1,1.538,"Positive non-mnemonic imagery",NA
+315,10,0,20,60,1,1.425,"Positive non-mnemonic imagery",NA
+315,10,0,15,100,0,2.067,"Positive non-mnemonic imagery",NA
+315,10,0,22,180,1,1.854,"Positive non-mnemonic imagery",NA
+315,10,0,28,60,1,1.271,"Positive non-mnemonic imagery",NA
+315,10,0,25,7,1,1.754,"Positive non-mnemonic imagery",NA
+315,10,0,11,7,0,1.903,"Positive non-mnemonic imagery",NA
+315,10,0,18,4,1,1.661,"Positive non-mnemonic imagery",NA
+315,10,0,35,7,1,1.238,"Positive non-mnemonic imagery",NA
+315,10,0,32,30,1,0.969,"Positive non-mnemonic imagery",NA
+315,10,0,22,30,1,1.93,"Positive non-mnemonic imagery",NA
+316,10,0,25,4,1,2.577,NA,NA
+316,10,0,15,180,0,1.865,NA,NA
+316,10,0,32,60,1,2.538,NA,NA
+316,10,0,35,7,1,1.875,NA,NA
+316,10,0,25,100,0,1.855,NA,NA
+316,10,0,40,100,0,3.971,NA,NA
+316,10,0,22,180,0,2.48,NA,NA
+316,10,0,32,7,1,1.31,NA,NA
+316,10,0,20,100,0,2.019,NA,NA
+316,10,0,25,180,0,1.946,NA,NA
+316,10,0,28,7,1,2.056,NA,NA
+316,10,0,11,180,0,1.672,NA,NA
+316,10,0,25,60,1,2.251,NA,NA
+316,10,0,40,60,1,1.348,NA,NA
+316,10,0,28,180,0,1.618,NA,NA
+316,10,0,11,4,1,2.802,NA,NA
+316,10,0,15,7,1,1.85,NA,NA
+316,10,0,22,100,0,2.161,NA,NA
+316,10,0,18,60,0,2.791,NA,NA
+316,10,0,22,4,1,2.789,NA,NA
+316,10,0,35,60,1,2.109,NA,NA
+316,10,0,22,30,1,1.915,NA,NA
+316,10,0,32,180,0,1.908,NA,NA
+316,10,0,15,30,0,2.915,NA,NA
+316,10,0,40,7,1,2.645,NA,NA
+316,10,0,40,180,0,1.837,NA,NA
+316,10,0,35,180,0,1.439,NA,NA
+316,10,0,22,7,1,1.386,NA,NA
+316,10,0,20,7,1,1.221,NA,NA
+316,10,0,40,30,1,1.449,NA,NA
+316,10,0,32,60,1,2.554,NA,NA
+316,10,0,35,7,1,1.207,NA,NA
+316,10,0,40,4,1,1.424,NA,NA
+316,10,0,40,180,0,1.662,NA,NA
+316,10,0,35,4,1,1.412,NA,NA
+316,10,0,22,180,0,1.568,NA,NA
+316,10,0,20,180,0,1.558,NA,NA
+316,10,0,28,7,1,0.982,NA,NA
+316,10,0,32,30,1,1.346,NA,NA
+316,10,0,11,180,0,1.076,NA,NA
+316,10,0,20,4,1,1.563,NA,NA
+316,10,0,40,60,1,1.221,NA,NA
+316,10,0,15,180,0,1.488,NA,NA
+316,10,0,22,30,1,2.201,NA,NA
+316,10,0,11,7,1,1.408,NA,NA
+316,10,0,11,4,1,1.029,NA,NA
+316,10,0,40,100,0,1.832,NA,NA
+316,10,0,25,7,1,1.091,NA,NA
+316,10,0,35,100,0,2.061,NA,NA
+316,10,0,35,30,1,1.177,NA,NA
+316,10,0,18,30,0,1.889,NA,NA
+316,10,0,20,7,1,1.363,NA,NA
+316,10,0,25,60,0,1.861,NA,NA
+316,10,0,20,100,0,2.986,NA,NA
+316,10,0,28,60,0,3.354,NA,NA
+316,10,0,15,30,1,3.317,NA,NA
+316,10,0,18,100,0,1.347,NA,NA
+316,10,0,28,4,1,1.138,NA,NA
+316,10,0,15,7,1,1.232,NA,NA
+316,10,0,22,4,1,1.101,NA,NA
+316,10,0,11,30,0,2.23,"Positive non-mnemonic imagery",NA
+316,10,0,20,60,0,1.586,"Positive non-mnemonic imagery",NA
+316,10,0,15,100,0,1.252,"Positive non-mnemonic imagery",NA
+316,10,0,11,100,0,1.299,"Positive non-mnemonic imagery",NA
+316,10,0,11,60,0,1.37,"Positive non-mnemonic imagery",NA
+316,10,0,15,4,1,1.471,"Positive non-mnemonic imagery",NA
+316,10,0,28,100,0,3.029,"Positive non-mnemonic imagery",NA
+316,10,0,32,100,1,1.677,"Positive non-mnemonic imagery",NA
+316,10,0,18,7,1,1.5,"Positive non-mnemonic imagery",NA
+316,10,0,18,4,1,1.497,"Positive non-mnemonic imagery",NA
+316,10,0,28,4,1,1.539,"Positive non-mnemonic imagery",NA
+316,10,0,18,100,0,1.365,"Positive non-mnemonic imagery",NA
+316,10,0,25,30,1,1.947,"Positive non-mnemonic imagery",NA
+316,10,0,35,4,1,0.98,"Positive non-mnemonic imagery",NA
+316,10,0,35,30,1,1.337,"Positive non-mnemonic imagery",NA
+316,10,0,22,60,0,1.67,"Positive non-mnemonic imagery",NA
+316,10,0,32,30,0,1.174,"Positive non-mnemonic imagery",NA
+316,10,0,28,60,0,1.521,"Positive non-mnemonic imagery",NA
+316,10,0,35,100,0,1.59,"Positive non-mnemonic imagery",NA
+316,10,0,20,4,1,1.113,"Positive non-mnemonic imagery",NA
+316,10,0,18,30,0,2.113,"Positive non-mnemonic imagery",NA
+316,10,0,18,180,0,1.171,"Positive non-mnemonic imagery",NA
+316,10,0,28,30,1,1.606,"Positive non-mnemonic imagery",NA
+316,10,0,15,60,0,2.018,"Positive non-mnemonic imagery",NA
+316,10,0,25,7,1,1.399,"Positive non-mnemonic imagery",NA
+316,10,0,40,4,1,1.194,"Positive non-mnemonic imagery",NA
+316,10,0,32,4,1,1.37,"Positive non-mnemonic imagery",NA
+316,10,0,20,30,1,2.807,"Positive non-mnemonic imagery",NA
+316,10,0,11,7,1,1.579,"Positive non-mnemonic imagery",NA
+316,10,0,20,180,0,1.23,"Positive non-mnemonic imagery",NA
+316,10,0,15,4,1,1.777,"Positive non-mnemonic imagery",NA
+316,10,0,25,100,0,1.327,"Positive non-mnemonic imagery",NA
+316,10,0,11,30,0,1.466,"Positive non-mnemonic imagery",NA
+316,10,0,28,100,0,1.121,"Positive non-mnemonic imagery",NA
+316,10,0,25,180,0,1.497,"Positive non-mnemonic imagery",NA
+316,10,0,40,30,1,1.419,"Positive non-mnemonic imagery",NA
+316,10,0,18,180,0,1.966,"Positive non-mnemonic imagery",NA
+316,10,0,28,30,0,2.088,"Positive non-mnemonic imagery",NA
+316,10,0,20,60,0,1.252,"Positive non-mnemonic imagery",NA
+316,10,0,11,60,0,1.235,"Positive non-mnemonic imagery",NA
+316,10,0,28,180,0,1.145,"Positive non-mnemonic imagery",NA
+316,10,0,25,4,1,1.007,"Positive non-mnemonic imagery",NA
+316,10,0,11,100,0,1.248,"Positive non-mnemonic imagery",NA
+316,10,0,32,4,1,1.456,"Positive non-mnemonic imagery",NA
+316,10,0,40,7,1,1.283,"Positive non-mnemonic imagery",NA
+316,10,0,18,7,1,1.577,"Positive non-mnemonic imagery",NA
+316,10,0,18,60,0,1.568,"Positive non-mnemonic imagery",NA
+316,10,0,15,60,0,1.698,"Positive non-mnemonic imagery",NA
+316,10,0,22,100,0,1.368,"Positive non-mnemonic imagery",NA
+316,10,0,32,180,0,1.404,"Positive non-mnemonic imagery",NA
+316,10,0,22,60,0,1.653,"Positive non-mnemonic imagery",NA
+316,10,0,35,180,0,1.489,"Positive non-mnemonic imagery",NA
+316,10,0,18,4,1,1.363,"Positive non-mnemonic imagery",NA
+316,10,0,15,100,0,1.909,"Positive non-mnemonic imagery",NA
+316,10,0,20,30,1,2.057,"Positive non-mnemonic imagery",NA
+316,10,0,25,30,1,1.982,"Positive non-mnemonic imagery",NA
+316,10,0,22,7,1,1.466,"Positive non-mnemonic imagery",NA
+316,10,0,32,7,1,1.152,"Positive non-mnemonic imagery",NA
+316,10,0,35,60,0,1.271,"Positive non-mnemonic imagery",NA
+316,10,0,32,100,0,1.205,"Positive non-mnemonic imagery",NA
+317,10,0,32,180,0,2.726,NA,NA
+317,10,0,11,180,0,1.628,NA,NA
+317,10,0,32,60,1,2.437,NA,NA
+317,10,0,22,100,0,2.831,NA,NA
+317,10,0,20,4,1,2.337,NA,NA
+317,10,0,18,100,0,2.441,NA,NA
+317,10,0,18,30,1,2.28,NA,NA
+317,10,0,35,100,1,3.522,NA,NA
+317,10,0,22,7,1,1.7,NA,NA
+317,10,0,32,100,1,3.624,NA,NA
+317,10,0,20,100,0,2.218,NA,NA
+317,10,0,25,30,1,2.795,NA,NA
+317,10,0,25,7,1,2.18,NA,NA
+317,10,0,28,4,1,1.722,NA,NA
+317,10,0,28,30,1,1.709,NA,NA
+317,10,0,15,100,0,2.023,NA,NA
+317,10,0,25,180,0,2.6,NA,NA
+317,10,0,15,4,1,2.104,NA,NA
+317,10,0,28,7,1,1.93,NA,NA
+317,10,0,40,30,1,1.701,NA,NA
+317,10,0,18,4,1,2.252,NA,NA
+317,10,0,22,4,1,1.586,NA,NA
+317,10,0,25,100,0,2.968,NA,NA
+317,10,0,40,60,1,2.217,NA,NA
+317,10,0,40,100,0,3.295,NA,NA
+317,10,0,11,4,0,1.431,NA,NA
+317,10,0,11,100,0,1.297,NA,NA
+317,10,0,28,180,0,2.299,NA,NA
+317,10,0,11,60,0,1.479,NA,NA
+317,10,0,20,60,1,2.903,NA,NA
+317,10,0,40,4,1,1.99,NA,NA
+317,10,0,18,4,1,1.844,NA,NA
+317,10,0,15,180,0,1.469,NA,NA
+317,10,0,18,7,1,1.672,NA,NA
+317,10,0,28,4,1,1.676,NA,NA
+317,10,0,15,100,0,2.051,NA,NA
+317,10,0,15,4,1,1.831,NA,NA
+317,10,0,20,30,1,1.676,NA,NA
+317,10,0,40,30,1,1.476,NA,NA
+317,10,0,28,180,0,2.048,NA,NA
+317,10,0,32,4,1,1.145,NA,NA
+317,10,0,22,180,0,2.238,NA,NA
+317,10,0,22,100,0,2.11,NA,NA
+317,10,0,28,7,1,1.541,NA,NA
+317,10,0,20,4,1,2.107,NA,NA
+317,10,0,22,30,1,2.201,NA,NA
+317,10,0,18,30,1,3.075,NA,NA
+317,10,0,28,60,1,2.507,NA,NA
+317,10,0,40,7,1,2.028,NA,NA
+317,10,0,25,4,1,1.235,NA,NA
+317,10,0,32,100,0,1.901,NA,NA
+317,10,0,11,30,0,1.638,NA,NA
+317,10,0,11,180,0,1.127,NA,NA
+317,10,0,11,7,0,1.407,NA,NA
+317,10,0,20,100,0,1.823,NA,NA
+317,10,0,25,30,1,1.989,NA,NA
+317,10,0,32,7,1,1.879,NA,NA
+317,10,0,11,60,0,1.108,NA,NA
+317,10,0,32,60,1,1.77,NA,NA
+317,10,0,15,30,0,1.55,NA,NA
+317,10,0,40,180,1,4.017,"Positive non-mnemonic imagery",NA
+317,10,0,40,7,1,1.926,"Positive non-mnemonic imagery",NA
+317,10,0,20,30,1,2.691,"Positive non-mnemonic imagery",NA
+317,10,0,32,4,1,2.643,"Positive non-mnemonic imagery",NA
+317,10,0,15,180,0,2.784,"Positive non-mnemonic imagery",NA
+317,10,0,11,30,0,1.447,"Positive non-mnemonic imagery",NA
+317,10,0,28,100,1,4.085,"Positive non-mnemonic imagery",NA
+317,10,0,40,4,1,1.441,"Positive non-mnemonic imagery",NA
+317,10,0,32,7,1,1.913,"Positive non-mnemonic imagery",NA
+317,10,0,35,60,1,2.564,"Positive non-mnemonic imagery",NA
+317,10,0,18,7,1,2.364,"Positive non-mnemonic imagery",NA
+317,10,0,20,180,0,2.254,"Positive non-mnemonic imagery",NA
+317,10,0,20,7,1,1.998,"Positive non-mnemonic imagery",NA
+317,10,0,15,7,1,1.687,"Positive non-mnemonic imagery",NA
+317,10,0,22,60,1,2.215,"Positive non-mnemonic imagery",NA
+317,10,0,35,30,1,1.706,"Positive non-mnemonic imagery",NA
+317,10,0,25,60,1,3.181,"Positive non-mnemonic imagery",NA
+317,10,0,11,7,0,2.077,"Positive non-mnemonic imagery",NA
+317,10,0,35,180,0,3.145,"Positive non-mnemonic imagery",NA
+317,10,0,32,30,1,2.446,"Positive non-mnemonic imagery",NA
+317,10,0,15,60,0,2.161,"Positive non-mnemonic imagery",NA
+317,10,0,28,60,1,1.8,"Positive non-mnemonic imagery",NA
+317,10,0,18,60,0,2.635,"Positive non-mnemonic imagery",NA
+317,10,0,35,4,1,2.053,"Positive non-mnemonic imagery",NA
+317,10,0,25,4,1,2.628,"Positive non-mnemonic imagery",NA
+317,10,0,15,30,0,2.681,"Positive non-mnemonic imagery",NA
+317,10,0,22,180,0,2.101,"Positive non-mnemonic imagery",NA
+317,10,0,18,180,0,1.987,"Positive non-mnemonic imagery",NA
+317,10,0,35,7,1,1.716,"Positive non-mnemonic imagery",NA
+317,10,0,22,30,1,2.435,"Positive non-mnemonic imagery",NA
+317,10,0,40,60,1,2.31,"Positive non-mnemonic imagery",NA
+317,10,0,35,30,1,2.524,"Positive non-mnemonic imagery",NA
+317,10,0,35,4,1,1.564,"Positive non-mnemonic imagery",NA
+317,10,0,35,180,0,1.956,"Positive non-mnemonic imagery",NA
+317,10,0,22,7,1,1.78,"Positive non-mnemonic imagery",NA
+317,10,0,18,100,0,2.624,"Positive non-mnemonic imagery",NA
+317,10,0,15,7,1,2.124,"Positive non-mnemonic imagery",NA
+317,10,0,11,100,0,1.713,"Positive non-mnemonic imagery",NA
+317,10,0,32,30,1,2.189,"Positive non-mnemonic imagery",NA
+317,10,0,22,4,1,1.382,"Positive non-mnemonic imagery",NA
+317,10,0,25,7,1,1.575,"Positive non-mnemonic imagery",NA
+317,10,0,20,60,0,2.75,"Positive non-mnemonic imagery",NA
+317,10,0,18,60,0,2.655,"Positive non-mnemonic imagery",NA
+317,10,0,25,180,0,2.196,"Positive non-mnemonic imagery",NA
+317,10,0,25,60,1,2.766,"Positive non-mnemonic imagery",NA
+317,10,0,40,180,0,2.578,"Positive non-mnemonic imagery",NA
+317,10,0,22,60,1,3.429,"Positive non-mnemonic imagery",NA
+317,10,0,28,100,0,2.946,"Positive non-mnemonic imagery",NA
+317,10,0,11,4,0,1.834,"Positive non-mnemonic imagery",NA
+317,10,0,32,180,0,2.053,"Positive non-mnemonic imagery",NA
+317,10,0,28,30,1,1.908,"Positive non-mnemonic imagery",NA
+317,10,0,35,7,1,1.617,"Positive non-mnemonic imagery",NA
+317,10,0,35,100,0,2.205,"Positive non-mnemonic imagery",NA
+317,10,0,25,100,0,2.105,"Positive non-mnemonic imagery",NA
+317,10,0,18,180,0,1.771,"Positive non-mnemonic imagery",NA
+317,10,0,20,180,0,1.683,"Positive non-mnemonic imagery",NA
+317,10,0,40,100,1,2.511,"Positive non-mnemonic imagery",NA
+317,10,0,20,7,1,1.565,"Positive non-mnemonic imagery",NA
+317,10,0,15,60,0,2.021,"Positive non-mnemonic imagery",NA
+317,10,0,35,60,1,2.278,"Positive non-mnemonic imagery",NA
+318,10,0,32,4,1,5.552,NA,NA
+318,10,0,11,100,0,2.917,NA,NA
+318,10,0,20,4,1,4.128,NA,NA
+318,10,0,15,30,0,5.393,NA,NA
+318,10,0,32,100,0,2.764,NA,NA
+318,10,0,20,7,1,4.274,NA,NA
+318,10,0,40,7,1,4.908,NA,NA
+318,10,0,25,180,0,2.95,NA,NA
+318,10,0,40,4,1,2.72,NA,NA
+318,10,0,18,60,0,3.797,NA,NA
+318,10,0,32,60,0,2.916,NA,NA
+318,10,0,25,4,1,2.319,NA,NA
+318,10,0,20,100,0,3.121,NA,NA
+318,10,0,15,180,0,2.133,NA,NA
+318,10,0,35,60,0,3.033,NA,NA
+318,10,0,22,100,0,2.145,NA,NA
+318,10,0,40,100,0,2.167,NA,NA
+318,10,0,18,30,0,5.581,NA,NA
+318,10,0,28,100,0,2.481,NA,NA
+318,10,0,25,7,1,3.561,NA,NA
+318,10,0,35,180,0,3.006,NA,NA
+318,10,0,32,7,1,3.558,NA,NA
+318,10,0,20,30,0,2.889,NA,NA
+318,10,0,35,4,1,2.014,NA,NA
+318,10,0,18,7,1,6.622,NA,NA
+318,10,0,11,30,0,1.879,NA,NA
+318,10,0,20,180,0,2.289,NA,NA
+318,10,0,35,7,1,2.441,NA,NA
+318,10,0,25,30,0,2.583,NA,NA
+318,10,0,32,180,0,3.298,NA,NA
+318,10,0,25,7,1,4.428,NA,NA
+318,10,0,32,180,0,1.735,NA,NA
+318,10,0,11,60,0,2.352,NA,NA
+318,10,0,40,100,0,1.456,NA,NA
+318,10,0,32,100,0,1.762,NA,NA
+318,10,0,28,100,0,2.116,NA,NA
+318,10,0,35,4,1,3.748,NA,NA
+318,10,0,35,30,0,2.741,NA,NA
+318,10,0,15,30,0,2.098,NA,NA
+318,10,0,32,4,1,3.435,NA,NA
+318,10,0,22,100,0,2.243,NA,NA
+318,10,0,20,60,0,2.116,NA,NA
+318,10,0,28,30,0,2.506,NA,NA
+318,10,0,11,180,0,1.914,NA,NA
+318,10,0,35,100,0,1.885,NA,NA
+318,10,0,25,60,0,2.032,NA,NA
+318,10,0,20,4,1,2.449,NA,NA
+318,10,0,28,7,1,2.458,NA,NA
+318,10,0,22,60,0,2.664,NA,NA
+318,10,0,18,60,0,1.476,NA,NA
+318,10,0,18,100,0,1.485,NA,NA
+318,10,0,40,4,1,1.859,NA,NA
+318,10,0,32,60,0,1.526,NA,NA
+318,10,0,18,180,0,1.757,NA,NA
+318,10,0,40,30,0,2.163,NA,NA
+318,10,0,35,7,1,2.7,NA,NA
+318,10,0,20,180,0,1.607,NA,NA
+318,10,0,28,4,1,1.791,NA,NA
+318,10,0,40,180,0,2.021,NA,NA
+318,10,0,25,30,0,3.333,NA,NA
+318,10,0,18,100,0,2.323,"Positive non-mnemonic imagery",NA
+318,10,0,28,60,0,2.294,"Positive non-mnemonic imagery",NA
+318,10,0,22,7,1,3.443,"Positive non-mnemonic imagery",NA
+318,10,0,22,180,0,1.956,"Positive non-mnemonic imagery",NA
+318,10,0,18,180,0,1.232,"Positive non-mnemonic imagery",NA
+318,10,0,35,100,0,2.916,"Positive non-mnemonic imagery",NA
+318,10,0,40,30,0,2.434,"Positive non-mnemonic imagery",NA
+318,10,0,40,180,0,2.515,"Positive non-mnemonic imagery",NA
+318,10,0,11,60,0,2.333,"Positive non-mnemonic imagery",NA
+318,10,0,22,4,1,2.879,"Positive non-mnemonic imagery",NA
+318,10,0,11,4,0,2.897,"Positive non-mnemonic imagery",NA
+318,10,0,32,30,0,2.004,"Positive non-mnemonic imagery",NA
+318,10,0,22,60,0,1.77,"Positive non-mnemonic imagery",NA
+318,10,0,15,7,1,2.462,"Positive non-mnemonic imagery",NA
+318,10,0,15,100,0,1.812,"Positive non-mnemonic imagery",NA
+318,10,0,15,60,0,1.849,"Positive non-mnemonic imagery",NA
+318,10,0,20,60,0,2.573,"Positive non-mnemonic imagery",NA
+318,10,0,35,30,0,2.598,"Positive non-mnemonic imagery",NA
+318,10,0,28,7,0,2.555,"Positive non-mnemonic imagery",NA
+318,10,0,25,60,0,2.316,"Positive non-mnemonic imagery",NA
+318,10,0,11,180,0,1.921,"Positive non-mnemonic imagery",NA
+318,10,0,28,30,0,2.113,"Positive non-mnemonic imagery",NA
+318,10,0,22,30,0,3.443,"Positive non-mnemonic imagery",NA
+318,10,0,28,180,0,1.529,"Positive non-mnemonic imagery",NA
+318,10,0,11,7,1,5.543,"Positive non-mnemonic imagery",NA
+318,10,0,25,100,0,2.794,"Positive non-mnemonic imagery",NA
+318,10,0,15,4,1,2.256,"Positive non-mnemonic imagery",NA
+318,10,0,40,60,0,1.952,"Positive non-mnemonic imagery",NA
+318,10,0,28,4,1,2.401,"Positive non-mnemonic imagery",NA
+318,10,0,18,4,1,1.988,"Positive non-mnemonic imagery",NA
+318,10,0,28,60,0,2.205,"Positive non-mnemonic imagery",NA
+318,10,0,40,60,0,1.951,"Positive non-mnemonic imagery",NA
+318,10,0,35,60,0,1.736,"Positive non-mnemonic imagery",NA
+318,10,0,40,7,1,2.223,"Positive non-mnemonic imagery",NA
+318,10,0,32,7,1,2.167,"Positive non-mnemonic imagery",NA
+318,10,0,11,7,0,4.276,"Positive non-mnemonic imagery",NA
+318,10,0,11,100,0,2.517,"Positive non-mnemonic imagery",NA
+318,10,0,25,180,0,2.116,"Positive non-mnemonic imagery",NA
+318,10,0,22,180,0,1.633,"Positive non-mnemonic imagery",NA
+318,10,0,20,100,0,2.71,"Positive non-mnemonic imagery",NA
+318,10,0,11,4,0,4.621,"Positive non-mnemonic imagery",NA
+318,10,0,35,180,0,1.677,"Positive non-mnemonic imagery",NA
+318,10,0,15,180,0,2.029,"Positive non-mnemonic imagery",NA
+318,10,0,20,7,1,2.46,"Positive non-mnemonic imagery",NA
+318,10,0,18,7,1,2.707,"Positive non-mnemonic imagery",NA
+318,10,0,28,180,0,1.828,"Positive non-mnemonic imagery",NA
+318,10,0,22,30,0,1.962,"Positive non-mnemonic imagery",NA
+318,10,0,22,4,1,4.151,"Positive non-mnemonic imagery",NA
+318,10,0,25,100,0,2.054,"Positive non-mnemonic imagery",NA
+318,10,0,15,4,1,1.931,"Positive non-mnemonic imagery",NA
+318,10,0,20,30,0,2.695,"Positive non-mnemonic imagery",NA
+318,10,0,18,30,0,2.097,"Positive non-mnemonic imagery",NA
+318,10,0,15,60,0,1.752,"Positive non-mnemonic imagery",NA
+318,10,0,25,4,1,2.314,"Positive non-mnemonic imagery",NA
+318,10,0,18,4,1,2.49,"Positive non-mnemonic imagery",NA
+318,10,0,15,100,0,1.454,"Positive non-mnemonic imagery",NA
+318,10,0,11,30,0,1.669,"Positive non-mnemonic imagery",NA
+318,10,0,32,30,0,1.772,"Positive non-mnemonic imagery",NA
+318,10,0,15,7,1,1.933,"Positive non-mnemonic imagery",NA
+318,10,0,22,7,1,1.932,"Positive non-mnemonic imagery",NA
+319,10,0,15,4,1,1.644,NA,NA
+319,10,0,11,60,0,2.097,NA,NA
+319,10,0,40,7,1,1.696,NA,NA
+319,10,0,32,7,1,1.939,NA,NA
+319,10,0,18,180,0,2.533,NA,NA
+319,10,0,11,30,0,2.256,NA,NA
+319,10,0,25,180,0,3.22,NA,NA
+319,10,0,35,100,0,1.704,NA,NA
+319,10,0,22,30,1,3.11,NA,NA
+319,10,0,25,7,1,1.254,NA,NA
+319,10,0,28,60,1,1.541,NA,NA
+319,10,0,15,100,0,1.63,NA,NA
+319,10,0,25,100,0,2.383,NA,NA
+319,10,0,18,7,1,1.578,NA,NA
+319,10,0,25,60,1,2.914,NA,NA
+319,10,0,32,60,1,1.768,NA,NA
+319,10,0,20,60,0,3.168,NA,NA
+319,10,0,15,30,0,3.51,NA,NA
+319,10,0,32,180,0,2.639,NA,NA
+319,10,0,22,7,1,2.092,NA,NA
+319,10,0,28,4,1,1.312,NA,NA
+319,10,0,20,100,0,2.013,NA,NA
+319,10,0,35,4,1,2.033,NA,NA
+319,10,0,11,7,1,3.214,NA,NA
+319,10,0,22,100,0,1.89,NA,NA
+319,10,0,40,60,1,1.664,NA,NA
+319,10,0,18,60,0,2.583,NA,NA
+319,10,0,15,7,1,2.715,NA,NA
+319,10,0,18,4,1,2.295,NA,NA
+319,10,0,35,60,1,2.064,NA,NA
+319,10,0,32,7,1,1.549,NA,NA
+319,10,0,25,180,0,1.763,NA,NA
+319,10,0,18,180,0,1.551,NA,NA
+319,10,0,28,7,1,1.846,NA,NA
+319,10,0,20,4,1,1.374,NA,NA
+319,10,0,18,4,1,1.895,NA,NA
+319,10,0,35,7,1,1.345,NA,NA
+319,10,0,40,180,0,1.412,NA,NA
+319,10,0,20,100,0,1.596,NA,NA
+319,10,0,15,30,1,2.033,NA,NA
+319,10,0,22,60,1,3.519,NA,NA
+319,10,0,35,4,1,1.773,NA,NA
+319,10,0,22,180,0,2.158,NA,NA
+319,10,0,20,7,1,1.744,NA,NA
+319,10,0,15,180,0,1.648,NA,NA
+319,10,0,18,7,1,1.868,NA,NA
+319,10,0,35,60,1,2.047,NA,NA
+319,10,0,32,4,1,1.728,NA,NA
+319,10,0,15,100,0,3.889,NA,NA
+319,10,0,22,30,1,1.59,NA,NA
+319,10,0,15,4,1,1.728,NA,NA
+319,10,0,20,60,1,1.865,NA,NA
+319,10,0,15,7,1,1.979,NA,NA
+319,10,0,25,100,0,2.07,NA,NA
+319,10,0,40,4,1,10.433,NA,NA
+319,10,0,28,4,1,1.671,NA,NA
+319,10,0,11,7,1,1.943,NA,NA
+319,10,0,28,180,0,1.703,NA,NA
+319,10,0,28,100,0,1.442,NA,NA
+319,10,0,28,30,1,1.692,NA,NA
+319,10,0,25,30,1,2.459,"Positive non-mnemonic imagery",NA
+319,10,0,20,30,0,3.111,"Positive non-mnemonic imagery",NA
+319,10,0,22,180,0,3.313,"Positive non-mnemonic imagery",NA
+319,10,0,35,30,1,2.574,"Positive non-mnemonic imagery",NA
+319,10,0,40,30,1,2.091,"Positive non-mnemonic imagery",NA
+319,10,0,22,60,0,2.459,"Positive non-mnemonic imagery",NA
+319,10,0,11,4,1,3.322,"Positive non-mnemonic imagery",NA
+319,10,0,20,180,0,2.873,"Positive non-mnemonic imagery",NA
+319,10,0,35,180,1,2.262,"Positive non-mnemonic imagery",NA
+319,10,0,40,4,1,1.709,"Positive non-mnemonic imagery",NA
+319,10,0,15,180,0,2.758,"Positive non-mnemonic imagery",NA
+319,10,0,32,30,1,1.797,"Positive non-mnemonic imagery",NA
+319,10,0,28,180,1,2.501,"Positive non-mnemonic imagery",NA
+319,10,0,11,100,0,1.897,"Positive non-mnemonic imagery",NA
+319,10,0,18,30,1,4.076,"Positive non-mnemonic imagery",NA
+319,10,0,35,7,1,1.811,"Positive non-mnemonic imagery",NA
+319,10,0,20,7,1,3.089,"Positive non-mnemonic imagery",NA
+319,10,0,40,100,0,5.607,"Positive non-mnemonic imagery",NA
+319,10,0,11,180,0,2.654,"Positive non-mnemonic imagery",NA
+319,10,0,20,4,1,1.561,"Positive non-mnemonic imagery",NA
+319,10,0,32,100,0,3.703,"Positive non-mnemonic imagery",NA
+319,10,0,25,4,1,2.56,"Positive non-mnemonic imagery",NA
+319,10,0,28,7,1,1.582,"Positive non-mnemonic imagery",NA
+319,10,0,28,30,1,1.495,"Positive non-mnemonic imagery",NA
+319,10,0,15,60,0,2.976,"Positive non-mnemonic imagery",NA
+319,10,0,28,100,0,2.024,"Positive non-mnemonic imagery",NA
+319,10,0,18,100,0,2.2,"Positive non-mnemonic imagery",NA
+319,10,0,40,180,0,2.376,"Positive non-mnemonic imagery",NA
+319,10,0,32,4,1,2.447,"Positive non-mnemonic imagery",NA
+319,10,0,22,4,1,1.879,"Positive non-mnemonic imagery",NA
+319,10,0,32,100,0,1.922,"Positive non-mnemonic imagery",NA
+319,10,0,11,180,0,2.426,"Positive non-mnemonic imagery",NA
+319,10,0,25,30,1,1.823,"Positive non-mnemonic imagery",NA
+319,10,0,40,100,0,1.504,"Positive non-mnemonic imagery",NA
+319,10,0,40,60,1,1.567,"Positive non-mnemonic imagery",NA
+319,10,0,40,7,1,1.533,"Positive non-mnemonic imagery",NA
+319,10,0,32,60,1,2.041,"Positive non-mnemonic imagery",NA
+319,10,0,35,100,0,1.543,"Positive non-mnemonic imagery",NA
+319,10,0,18,30,1,4.607,"Positive non-mnemonic imagery",NA
+319,10,0,25,7,1,1.153,"Positive non-mnemonic imagery",NA
+319,10,0,35,180,0,1.713,"Positive non-mnemonic imagery",NA
+319,10,0,11,100,0,4.782,"Positive non-mnemonic imagery",NA
+319,10,0,18,60,1,4.128,"Positive non-mnemonic imagery",NA
+319,10,0,25,60,1,1.316,"Positive non-mnemonic imagery",NA
+319,10,0,11,30,1,2.254,"Positive non-mnemonic imagery",NA
+319,10,0,22,7,1,1.665,"Positive non-mnemonic imagery",NA
+319,10,0,20,180,0,2.54,"Positive non-mnemonic imagery",NA
+319,10,0,28,60,1,1.693,"Positive non-mnemonic imagery",NA
+319,10,0,11,60,0,3.304,"Positive non-mnemonic imagery",NA
+319,10,0,35,30,1,1.89,"Positive non-mnemonic imagery",NA
+319,10,0,25,4,1,1.411,"Positive non-mnemonic imagery",NA
+319,10,0,20,30,1,2.233,"Positive non-mnemonic imagery",NA
+319,10,0,32,180,0,2.369,"Positive non-mnemonic imagery",NA
+319,10,0,40,30,1,1.962,"Positive non-mnemonic imagery",NA
+319,10,0,32,30,1,2.091,"Positive non-mnemonic imagery",NA
+319,10,0,11,4,1,2.108,"Positive non-mnemonic imagery",NA
+319,10,0,15,60,0,3.287,"Positive non-mnemonic imagery",NA
+319,10,0,18,100,0,2.21,"Positive non-mnemonic imagery",NA
+319,10,0,22,100,0,1.932,"Positive non-mnemonic imagery",NA
+319,10,0,22,4,1,0.995,"Positive non-mnemonic imagery",NA
+320,10,0,22,180,0,2.737,NA,NA
+320,10,0,18,4,1,2.035,NA,NA
+320,10,0,15,60,0,2.696,NA,NA
+320,10,0,22,30,1,2.715,NA,NA
+320,10,0,20,4,1,1.3,NA,NA
+320,10,0,20,30,1,1.532,NA,NA
+320,10,0,35,60,1,2.205,NA,NA
+320,10,0,40,180,1,3.827,NA,NA
+320,10,0,11,30,0,1.486,NA,NA
+320,10,0,18,100,0,1.808,NA,NA
+320,10,0,32,180,1,2.857,NA,NA
+320,10,0,35,4,1,1.581,NA,NA
+320,10,0,22,100,1,3.185,NA,NA
+320,10,0,18,60,1,2.504,NA,NA
+320,10,0,15,4,1,1.596,NA,NA
+320,10,0,25,100,1,2.055,NA,NA
+320,10,0,15,180,0,1.522,NA,NA
+320,10,0,11,100,0,0.86,NA,NA
+320,10,0,18,180,0,2.281,NA,NA
+320,10,0,28,4,1,1.619,NA,NA
+320,10,0,25,4,1,0.748,NA,NA
+320,10,0,28,100,1,2.951,NA,NA
+320,10,0,32,4,1,1.254,NA,NA
+320,10,0,22,4,1,1.058,NA,NA
+320,10,0,20,60,1,2.346,NA,NA
+320,10,0,25,60,1,1.31,NA,NA
+320,10,0,40,4,1,0.927,NA,NA
+320,10,0,25,30,1,2.353,NA,NA
+320,10,0,11,180,0,1.316,NA,NA
+320,10,0,20,100,0,2.114,NA,NA
+320,10,0,32,60,1,1.889,NA,NA
+320,10,0,32,100,0,2.181,NA,NA
+320,10,0,35,100,0,2.634,NA,NA
+320,10,0,40,100,1,1.463,NA,NA
+320,10,0,18,60,0,2.71,NA,NA
+320,10,0,40,7,1,0.886,NA,NA
+320,10,0,32,7,1,2.027,NA,NA
+320,10,0,11,100,0,1.561,NA,NA
+320,10,0,20,4,1,1.441,NA,NA
+320,10,0,28,60,1,1.903,NA,NA
+320,10,0,25,7,1,0.919,NA,NA
+320,10,0,25,180,0,1.39,NA,NA
+320,10,0,22,180,0,1.322,NA,NA
+320,10,0,18,180,0,1.401,NA,NA
+320,10,0,20,100,0,1.38,NA,NA
+320,10,0,11,4,1,2.368,NA,NA
+320,10,0,18,4,1,1.172,NA,NA
+320,10,0,25,4,1,0.842,NA,NA
+320,10,0,15,60,1,2.134,NA,NA
+320,10,0,40,30,1,2.386,NA,NA
+320,10,0,40,4,1,1.825,NA,NA
+320,10,0,15,180,0,1.729,NA,NA
+320,10,0,28,180,0,1.489,NA,NA
+320,10,0,28,7,1,1.323,NA,NA
+320,10,0,15,7,1,1.702,NA,NA
+320,10,0,35,180,0,1.998,NA,NA
+320,10,0,11,60,0,1.303,NA,NA
+320,10,0,20,7,1,1.168,NA,NA
+320,10,0,28,4,1,1.241,NA,NA
+320,10,0,22,7,1,1.213,NA,NA
+320,10,0,15,7,1,1.141,"Positive non-mnemonic imagery",NA
+320,10,0,15,30,1,1.941,"Positive non-mnemonic imagery",NA
+320,10,0,28,60,1,1.672,"Positive non-mnemonic imagery",NA
+320,10,0,35,180,0,1.771,"Positive non-mnemonic imagery",NA
+320,10,0,18,30,1,1.584,"Positive non-mnemonic imagery",NA
+320,10,0,35,100,1,1.824,"Positive non-mnemonic imagery",NA
+320,10,0,35,30,1,2.103,"Positive non-mnemonic imagery",NA
+320,10,0,32,7,1,1.871,"Positive non-mnemonic imagery",NA
+320,10,0,11,4,1,1.707,"Positive non-mnemonic imagery",NA
+320,10,0,15,100,0,1.449,"Positive non-mnemonic imagery",NA
+320,10,0,40,60,1,1.538,"Positive non-mnemonic imagery",NA
+320,10,0,20,7,1,1.104,"Positive non-mnemonic imagery",NA
+320,10,0,11,7,1,2.17,"Positive non-mnemonic imagery",NA
+320,10,0,20,180,0,1.47,"Positive non-mnemonic imagery",NA
+320,10,0,40,100,0,1.272,"Positive non-mnemonic imagery",NA
+320,10,0,11,60,0,1.467,"Positive non-mnemonic imagery",NA
+320,10,0,32,100,1,2.962,"Positive non-mnemonic imagery",NA
+320,10,0,28,7,1,0.911,"Positive non-mnemonic imagery",NA
+320,10,0,28,30,1,1.879,"Positive non-mnemonic imagery",NA
+320,10,0,18,7,1,1.191,"Positive non-mnemonic imagery",NA
+320,10,0,22,7,1,1.484,"Positive non-mnemonic imagery",NA
+320,10,0,25,7,1,1.032,"Positive non-mnemonic imagery",NA
+320,10,0,32,60,1,2.208,"Positive non-mnemonic imagery",NA
+320,10,0,32,30,1,1.436,"Positive non-mnemonic imagery",NA
+320,10,0,40,7,1,1.717,"Positive non-mnemonic imagery",NA
+320,10,0,22,60,1,2.468,"Positive non-mnemonic imagery",NA
+320,10,0,40,30,1,1.441,"Positive non-mnemonic imagery",NA
+320,10,0,35,7,1,1.171,"Positive non-mnemonic imagery",NA
+320,10,0,28,180,0,1.395,"Positive non-mnemonic imagery",NA
+320,10,0,25,180,0,2.224,"Positive non-mnemonic imagery",NA
+320,10,0,15,4,1,1.286,"Positive non-mnemonic imagery",NA
+320,10,0,32,30,1,1.424,"Positive non-mnemonic imagery",NA
+320,10,0,40,180,0,0.847,"Positive non-mnemonic imagery",NA
+320,10,0,25,60,1,1.435,"Positive non-mnemonic imagery",NA
+320,10,0,15,30,1,1.841,"Positive non-mnemonic imagery",NA
+320,10,0,18,7,1,1.065,"Positive non-mnemonic imagery",NA
+320,10,0,28,100,0,1.496,"Positive non-mnemonic imagery",NA
+320,10,0,22,100,0,1.563,"Positive non-mnemonic imagery",NA
+320,10,0,20,180,0,1.033,"Positive non-mnemonic imagery",NA
+320,10,0,35,30,1,2.077,"Positive non-mnemonic imagery",NA
+320,10,0,18,100,0,1.077,"Positive non-mnemonic imagery",NA
+320,10,0,40,60,1,1.311,"Positive non-mnemonic imagery",NA
+320,10,0,35,7,1,1.582,"Positive non-mnemonic imagery",NA
+320,10,0,22,30,1,1.469,"Positive non-mnemonic imagery",NA
+320,10,0,20,60,1,1.924,"Positive non-mnemonic imagery",NA
+320,10,0,25,30,1,1.426,"Positive non-mnemonic imagery",NA
+320,10,0,11,180,0,1.179,"Positive non-mnemonic imagery",NA
+320,10,0,11,7,1,2.322,"Positive non-mnemonic imagery",NA
+320,10,0,11,30,0,1.909,"Positive non-mnemonic imagery",NA
+320,10,0,22,60,1,1.859,"Positive non-mnemonic imagery",NA
+320,10,0,18,30,1,1.489,"Positive non-mnemonic imagery",NA
+320,10,0,32,4,1,1.127,"Positive non-mnemonic imagery",NA
+320,10,0,20,30,1,2.053,"Positive non-mnemonic imagery",NA
+320,10,0,35,4,1,0.82,"Positive non-mnemonic imagery",NA
+320,10,0,35,60,1,2.028,"Positive non-mnemonic imagery",NA
+320,10,0,28,30,1,1.51,"Positive non-mnemonic imagery",NA
+320,10,0,22,4,1,1.791,"Positive non-mnemonic imagery",NA
+320,10,0,25,100,0,1.741,"Positive non-mnemonic imagery",NA
+320,10,0,15,100,0,1.834,"Positive non-mnemonic imagery",NA
+320,10,0,32,180,0,1.772,"Positive non-mnemonic imagery",NA
+321,10,0,25,4,1,1.711,NA,NA
+321,10,0,35,60,1,2.994,NA,NA
+321,10,0,28,30,1,1.792,NA,NA
+321,10,0,20,100,0,2.911,NA,NA
+321,10,0,15,4,1,1.734,NA,NA
+321,10,0,22,7,1,2.474,NA,NA
+321,10,0,20,60,0,1.967,NA,NA
+321,10,0,18,4,1,2.157,NA,NA
+321,10,0,11,4,0,2.862,NA,NA
+321,10,0,11,180,0,2.41,NA,NA
+321,10,0,32,7,1,1.634,NA,NA
+321,10,0,25,7,1,1.816,NA,NA
+321,10,0,11,100,0,2.207,NA,NA
+321,10,0,32,180,0,1.513,NA,NA
+321,10,0,28,7,1,1.502,NA,NA
+321,10,0,35,4,1,1.804,NA,NA
+321,10,0,35,7,1,1.501,NA,NA
+321,10,0,32,60,1,2.446,NA,NA
+321,10,0,40,7,1,2.401,NA,NA
+321,10,0,40,4,1,2.184,NA,NA
+321,10,0,28,100,0,2.267,NA,NA
+321,10,0,18,180,0,1.44,NA,NA
+321,10,0,35,100,1,3.128,NA,NA
+321,10,0,15,60,0,1.555,NA,NA
+321,10,0,35,180,0,5.816,NA,NA
+321,10,0,22,30,0,3.529,NA,NA
+321,10,0,35,30,1,1.111,NA,NA
+321,10,0,32,100,0,2.283,NA,NA
+321,10,0,32,30,1,0.905,NA,NA
+321,10,0,11,7,0,1.889,NA,NA
+321,10,0,20,30,1,2.342,NA,NA
+321,10,0,18,7,1,2.17,NA,NA
+321,10,0,40,4,1,1.633,NA,NA
+321,10,0,28,4,1,1.244,NA,NA
+321,10,0,25,7,1,1.319,NA,NA
+321,10,0,40,180,1,2.989,NA,NA
+321,10,0,15,7,1,1.173,NA,NA
+321,10,0,15,180,0,1.343,NA,NA
+321,10,0,22,30,1,1.302,NA,NA
+321,10,0,22,100,0,1.372,NA,NA
+321,10,0,32,60,0,2.242,NA,NA
+321,10,0,32,180,0,1.953,NA,NA
+321,10,0,22,60,0,1.835,NA,NA
+321,10,0,25,60,0,1.907,NA,NA
+321,10,0,28,100,0,0.856,NA,NA
+321,10,0,28,30,1,1.067,NA,NA
+321,10,0,11,180,0,1.054,NA,NA
+321,10,0,11,60,0,1.36,NA,NA
+321,10,0,40,60,1,2.267,NA,NA
+321,10,0,28,180,0,1.038,NA,NA
+321,10,0,40,7,1,1.59,NA,NA
+321,10,0,28,7,1,0.918,NA,NA
+321,10,0,25,100,0,1.758,NA,NA
+321,10,0,32,4,1,1.198,NA,NA
+321,10,0,15,30,1,1.541,NA,NA
+321,10,0,25,4,1,1.273,NA,NA
+321,10,0,35,100,0,1.131,NA,NA
+321,10,0,35,4,1,0.885,NA,NA
+321,10,0,15,100,0,1.581,NA,NA
+321,10,0,32,7,1,1.152,NA,NA
+321,10,0,11,30,0,3.254,"Positive non-mnemonic imagery",NA
+321,10,0,20,4,1,2.679,"Positive non-mnemonic imagery",NA
+321,10,0,28,4,1,2.366,"Positive non-mnemonic imagery",NA
+321,10,0,22,4,1,3.403,"Positive non-mnemonic imagery",NA
+321,10,0,20,180,0,3.139,"Positive non-mnemonic imagery",NA
+321,10,0,28,60,0,3.35,"Positive non-mnemonic imagery",NA
+321,10,0,18,100,0,2.072,"Positive non-mnemonic imagery",NA
+321,10,0,18,30,0,2.221,"Positive non-mnemonic imagery",NA
+321,10,0,40,60,0,3.741,"Positive non-mnemonic imagery",NA
+321,10,0,15,7,0,4.502,"Positive non-mnemonic imagery",NA
+321,10,0,40,30,1,1.606,"Positive non-mnemonic imagery",NA
+321,10,0,25,180,0,1.718,"Positive non-mnemonic imagery",NA
+321,10,0,25,100,0,2.288,"Positive non-mnemonic imagery",NA
+321,10,0,20,30,1,4.443,"Positive non-mnemonic imagery",NA
+321,10,0,22,60,0,2.185,"Positive non-mnemonic imagery",NA
+321,10,0,25,30,1,2.713,"Positive non-mnemonic imagery",NA
+321,10,0,22,180,0,3.148,"Positive non-mnemonic imagery",NA
+321,10,0,40,180,0,1.31,"Positive non-mnemonic imagery",NA
+321,10,0,20,7,1,1.861,"Positive non-mnemonic imagery",NA
+321,10,0,22,100,0,2.641,"Positive non-mnemonic imagery",NA
+321,10,0,32,4,1,1.936,"Positive non-mnemonic imagery",NA
+321,10,0,15,30,1,2.773,"Positive non-mnemonic imagery",NA
+321,10,0,18,60,0,1.586,"Positive non-mnemonic imagery",NA
+321,10,0,18,7,1,1.537,"Positive non-mnemonic imagery",NA
+321,10,0,15,100,0,2.712,"Positive non-mnemonic imagery",NA
+321,10,0,28,180,0,4.249,"Positive non-mnemonic imagery",NA
+321,10,0,15,180,0,1.832,"Positive non-mnemonic imagery",NA
+321,10,0,25,60,0,6.215,"Positive non-mnemonic imagery",NA
+321,10,0,40,100,0,2.107,"Positive non-mnemonic imagery",NA
+321,10,0,11,60,0,1.655,"Positive non-mnemonic imagery",NA
+321,10,0,20,100,0,2.345,"Positive non-mnemonic imagery",NA
+321,10,0,18,30,0,1.405,"Positive non-mnemonic imagery",NA
+321,10,0,32,100,0,1.355,"Positive non-mnemonic imagery",NA
+321,10,0,20,180,0,1.309,"Positive non-mnemonic imagery",NA
+321,10,0,20,7,1,1.201,"Positive non-mnemonic imagery",NA
+321,10,0,22,7,1,1.471,"Positive non-mnemonic imagery",NA
+321,10,0,28,60,0,1.969,"Positive non-mnemonic imagery",NA
+321,10,0,22,4,1,1.477,"Positive non-mnemonic imagery",NA
+321,10,0,15,60,0,2.525,"Positive non-mnemonic imagery",NA
+321,10,0,35,60,0,1.225,"Positive non-mnemonic imagery",NA
+321,10,0,40,30,1,1.744,"Positive non-mnemonic imagery",NA
+321,10,0,35,7,1,1.85,"Positive non-mnemonic imagery",NA
+321,10,0,22,180,0,1.745,"Positive non-mnemonic imagery",NA
+321,10,0,11,100,0,1.859,"Positive non-mnemonic imagery",NA
+321,10,0,20,4,1,2.203,"Positive non-mnemonic imagery",NA
+321,10,0,32,30,1,1.302,"Positive non-mnemonic imagery",NA
+321,10,0,18,180,0,2.233,"Positive non-mnemonic imagery",NA
+321,10,0,15,4,1,2.094,"Positive non-mnemonic imagery",NA
+321,10,0,11,30,0,1.805,"Positive non-mnemonic imagery",NA
+321,10,0,11,7,0,2.551,"Positive non-mnemonic imagery",NA
+321,10,0,11,4,0,3.887,"Positive non-mnemonic imagery",NA
+321,10,0,25,30,1,2.461,"Positive non-mnemonic imagery",NA
+321,10,0,40,100,0,1.335,"Positive non-mnemonic imagery",NA
+321,10,0,18,60,0,1.252,"Positive non-mnemonic imagery",NA
+321,10,0,35,30,1,1.325,"Positive non-mnemonic imagery",NA
+321,10,0,35,180,0,1.783,"Positive non-mnemonic imagery",NA
+321,10,0,18,4,1,1.576,"Positive non-mnemonic imagery",NA
+321,10,0,18,100,0,1.694,"Positive non-mnemonic imagery",NA
+321,10,0,25,180,0,1.166,"Positive non-mnemonic imagery",NA
+321,10,0,20,60,0,1.577,"Positive non-mnemonic imagery",NA
+322,10,0,11,30,0,2.355,NA,NA
+322,10,0,25,7,1,1.884,NA,NA
+322,10,0,18,7,1,2.497,NA,NA
+322,10,0,40,30,0,1.886,NA,NA
+322,10,0,35,60,0,1.555,NA,NA
+322,10,0,40,7,1,1.599,NA,NA
+322,10,0,15,7,0,2.291,NA,NA
+322,10,0,28,100,0,1.913,NA,NA
+322,10,0,35,180,0,1.232,NA,NA
+322,10,0,35,7,1,1.38,NA,NA
+322,10,0,32,100,0,1.108,NA,NA
+322,10,0,22,100,0,1.059,NA,NA
+322,10,0,22,180,0,1.221,NA,NA
+322,10,0,25,4,1,1.494,NA,NA
+322,10,0,22,4,1,1.344,NA,NA
+322,10,0,20,7,0,2.127,NA,NA
+322,10,0,35,4,1,1.217,NA,NA
+322,10,0,32,60,0,1.436,NA,NA
+322,10,0,15,60,0,1.657,NA,NA
+322,10,0,25,180,0,1.202,NA,NA
+322,10,0,18,100,0,1.161,NA,NA
+322,10,0,18,60,0,1.059,NA,NA
+322,10,0,40,4,1,1.401,NA,NA
+322,10,0,40,100,0,0.885,NA,NA
+322,10,0,20,180,0,1.332,NA,NA
+322,10,0,15,180,0,1.274,NA,NA
+322,10,0,15,30,0,1.16,NA,NA
+322,10,0,28,60,0,2.123,NA,NA
+322,10,0,11,100,0,1.007,NA,NA
+322,10,0,18,4,1,1.164,NA,NA
+322,10,0,35,4,1,1.237,NA,NA
+322,10,0,28,60,0,0.74,NA,NA
+322,10,0,11,7,0,0.785,NA,NA
+322,10,0,25,100,0,1.1,NA,NA
+322,10,0,35,30,0,2.614,NA,NA
+322,10,0,28,100,0,0.649,NA,NA
+322,10,0,40,100,0,1.781,NA,NA
+322,10,0,15,7,1,2.475,NA,NA
+322,10,0,11,60,0,1.527,NA,NA
+322,10,0,32,180,0,1.05,NA,NA
+322,10,0,32,7,1,1.482,NA,NA
+322,10,0,32,30,0,1.042,NA,NA
+322,10,0,25,60,0,1.163,NA,NA
+322,10,0,40,180,0,0.742,NA,NA
+322,10,0,20,30,0,1.561,NA,NA
+322,10,0,20,7,1,1.78,NA,NA
+322,10,0,20,4,1,0.836,NA,NA
+322,10,0,32,100,0,0.752,NA,NA
+322,10,0,18,60,0,1.486,NA,NA
+322,10,0,15,100,0,1.081,NA,NA
+322,10,0,32,60,0,1.023,NA,NA
+322,10,0,22,180,0,0.942,NA,NA
+322,10,0,11,100,0,1.385,NA,NA
+322,10,0,40,30,0,1.44,NA,NA
+322,10,0,35,60,0,0.891,NA,NA
+322,10,0,35,100,0,1.239,NA,NA
+322,10,0,40,60,0,0.863,NA,NA
+322,10,0,18,100,0,0.641,NA,NA
+322,10,0,25,7,1,1.783,NA,NA
+322,10,0,18,30,0,0.92,NA,NA
+322,10,0,32,180,0,1.634,"Positive non-mnemonic imagery",NA
+322,10,0,28,30,0,1.406,"Positive non-mnemonic imagery",NA
+322,10,0,15,100,0,1.089,"Positive non-mnemonic imagery",NA
+322,10,0,28,180,0,0.884,"Positive non-mnemonic imagery",NA
+322,10,0,22,7,1,0.856,"Positive non-mnemonic imagery",NA
+322,10,0,15,4,1,1.403,"Positive non-mnemonic imagery",NA
+322,10,0,11,4,0,1.457,"Positive non-mnemonic imagery",NA
+322,10,0,25,100,0,0.907,"Positive non-mnemonic imagery",NA
+322,10,0,32,4,1,1.639,"Positive non-mnemonic imagery",NA
+322,10,0,22,30,0,1.206,"Positive non-mnemonic imagery",NA
+322,10,0,20,60,0,1.283,"Positive non-mnemonic imagery",NA
+322,10,0,20,4,1,1.837,"Positive non-mnemonic imagery",NA
+322,10,0,32,30,0,1.283,"Positive non-mnemonic imagery",NA
+322,10,0,40,60,0,1.007,"Positive non-mnemonic imagery",NA
+322,10,0,22,60,0,0.883,"Positive non-mnemonic imagery",NA
+322,10,0,40,180,0,0.955,"Positive non-mnemonic imagery",NA
+322,10,0,20,100,0,0.864,"Positive non-mnemonic imagery",NA
+322,10,0,18,180,0,0.912,"Positive non-mnemonic imagery",NA
+322,10,0,20,30,0,1.291,"Positive non-mnemonic imagery",NA
+322,10,0,11,60,0,0.651,"Positive non-mnemonic imagery",NA
+322,10,0,25,60,0,1.155,"Positive non-mnemonic imagery",NA
+322,10,0,35,100,0,1.06,"Positive non-mnemonic imagery",NA
+322,10,0,28,4,1,1.226,"Positive non-mnemonic imagery",NA
+322,10,0,11,180,0,0.973,"Positive non-mnemonic imagery",NA
+322,10,0,32,7,1,1.677,"Positive non-mnemonic imagery",NA
+322,10,0,25,30,0,1.027,"Positive non-mnemonic imagery",NA
+322,10,0,11,7,0,1.037,"Positive non-mnemonic imagery",NA
+322,10,0,18,30,0,1.565,"Positive non-mnemonic imagery",NA
+322,10,0,35,30,0,1.093,"Positive non-mnemonic imagery",NA
+322,10,0,28,7,1,1.51,"Positive non-mnemonic imagery",NA
+322,10,0,22,60,0,1.119,"Positive non-mnemonic imagery",NA
+322,10,0,11,4,0,1.301,"Positive non-mnemonic imagery",NA
+322,10,0,18,7,1,1.858,"Positive non-mnemonic imagery",NA
+322,10,0,15,30,0,1.091,"Positive non-mnemonic imagery",NA
+322,10,0,15,180,0,0.687,"Positive non-mnemonic imagery",NA
+322,10,0,22,7,1,0.886,"Positive non-mnemonic imagery",NA
+322,10,0,28,180,0,0.848,"Positive non-mnemonic imagery",NA
+322,10,0,11,180,0,0.699,"Positive non-mnemonic imagery",NA
+322,10,0,35,180,0,0.923,"Positive non-mnemonic imagery",NA
+322,10,0,25,180,0,0.846,"Positive non-mnemonic imagery",NA
+322,10,0,40,7,1,1.134,"Positive non-mnemonic imagery",NA
+322,10,0,18,4,1,1.123,"Positive non-mnemonic imagery",NA
+322,10,0,18,180,0,0.969,"Positive non-mnemonic imagery",NA
+322,10,0,28,4,1,1.37,"Positive non-mnemonic imagery",NA
+322,10,0,15,60,0,0.851,"Positive non-mnemonic imagery",NA
+322,10,0,22,30,0,1.409,"Positive non-mnemonic imagery",NA
+322,10,0,22,100,0,0.968,"Positive non-mnemonic imagery",NA
+322,10,0,20,60,0,0.846,"Positive non-mnemonic imagery",NA
+322,10,0,28,7,1,1.296,"Positive non-mnemonic imagery",NA
+322,10,0,28,30,0,0.904,"Positive non-mnemonic imagery",NA
+322,10,0,20,180,0,0.949,"Positive non-mnemonic imagery",NA
+322,10,0,20,100,0,0.593,"Positive non-mnemonic imagery",NA
+322,10,0,40,4,1,1.158,"Positive non-mnemonic imagery",NA
+322,10,0,35,7,1,1.309,"Positive non-mnemonic imagery",NA
+322,10,0,15,4,1,2.22,"Positive non-mnemonic imagery",NA
+322,10,0,25,30,0,1.09,"Positive non-mnemonic imagery",NA
+322,10,0,22,4,1,1.146,"Positive non-mnemonic imagery",NA
+322,10,0,25,4,1,0.76,"Positive non-mnemonic imagery",NA
+322,10,0,11,30,0,1.987,"Positive non-mnemonic imagery",NA
+322,10,0,32,4,1,1.056,"Positive non-mnemonic imagery",NA
+323,10,0,20,4,1,2.166,NA,NA
+323,10,0,32,180,0,1.62,NA,NA
+323,10,0,28,4,1,1.485,NA,NA
+323,10,0,11,100,0,2.287,NA,NA
+323,10,0,15,7,1,1.774,NA,NA
+323,10,0,20,7,1,1.637,NA,NA
+323,10,0,15,100,0,2.084,NA,NA
+323,10,0,28,30,1,2.154,NA,NA
+323,10,0,15,60,0,1.535,NA,NA
+323,10,0,11,180,0,1.393,NA,NA
+323,10,0,25,60,0,1.886,NA,NA
+323,10,0,40,7,1,1.176,NA,NA
+323,10,0,11,60,0,1.792,NA,NA
+323,10,0,11,4,1,1.32,NA,NA
+323,10,0,40,60,0,1.478,NA,NA
+323,10,0,32,60,0,2.172,NA,NA
+323,10,0,25,30,0,2.707,NA,NA
+323,10,0,40,4,1,1.301,NA,NA
+323,10,0,18,30,0,2.256,NA,NA
+323,10,0,28,180,0,1.801,NA,NA
+323,10,0,28,7,1,1.091,NA,NA
+323,10,0,35,4,1,1.902,NA,NA
+323,10,0,32,100,0,1.267,NA,NA
+323,10,0,35,30,0,2.56,NA,NA
+323,10,0,18,180,0,1.383,NA,NA
+323,10,0,20,100,0,2.057,NA,NA
+323,10,0,22,4,1,1.249,NA,NA
+323,10,0,32,7,1,1.454,NA,NA
+323,10,0,35,180,0,1.425,NA,NA
+323,10,0,25,7,1,1.567,NA,NA
+323,10,0,40,100,0,2.047,NA,NA
+323,10,0,22,100,0,1.347,NA,NA
+323,10,0,18,100,0,2.082,NA,NA
+323,10,0,25,180,0,1.943,NA,NA
+323,10,0,11,180,0,1.385,NA,NA
+323,10,0,32,60,0,2.048,NA,NA
+323,10,0,15,100,0,2.184,NA,NA
+323,10,0,20,7,1,1.703,NA,NA
+323,10,0,25,7,1,1.663,NA,NA
+323,10,0,28,100,0,1.74,NA,NA
+323,10,0,40,30,0,1.665,NA,NA
+323,10,0,20,100,0,2.322,NA,NA
+323,10,0,20,30,0,2.785,NA,NA
+323,10,0,11,30,0,1.68,NA,NA
+323,10,0,32,180,0,1.64,NA,NA
+323,10,0,11,7,1,1.667,NA,NA
+323,10,0,35,60,0,2.138,NA,NA
+323,10,0,35,4,1,1.902,NA,NA
+323,10,0,15,30,0,1.965,NA,NA
+323,10,0,22,180,0,2.773,NA,NA
+323,10,0,11,60,0,1.828,NA,NA
+323,10,0,15,4,1,2.077,NA,NA
+323,10,0,32,30,0,3.201,NA,NA
+323,10,0,25,30,0,2.65,NA,NA
+323,10,0,18,4,1,1.796,NA,NA
+323,10,0,18,7,1,1.791,NA,NA
+323,10,0,35,30,0,1.73,NA,NA
+323,10,0,32,4,1,1.612,NA,NA
+323,10,0,11,4,1,1.674,NA,NA
+323,10,0,28,60,0,1.581,NA,NA
+323,10,0,40,180,0,3.555,"Positive non-mnemonic imagery",NA
+323,10,0,28,100,0,2.619,"Positive non-mnemonic imagery",NA
+323,10,0,25,4,1,3.03,"Positive non-mnemonic imagery",NA
+323,10,0,22,7,1,3.405,"Positive non-mnemonic imagery",NA
+323,10,0,22,30,1,4.386,"Positive non-mnemonic imagery",NA
+323,10,0,15,4,1,1.976,"Positive non-mnemonic imagery",NA
+323,10,0,25,100,0,1.967,"Positive non-mnemonic imagery",NA
+323,10,0,18,60,0,2.666,"Positive non-mnemonic imagery",NA
+323,10,0,15,30,0,1.849,"Positive non-mnemonic imagery",NA
+323,10,0,40,30,1,2.277,"Positive non-mnemonic imagery",NA
+323,10,0,40,100,0,2.095,"Positive non-mnemonic imagery",NA
+323,10,0,28,60,1,2.723,"Positive non-mnemonic imagery",NA
+323,10,0,11,30,0,2.901,"Positive non-mnemonic imagery",NA
+323,10,0,35,100,0,2.308,"Positive non-mnemonic imagery",NA
+323,10,0,22,100,0,1.743,"Positive non-mnemonic imagery",NA
+323,10,0,20,30,1,2.747,"Positive non-mnemonic imagery",NA
+323,10,0,15,180,0,1.421,"Positive non-mnemonic imagery",NA
+323,10,0,18,100,1,1.988,"Positive non-mnemonic imagery",NA
+323,10,0,22,180,0,1.937,"Positive non-mnemonic imagery",NA
+323,10,0,18,4,1,2.099,"Positive non-mnemonic imagery",NA
+323,10,0,11,7,1,2.657,"Positive non-mnemonic imagery",NA
+323,10,0,18,7,1,1.748,"Positive non-mnemonic imagery",NA
+323,10,0,32,30,1,1.802,"Positive non-mnemonic imagery",NA
+323,10,0,20,180,0,2.187,"Positive non-mnemonic imagery",NA
+323,10,0,25,180,0,2.035,"Positive non-mnemonic imagery",NA
+323,10,0,22,60,1,2.335,"Positive non-mnemonic imagery",NA
+323,10,0,20,60,0,3.495,"Positive non-mnemonic imagery",NA
+323,10,0,32,4,1,2.181,"Positive non-mnemonic imagery",NA
+323,10,0,35,7,1,1.957,"Positive non-mnemonic imagery",NA
+323,10,0,35,60,0,2.335,"Positive non-mnemonic imagery",NA
+323,10,0,22,4,1,1.116,"Positive non-mnemonic imagery",NA
+323,10,0,20,60,0,2.5,"Positive non-mnemonic imagery",NA
+323,10,0,28,4,1,2.403,"Positive non-mnemonic imagery",NA
+323,10,0,20,4,1,1.073,"Positive non-mnemonic imagery",NA
+323,10,0,15,180,0,1.674,"Positive non-mnemonic imagery",NA
+323,10,0,40,180,0,1.352,"Positive non-mnemonic imagery",NA
+323,10,0,25,100,0,1.771,"Positive non-mnemonic imagery",NA
+323,10,0,25,60,0,1.831,"Positive non-mnemonic imagery",NA
+323,10,0,32,7,0,2.456,"Positive non-mnemonic imagery",NA
+323,10,0,35,180,0,2.548,"Positive non-mnemonic imagery",NA
+323,10,0,28,7,1,1.139,"Positive non-mnemonic imagery",NA
+323,10,0,18,60,0,1.427,"Positive non-mnemonic imagery",NA
+323,10,0,18,180,0,2.129,"Positive non-mnemonic imagery",NA
+323,10,0,35,100,0,0.975,"Positive non-mnemonic imagery",NA
+323,10,0,35,7,1,2.235,"Positive non-mnemonic imagery",NA
+323,10,0,32,100,0,2.127,"Positive non-mnemonic imagery",NA
+323,10,0,22,7,1,1.713,"Positive non-mnemonic imagery",NA
+323,10,0,28,30,0,2.523,"Positive non-mnemonic imagery",NA
+323,10,0,15,7,1,1.773,"Positive non-mnemonic imagery",NA
+323,10,0,22,60,0,1.373,"Positive non-mnemonic imagery",NA
+323,10,0,28,180,0,2.128,"Positive non-mnemonic imagery",NA
+323,10,0,15,60,0,1.561,"Positive non-mnemonic imagery",NA
+323,10,0,40,60,0,1.24,"Positive non-mnemonic imagery",NA
+323,10,0,22,30,0,2.237,"Positive non-mnemonic imagery",NA
+323,10,0,40,4,1,2.593,"Positive non-mnemonic imagery",NA
+323,10,0,25,4,1,1.942,"Positive non-mnemonic imagery",NA
+323,10,0,20,180,0,1.918,"Positive non-mnemonic imagery",NA
+323,10,0,40,7,1,1.453,"Positive non-mnemonic imagery",NA
+323,10,0,18,30,0,2.275,"Positive non-mnemonic imagery",NA
+323,10,0,11,100,0,1.494,"Positive non-mnemonic imagery",NA
+324,10,0,40,7,1,2.504,NA,NA
+324,10,0,18,180,0,3.992,NA,NA
+324,10,0,22,180,1,2.03,NA,NA
+324,10,0,32,30,1,0.92,NA,NA
+324,10,0,28,7,1,1.166,NA,NA
+324,10,0,11,4,1,1.982,NA,NA
+324,10,0,11,7,1,1.814,NA,NA
+324,10,0,28,180,1,1.214,NA,NA
+324,10,0,18,4,1,1.105,NA,NA
+324,10,0,28,4,1,1.089,NA,NA
+324,10,0,28,30,1,0.903,NA,NA
+324,10,0,35,180,1,1.066,NA,NA
+324,10,0,22,30,1,1.198,NA,NA
+324,10,0,25,100,1,1.085,NA,NA
+324,10,0,25,180,1,1.254,NA,NA
+324,10,0,35,7,1,1.142,NA,NA
+324,10,0,20,180,1,1.666,NA,NA
+324,10,0,18,30,1,1.305,NA,NA
+324,10,0,25,7,1,1.704,NA,NA
+324,10,0,11,180,0,9.316,NA,NA
+324,10,0,40,180,1,2.297,NA,NA
+324,10,0,15,30,1,2.023,NA,NA
+324,10,0,20,7,1,2.189,NA,NA
+324,10,0,22,4,1,1.819,NA,NA
+324,10,0,35,4,1,8.987,NA,NA
+324,10,0,11,100,0,3.107,NA,NA
+324,10,0,35,60,1,2.324,NA,NA
+324,10,0,40,100,1,2.062,NA,NA
+324,10,0,18,100,1,1.999,NA,NA
+324,10,0,25,4,1,1.54,NA,NA
+324,10,0,35,30,1,0.891,NA,NA
+324,10,0,25,4,1,0.729,NA,NA
+324,10,0,20,4,1,0.656,NA,NA
+324,10,0,25,100,1,0.661,NA,NA
+324,10,0,40,7,1,0.965,NA,NA
+324,10,0,20,180,1,0.618,NA,NA
+324,10,0,11,7,1,1.988,NA,NA
+324,10,0,32,60,1,0.899,NA,NA
+324,10,0,15,30,1,0.932,NA,NA
+324,10,0,11,60,1,3.641,NA,NA
+324,10,0,32,180,1,6.414,NA,NA
+324,10,0,28,100,1,1.152,NA,NA
+324,10,0,35,60,1,1.173,NA,NA
+324,10,0,40,30,1,2.09,NA,NA
+324,10,0,18,30,1,1.55,NA,NA
+324,10,0,28,4,1,1.453,NA,NA
+324,10,0,28,7,1,0.878,NA,NA
+324,10,0,35,100,1,0.815,NA,NA
+324,10,0,35,4,1,1.161,NA,NA
+324,10,0,20,60,1,0.796,NA,NA
+324,10,0,22,30,1,0.953,NA,NA
+324,10,0,22,180,1,3.353,NA,NA
+324,10,0,22,100,1,1.829,NA,NA
+324,10,0,25,180,1,1.864,NA,NA
+324,10,0,35,7,1,0.7,NA,NA
+324,10,0,28,30,1,0.74,NA,NA
+324,10,0,35,180,1,0.55,NA,NA
+324,10,0,32,100,1,0.644,NA,NA
+324,10,0,32,4,1,0.444,NA,NA
+324,10,0,18,180,1,0.522,NA,NA
+324,10,0,11,60,0,4.355,"Positive non-mnemonic imagery",NA
+324,10,0,32,180,1,1.842,"Positive non-mnemonic imagery",NA
+324,10,0,28,60,1,1.461,"Positive non-mnemonic imagery",NA
+324,10,0,15,100,1,2.699,"Positive non-mnemonic imagery",NA
+324,10,0,15,180,1,2.325,"Positive non-mnemonic imagery",NA
+324,10,0,32,100,1,1.916,"Positive non-mnemonic imagery",NA
+324,10,0,32,60,1,1.665,"Positive non-mnemonic imagery",NA
+324,10,0,28,100,1,1.422,"Positive non-mnemonic imagery",NA
+324,10,0,35,100,1,0.852,"Positive non-mnemonic imagery",NA
+324,10,0,40,60,1,1.136,"Positive non-mnemonic imagery",NA
+324,10,0,15,60,1,1.574,"Positive non-mnemonic imagery",NA
+324,10,0,20,100,1,1.15,"Positive non-mnemonic imagery",NA
+324,10,0,20,60,1,1.451,"Positive non-mnemonic imagery",NA
+324,10,0,22,7,1,1.477,"Positive non-mnemonic imagery",NA
+324,10,0,15,7,1,0.989,"Positive non-mnemonic imagery",NA
+324,10,0,25,30,1,0.561,"Positive non-mnemonic imagery",NA
+324,10,0,32,7,1,0.713,"Positive non-mnemonic imagery",NA
+324,10,0,11,30,1,2.387,"Positive non-mnemonic imagery",NA
+324,10,0,32,4,1,1.923,"Positive non-mnemonic imagery",NA
+324,10,0,40,4,1,1.378,"Positive non-mnemonic imagery",NA
+324,10,0,35,30,1,3.79,"Positive non-mnemonic imagery",NA
+324,10,0,40,30,1,1.265,"Positive non-mnemonic imagery",NA
+324,10,0,22,100,1,1.089,"Positive non-mnemonic imagery",NA
+324,10,0,20,30,1,2.069,"Positive non-mnemonic imagery",NA
+324,10,0,25,60,1,1.43,"Positive non-mnemonic imagery",NA
+324,10,0,18,7,1,1.513,"Positive non-mnemonic imagery",NA
+324,10,0,20,4,1,1.96,"Positive non-mnemonic imagery",NA
+324,10,0,15,4,1,1.736,"Positive non-mnemonic imagery",NA
+324,10,0,22,60,1,1.806,"Positive non-mnemonic imagery",NA
+324,10,0,18,60,1,1.654,"Positive non-mnemonic imagery",NA
+324,10,0,40,100,1,1.321,"Positive non-mnemonic imagery",NA
+324,10,0,22,7,1,1.364,"Positive non-mnemonic imagery",NA
+324,10,0,22,60,1,0.919,"Positive non-mnemonic imagery",NA
+324,10,0,28,180,1,0.583,"Positive non-mnemonic imagery",NA
+324,10,0,18,60,1,0.714,"Positive non-mnemonic imagery",NA
+324,10,0,20,100,1,1.038,"Positive non-mnemonic imagery",NA
+324,10,0,11,100,0,2.91,"Positive non-mnemonic imagery",NA
+324,10,0,40,4,1,1.877,"Positive non-mnemonic imagery",NA
+324,10,0,15,7,1,1.728,"Positive non-mnemonic imagery",NA
+324,10,0,40,60,1,1.235,"Positive non-mnemonic imagery",NA
+324,10,0,15,100,1,2.496,"Positive non-mnemonic imagery",NA
+324,10,0,40,180,1,0.844,"Positive non-mnemonic imagery",NA
+324,10,0,11,180,0,2.119,"Positive non-mnemonic imagery",NA
+324,10,0,18,4,1,5.306,"Positive non-mnemonic imagery",NA
+324,10,0,15,4,1,2.151,"Positive non-mnemonic imagery",NA
+324,10,0,15,60,1,2.034,"Positive non-mnemonic imagery",NA
+324,10,0,11,4,0,3.028,"Positive non-mnemonic imagery",NA
+324,10,0,32,30,1,2.16,"Positive non-mnemonic imagery",NA
+324,10,0,32,7,1,5.465,"Positive non-mnemonic imagery",NA
+324,10,0,20,30,1,2.128,"Positive non-mnemonic imagery",NA
+324,10,0,20,7,1,1.396,"Positive non-mnemonic imagery",NA
+324,10,0,18,100,1,2.172,"Positive non-mnemonic imagery",NA
+324,10,0,11,30,0,2.174,"Positive non-mnemonic imagery",NA
+324,10,0,28,60,1,2.41,"Positive non-mnemonic imagery",NA
+324,10,0,22,4,1,5.103,"Positive non-mnemonic imagery",NA
+324,10,0,25,7,1,1.201,"Positive non-mnemonic imagery",NA
+324,10,0,25,60,1,2.221,"Positive non-mnemonic imagery",NA
+324,10,0,18,7,1,1.145,"Positive non-mnemonic imagery",NA
+324,10,0,15,180,1,0.78,"Positive non-mnemonic imagery",NA
+324,10,0,25,30,1,0.829,"Positive non-mnemonic imagery",NA
+325,10,0,18,60,0,2.714,NA,NA
+325,10,0,28,100,0,1.259,NA,NA
+325,10,0,28,60,1,1.471,NA,NA
+325,10,0,28,4,1,1.233,NA,NA
+325,10,0,40,7,1,1.415,NA,NA
+325,10,0,25,30,1,2.05,NA,NA
+325,10,0,25,4,1,1.276,NA,NA
+325,10,0,32,100,0,1.224,NA,NA
+325,10,0,20,100,0,1.608,NA,NA
+325,10,0,40,4,1,1.148,NA,NA
+325,10,0,11,60,0,1.407,NA,NA
+325,10,0,32,4,1,0.984,NA,NA
+325,10,0,32,7,1,1,NA,NA
+325,10,0,28,180,0,0.975,NA,NA
+325,10,0,28,7,1,1.179,NA,NA
+325,10,0,20,4,1,0.961,NA,NA
+325,10,0,20,60,0,1.255,NA,NA
+325,10,0,18,180,0,0.927,NA,NA
+325,10,0,15,100,0,1.376,NA,NA
+325,10,0,40,180,0,0.994,NA,NA
+325,10,0,20,30,0,1.343,NA,NA
+325,10,0,15,30,0,1.192,NA,NA
+325,10,0,35,180,0,1.185,NA,NA
+325,10,0,15,60,0,1.325,NA,NA
+325,10,0,35,7,1,1.409,NA,NA
+325,10,0,35,60,0,0.99,NA,NA
+325,10,0,18,7,1,2.184,NA,NA
+325,10,0,11,180,0,1.009,NA,NA
+325,10,0,22,30,0,1.143,NA,NA
+325,10,0,18,4,1,1.279,NA,NA
+325,10,0,32,180,0,1.402,NA,NA
+325,10,0,40,60,1,2.919,NA,NA
+325,10,0,32,30,1,1.377,NA,NA
+325,10,0,15,100,0,0.986,NA,NA
+325,10,0,15,4,1,1.034,NA,NA
+325,10,0,40,180,0,1.267,NA,NA
+325,10,0,20,30,0,1.512,NA,NA
+325,10,0,35,60,1,2.259,NA,NA
+325,10,0,20,60,0,2.346,NA,NA
+325,10,0,11,60,0,0.851,NA,NA
+325,10,0,18,180,0,0.963,NA,NA
+325,10,0,22,180,0,0.843,NA,NA
+325,10,0,18,4,1,1.254,NA,NA
+325,10,0,18,100,0,0.819,NA,NA
+325,10,0,20,7,1,1.311,NA,NA
+325,10,0,25,180,0,1.98,NA,NA
+325,10,0,32,60,1,1.086,NA,NA
+325,10,0,11,100,0,0.713,NA,NA
+325,10,0,15,7,1,2.19,NA,NA
+325,10,0,40,4,1,1.694,NA,NA
+325,10,0,35,100,0,1.037,NA,NA
+325,10,0,25,4,1,1.134,NA,NA
+325,10,0,35,180,0,1.02,NA,NA
+325,10,0,40,30,1,1.844,NA,NA
+325,10,0,25,100,0,1.275,NA,NA
+325,10,0,15,180,0,2.119,NA,NA
+325,10,0,32,4,1,1.428,NA,NA
+325,10,0,40,100,0,1.883,NA,NA
+325,10,0,18,30,0,1.651,NA,NA
+325,10,0,11,180,0,0.729,NA,NA
+325,10,0,22,7,1,2.077,"Positive non-mnemonic imagery",NA
+325,10,0,25,180,0,1.6,"Positive non-mnemonic imagery",NA
+325,10,0,40,60,1,2.296,"Positive non-mnemonic imagery",NA
+325,10,0,28,30,0,1.113,"Positive non-mnemonic imagery",NA
+325,10,0,11,100,0,1.245,"Positive non-mnemonic imagery",NA
+325,10,0,11,30,0,1.713,"Positive non-mnemonic imagery",NA
+325,10,0,11,4,0,1.076,"Positive non-mnemonic imagery",NA
+325,10,0,15,180,0,1.2,"Positive non-mnemonic imagery",NA
+325,10,0,35,100,1,2.245,"Positive non-mnemonic imagery",NA
+325,10,0,18,30,0,1.752,"Positive non-mnemonic imagery",NA
+325,10,0,32,180,0,1.04,"Positive non-mnemonic imagery",NA
+325,10,0,40,30,1,1.725,"Positive non-mnemonic imagery",NA
+325,10,0,25,7,1,1.616,"Positive non-mnemonic imagery",NA
+325,10,0,32,30,1,1.402,"Positive non-mnemonic imagery",NA
+325,10,0,15,7,1,1.235,"Positive non-mnemonic imagery",NA
+325,10,0,22,180,0,2.253,"Positive non-mnemonic imagery",NA
+325,10,0,15,4,1,1.114,"Positive non-mnemonic imagery",NA
+325,10,0,22,60,1,1.613,"Positive non-mnemonic imagery",NA
+325,10,0,11,7,0,1.956,"Positive non-mnemonic imagery",NA
+325,10,0,25,100,0,2.451,"Positive non-mnemonic imagery",NA
+325,10,0,20,7,1,1.782,"Positive non-mnemonic imagery",NA
+325,10,0,20,180,0,1.225,"Positive non-mnemonic imagery",NA
+325,10,0,22,100,0,1.327,"Positive non-mnemonic imagery",NA
+325,10,0,40,100,0,1.192,"Positive non-mnemonic imagery",NA
+325,10,0,35,4,1,1.421,"Positive non-mnemonic imagery",NA
+325,10,0,22,4,1,1.44,"Positive non-mnemonic imagery",NA
+325,10,0,35,30,1,1.621,"Positive non-mnemonic imagery",NA
+325,10,0,25,60,0,2.274,"Positive non-mnemonic imagery",NA
+325,10,0,32,60,0,2.969,"Positive non-mnemonic imagery",NA
+325,10,0,18,100,0,1.331,"Positive non-mnemonic imagery",NA
+325,10,0,20,4,1,1.674,"Positive non-mnemonic imagery",NA
+325,10,0,18,7,1,1.804,"Positive non-mnemonic imagery",NA
+325,10,0,28,7,1,1.635,"Positive non-mnemonic imagery",NA
+325,10,0,35,30,0,1.25,"Positive non-mnemonic imagery",NA
+325,10,0,15,60,0,1.184,"Positive non-mnemonic imagery",NA
+325,10,0,35,4,1,1.049,"Positive non-mnemonic imagery",NA
+325,10,0,28,100,0,0.904,"Positive non-mnemonic imagery",NA
+325,10,0,28,30,1,0.836,"Positive non-mnemonic imagery",NA
+325,10,0,11,4,0,0.882,"Positive non-mnemonic imagery",NA
+325,10,0,32,100,0,1.162,"Positive non-mnemonic imagery",NA
+325,10,0,11,30,0,1.034,"Positive non-mnemonic imagery",NA
+325,10,0,18,60,0,1.494,"Positive non-mnemonic imagery",NA
+325,10,0,11,7,0,0.781,"Positive non-mnemonic imagery",NA
+325,10,0,22,7,1,1.507,"Positive non-mnemonic imagery",NA
+325,10,0,25,60,1,1.394,"Positive non-mnemonic imagery",NA
+325,10,0,22,30,0,1.542,"Positive non-mnemonic imagery",NA
+325,10,0,25,30,1,1.169,"Positive non-mnemonic imagery",NA
+325,10,0,20,180,0,0.868,"Positive non-mnemonic imagery",NA
+325,10,0,20,100,0,1.145,"Positive non-mnemonic imagery",NA
+325,10,0,35,7,1,0.944,"Positive non-mnemonic imagery",NA
+325,10,0,22,60,0,1.174,"Positive non-mnemonic imagery",NA
+325,10,0,28,4,1,0.904,"Positive non-mnemonic imagery",NA
+325,10,0,25,7,1,1.3,"Positive non-mnemonic imagery",NA
+325,10,0,28,180,0,0.897,"Positive non-mnemonic imagery",NA
+325,10,0,28,60,1,1.383,"Positive non-mnemonic imagery",NA
+325,10,0,22,100,0,0.878,"Positive non-mnemonic imagery",NA
+325,10,0,32,7,1,0.861,"Positive non-mnemonic imagery",NA
+325,10,0,22,4,1,1.264,"Positive non-mnemonic imagery",NA
+325,10,0,15,30,0,1.607,"Positive non-mnemonic imagery",NA
+325,10,0,40,7,1,0.816,"Positive non-mnemonic imagery",NA
+326,10,0,25,7,1,2.682,NA,NA
+326,10,0,40,30,1,1.785,NA,NA
+326,10,0,20,7,1,1.439,NA,NA
+326,10,0,35,60,0,3.422,NA,NA
+326,10,0,20,30,1,2.534,NA,NA
+326,10,0,32,100,0,2.145,NA,NA
+326,10,0,40,7,1,2.131,NA,NA
+326,10,0,11,4,0,1.765,NA,NA
+326,10,0,40,60,1,1.963,NA,NA
+326,10,0,15,100,0,1.27,NA,NA
+326,10,0,20,4,1,2.266,NA,NA
+326,10,0,18,60,0,1.506,NA,NA
+326,10,0,25,4,1,1.49,NA,NA
+326,10,0,28,7,1,1.319,NA,NA
+326,10,0,11,7,0,1.856,NA,NA
+326,10,0,28,30,1,1.974,NA,NA
+326,10,0,20,100,0,1.746,NA,NA
+326,10,0,25,100,0,1.351,NA,NA
+326,10,0,18,30,0,1.639,NA,NA
+326,10,0,40,4,1,1.379,NA,NA
+326,10,0,15,30,0,1.791,NA,NA
+326,10,0,40,180,0,1.599,NA,NA
+326,10,0,32,4,1,1.704,NA,NA
+326,10,0,18,100,0,1.379,NA,NA
+326,10,0,25,30,0,2.572,NA,NA
+326,10,0,28,4,1,1.324,NA,NA
+326,10,0,20,180,0,1.966,NA,NA
+326,10,0,32,7,1,1.317,NA,NA
+326,10,0,11,60,0,1.781,NA,NA
+326,10,0,35,7,1,1.507,NA,NA
+326,10,0,18,180,0,2.168,NA,NA
+326,10,0,15,180,0,1.774,NA,NA
+326,10,0,11,60,0,1.649,NA,NA
+326,10,0,28,100,0,1.956,NA,NA
+326,10,0,15,7,1,1.196,NA,NA
+326,10,0,40,60,0,2.24,NA,NA
+326,10,0,25,7,1,2.204,NA,NA
+326,10,0,40,180,0,1.502,NA,NA
+326,10,0,20,30,1,3.373,NA,NA
+326,10,0,32,180,0,1.112,NA,NA
+326,10,0,11,180,0,2.358,NA,NA
+326,10,0,18,30,0,2.23,NA,NA
+326,10,0,11,7,0,2.992,NA,NA
+326,10,0,35,4,1,3.089,NA,NA
+326,10,0,35,30,1,3.704,NA,NA
+326,10,0,28,60,0,2.068,NA,NA
+326,10,0,11,100,0,1.747,NA,NA
+326,10,0,32,100,0,1.704,NA,NA
+326,10,0,15,4,1,2.482,NA,NA
+326,10,0,35,7,1,1.606,NA,NA
+326,10,0,32,60,0,1.704,NA,NA
+326,10,0,32,7,1,1.773,NA,NA
+326,10,0,22,4,1,2.13,NA,NA
+326,10,0,32,30,1,2.306,NA,NA
+326,10,0,25,30,0,2.612,NA,NA
+326,10,0,18,60,0,1.39,NA,NA
+326,10,0,22,100,0,2.955,NA,NA
+326,10,0,20,180,0,1.907,NA,NA
+326,10,0,25,100,0,1.899,NA,NA
+326,10,0,20,4,1,2.101,NA,NA
+326,10,0,22,100,0,2.841,"Positive non-mnemonic imagery",NA
+326,10,0,18,7,1,1.406,"Positive non-mnemonic imagery",NA
+326,10,0,15,4,1,2.055,"Positive non-mnemonic imagery",NA
+326,10,0,32,60,0,2.197,"Positive non-mnemonic imagery",NA
+326,10,0,22,180,0,1.743,"Positive non-mnemonic imagery",NA
+326,10,0,40,100,0,1.778,"Positive non-mnemonic imagery",NA
+326,10,0,35,180,0,2.422,"Positive non-mnemonic imagery",NA
+326,10,0,18,4,1,2.114,"Positive non-mnemonic imagery",NA
+326,10,0,32,30,0,2.66,"Positive non-mnemonic imagery",NA
+326,10,0,35,4,1,1.941,"Positive non-mnemonic imagery",NA
+326,10,0,35,100,0,1.243,"Positive non-mnemonic imagery",NA
+326,10,0,22,60,0,1.925,"Positive non-mnemonic imagery",NA
+326,10,0,32,180,0,2.181,"Positive non-mnemonic imagery",NA
+326,10,0,22,7,1,1.304,"Positive non-mnemonic imagery",NA
+326,10,0,15,60,0,1.988,"Positive non-mnemonic imagery",NA
+326,10,0,11,100,0,1.306,"Positive non-mnemonic imagery",NA
+326,10,0,35,30,0,2.544,"Positive non-mnemonic imagery",NA
+326,10,0,25,180,0,2.217,"Positive non-mnemonic imagery",NA
+326,10,0,15,180,0,2.314,"Positive non-mnemonic imagery",NA
+326,10,0,15,7,1,1.366,"Positive non-mnemonic imagery",NA
+326,10,0,25,60,0,2.103,"Positive non-mnemonic imagery",NA
+326,10,0,18,180,0,1.781,"Positive non-mnemonic imagery",NA
+326,10,0,11,30,0,1.625,"Positive non-mnemonic imagery",NA
+326,10,0,11,180,0,2.771,"Positive non-mnemonic imagery",NA
+326,10,0,20,60,0,1.886,"Positive non-mnemonic imagery",NA
+326,10,0,28,180,0,1.237,"Positive non-mnemonic imagery",NA
+326,10,0,22,4,1,1.239,"Positive non-mnemonic imagery",NA
+326,10,0,28,100,0,1.503,"Positive non-mnemonic imagery",NA
+326,10,0,22,30,1,2.249,"Positive non-mnemonic imagery",NA
+326,10,0,28,60,0,1.568,"Positive non-mnemonic imagery",NA
+326,10,0,22,60,0,2.291,"Positive non-mnemonic imagery",NA
+326,10,0,18,7,1,1.377,"Positive non-mnemonic imagery",NA
+326,10,0,40,100,0,1.765,"Positive non-mnemonic imagery",NA
+326,10,0,20,100,0,1.65,"Positive non-mnemonic imagery",NA
+326,10,0,18,4,1,1.208,"Positive non-mnemonic imagery",NA
+326,10,0,40,7,1,0.954,"Positive non-mnemonic imagery",NA
+326,10,0,28,180,0,1.634,"Positive non-mnemonic imagery",NA
+326,10,0,25,4,1,1.997,"Positive non-mnemonic imagery",NA
+326,10,0,20,60,0,1.598,"Positive non-mnemonic imagery",NA
+326,10,0,22,180,0,1.605,"Positive non-mnemonic imagery",NA
+326,10,0,28,4,1,1.078,"Positive non-mnemonic imagery",NA
+326,10,0,25,60,0,1.401,"Positive non-mnemonic imagery",NA
+326,10,0,11,4,1,2.01,"Positive non-mnemonic imagery",NA
+326,10,0,32,4,1,1.085,"Positive non-mnemonic imagery",NA
+326,10,0,40,30,1,1.717,"Positive non-mnemonic imagery",NA
+326,10,0,35,60,0,2.729,"Positive non-mnemonic imagery",NA
+326,10,0,15,30,1,2.971,"Positive non-mnemonic imagery",NA
+326,10,0,20,7,1,1.209,"Positive non-mnemonic imagery",NA
+326,10,0,25,180,0,1.543,"Positive non-mnemonic imagery",NA
+326,10,0,15,60,0,1.686,"Positive non-mnemonic imagery",NA
+326,10,0,35,180,0,1.1,"Positive non-mnemonic imagery",NA
+326,10,0,28,7,1,1.494,"Positive non-mnemonic imagery",NA
+326,10,0,28,30,0,2.707,"Positive non-mnemonic imagery",NA
+326,10,0,11,30,0,1.442,"Positive non-mnemonic imagery",NA
+326,10,0,35,100,0,1.642,"Positive non-mnemonic imagery",NA
+326,10,0,22,7,1,1.609,"Positive non-mnemonic imagery",NA
+326,10,0,22,30,1,1.327,"Positive non-mnemonic imagery",NA
+326,10,0,18,100,0,0.768,"Positive non-mnemonic imagery",NA
+326,10,0,40,4,1,1.636,"Positive non-mnemonic imagery",NA
+326,10,0,15,100,0,1.146,"Positive non-mnemonic imagery",NA
+328,10,0,28,4,1,3.04,NA,NA
+328,10,0,18,100,1,3.584,NA,NA
+328,10,0,25,180,0,3.693,NA,NA
+328,10,0,40,100,1,2.706,NA,NA
+328,10,0,18,60,1,2.658,NA,NA
+328,10,0,35,30,1,1.64,NA,NA
+328,10,0,15,4,1,1.836,NA,NA
+328,10,0,15,180,0,2.113,NA,NA
+328,10,0,11,60,0,2.203,NA,NA
+328,10,0,28,60,1,1.765,NA,NA
+328,10,0,22,30,1,1.412,NA,NA
+328,10,0,28,7,1,1.312,NA,NA
+328,10,0,20,7,1,1.674,NA,NA
+328,10,0,22,60,1,2.37,NA,NA
+328,10,0,20,180,0,3.241,NA,NA
+328,10,0,11,7,1,1.931,NA,NA
+328,10,0,35,60,1,1.452,NA,NA
+328,10,0,20,30,1,1.286,NA,NA
+328,10,0,35,180,1,2.165,NA,NA
+328,10,0,22,100,1,2.949,NA,NA
+328,10,0,32,30,1,1.305,NA,NA
+328,10,0,18,180,0,2.113,NA,NA
+328,10,0,15,100,0,1.752,NA,NA
+328,10,0,11,30,1,1.626,NA,NA
+328,10,0,11,4,1,1.808,NA,NA
+328,10,0,11,100,0,1.912,NA,NA
+328,10,0,15,7,1,1.293,NA,NA
+328,10,0,32,100,1,1.322,NA,NA
+328,10,0,28,100,1,1.725,NA,NA
+328,10,0,18,30,1,1.621,NA,NA
+328,10,0,40,7,1,1.489,NA,NA
+328,10,0,22,180,0,2.803,NA,NA
+328,10,0,20,30,1,0.892,NA,NA
+328,10,0,11,7,1,1.193,NA,NA
+328,10,0,35,30,1,0.876,NA,NA
+328,10,0,28,100,1,2.373,NA,NA
+328,10,0,32,7,1,1.53,NA,NA
+328,10,0,25,4,1,1.271,NA,NA
+328,10,0,28,7,1,0.957,NA,NA
+328,10,0,11,30,1,1.458,NA,NA
+328,10,0,35,100,1,1.275,NA,NA
+328,10,0,25,7,1,0.975,NA,NA
+328,10,0,25,30,1,1.431,NA,NA
+328,10,0,15,60,1,1.831,NA,NA
+328,10,0,22,100,1,3.369,NA,NA
+328,10,0,22,60,1,1.432,NA,NA
+328,10,0,18,7,1,1.001,NA,NA
+328,10,0,15,30,1,1.083,NA,NA
+328,10,0,11,4,1,2.077,NA,NA
+328,10,0,18,30,1,1.337,NA,NA
+328,10,0,32,180,1,1.805,NA,NA
+328,10,0,22,30,1,0.898,NA,NA
+328,10,0,32,30,1,1.036,NA,NA
+328,10,0,20,4,1,1.26,NA,NA
+328,10,0,35,60,1,1.056,NA,NA
+328,10,0,18,180,0,1.989,NA,NA
+328,10,0,20,7,1,0.755,NA,NA
+328,10,0,18,4,1,1.243,NA,NA
+328,10,0,32,60,1,1.124,NA,NA
+328,10,0,15,4,1,0.97,NA,NA
+328,10,0,40,180,1,1.984,"Positive non-mnemonic imagery",NA
+328,10,0,18,7,1,1.426,"Positive non-mnemonic imagery",NA
+328,10,0,32,180,1,1.745,"Positive non-mnemonic imagery",NA
+328,10,0,22,7,1,1.341,"Positive non-mnemonic imagery",NA
+328,10,0,22,180,0,2.418,"Positive non-mnemonic imagery",NA
+328,10,0,32,4,1,1.179,"Positive non-mnemonic imagery",NA
+328,10,0,25,60,1,1.469,"Positive non-mnemonic imagery",NA
+328,10,0,32,7,1,1.477,"Positive non-mnemonic imagery",NA
+328,10,0,28,180,1,2.842,"Positive non-mnemonic imagery",NA
+328,10,0,11,180,0,1.208,"Positive non-mnemonic imagery",NA
+328,10,0,18,4,1,1.521,"Positive non-mnemonic imagery",NA
+328,10,0,22,4,1,1.542,"Positive non-mnemonic imagery",NA
+328,10,0,40,30,1,1.602,"Positive non-mnemonic imagery",NA
+328,10,0,25,4,1,1.623,"Positive non-mnemonic imagery",NA
+328,10,0,20,4,1,1.476,"Positive non-mnemonic imagery",NA
+328,10,0,35,7,1,1,"Positive non-mnemonic imagery",NA
+328,10,0,15,60,0,2.729,"Positive non-mnemonic imagery",NA
+328,10,0,28,30,1,1.211,"Positive non-mnemonic imagery",NA
+328,10,0,32,60,1,1.512,"Positive non-mnemonic imagery",NA
+328,10,0,20,100,0,3.275,"Positive non-mnemonic imagery",NA
+328,10,0,15,30,1,1.358,"Positive non-mnemonic imagery",NA
+328,10,0,40,7,1,1.225,"Positive non-mnemonic imagery",NA
+328,10,0,25,7,1,0.873,"Positive non-mnemonic imagery",NA
+328,10,0,25,30,1,1.115,"Positive non-mnemonic imagery",NA
+328,10,0,25,100,1,2.808,"Positive non-mnemonic imagery",NA
+328,10,0,20,60,1,1.925,"Positive non-mnemonic imagery",NA
+328,10,0,40,4,1,1.266,"Positive non-mnemonic imagery",NA
+328,10,0,35,100,1,1.937,"Positive non-mnemonic imagery",NA
+328,10,0,40,60,1,1.455,"Positive non-mnemonic imagery",NA
+328,10,0,35,4,1,1.208,"Positive non-mnemonic imagery",NA
+328,10,0,20,180,0,2.344,"Positive non-mnemonic imagery",NA
+328,10,0,35,180,1,3.255,"Positive non-mnemonic imagery",NA
+328,10,0,18,100,0,1.446,"Positive non-mnemonic imagery",NA
+328,10,0,20,60,0,2.512,"Positive non-mnemonic imagery",NA
+328,10,0,25,180,0,2.225,"Positive non-mnemonic imagery",NA
+328,10,0,28,4,1,1.451,"Positive non-mnemonic imagery",NA
+328,10,0,40,100,1,1.917,"Positive non-mnemonic imagery",NA
+328,10,0,40,60,1,0.928,"Positive non-mnemonic imagery",NA
+328,10,0,25,100,1,1.192,"Positive non-mnemonic imagery",NA
+328,10,0,15,7,1,1.699,"Positive non-mnemonic imagery",NA
+328,10,0,22,7,1,0.918,"Positive non-mnemonic imagery",NA
+328,10,0,20,100,1,1.361,"Positive non-mnemonic imagery",NA
+328,10,0,25,60,1,1.21,"Positive non-mnemonic imagery",NA
+328,10,0,18,60,1,1.06,"Positive non-mnemonic imagery",NA
+328,10,0,11,180,0,1.978,"Positive non-mnemonic imagery",NA
+328,10,0,35,4,1,0.914,"Positive non-mnemonic imagery",NA
+328,10,0,28,30,1,0.877,"Positive non-mnemonic imagery",NA
+328,10,0,32,100,1,0.971,"Positive non-mnemonic imagery",NA
+328,10,0,35,7,1,1.195,"Positive non-mnemonic imagery",NA
+328,10,0,15,180,1,1.039,"Positive non-mnemonic imagery",NA
+328,10,0,28,180,1,1.253,"Positive non-mnemonic imagery",NA
+328,10,0,40,30,1,1.285,"Positive non-mnemonic imagery",NA
+328,10,0,28,60,1,1.047,"Positive non-mnemonic imagery",NA
+328,10,0,40,4,1,0.889,"Positive non-mnemonic imagery",NA
+328,10,0,32,4,1,1.468,"Positive non-mnemonic imagery",NA
+328,10,0,11,100,0,1.983,"Positive non-mnemonic imagery",NA
+328,10,0,22,4,1,1.025,"Positive non-mnemonic imagery",NA
+328,10,0,15,100,1,2.83,"Positive non-mnemonic imagery",NA
+328,10,0,40,180,1,1.673,"Positive non-mnemonic imagery",NA
+328,10,0,11,60,0,1.923,"Positive non-mnemonic imagery",NA
+329,10,0,22,180,0,2.797,NA,NA
+329,10,0,35,100,1,2.627,NA,NA
+329,10,0,25,4,1,0.96,NA,NA
+329,10,0,11,7,1,1.97,NA,NA
+329,10,0,11,4,1,1.918,NA,NA
+329,10,0,15,30,0,2.067,NA,NA
+329,10,0,20,100,0,2.269,NA,NA
+329,10,0,40,180,1,1.897,NA,NA
+329,10,0,32,4,1,1.198,NA,NA
+329,10,0,28,100,1,2.041,NA,NA
+329,10,0,22,7,1,1.045,NA,NA
+329,10,0,25,180,0,1.674,NA,NA
+329,10,0,40,4,1,1.622,NA,NA
+329,10,0,35,60,1,1.36,NA,NA
+329,10,0,32,7,1,0.989,NA,NA
+329,10,0,28,180,0,1.693,NA,NA
+329,10,0,35,180,0,1.814,NA,NA
+329,10,0,15,4,1,0.861,NA,NA
+329,10,0,40,7,1,1.475,NA,NA
+329,10,0,15,7,1,1.356,NA,NA
+329,10,0,18,7,1,1.161,NA,NA
+329,10,0,25,60,1,2.024,NA,NA
+329,10,0,15,180,0,0.918,NA,NA
+329,10,0,22,30,1,1.604,NA,NA
+329,10,0,18,180,0,1.236,NA,NA
+329,10,0,18,100,0,1.705,NA,NA
+329,10,0,35,30,1,0.998,NA,NA
+329,10,0,40,30,1,1.289,NA,NA
+329,10,0,18,4,1,1.238,NA,NA
+329,10,0,15,100,0,1.494,NA,NA
+329,10,0,15,180,0,1.764,NA,NA
+329,10,0,32,7,1,1.107,NA,NA
+329,10,0,11,100,0,1.119,NA,NA
+329,10,0,28,180,0,1.393,NA,NA
+329,10,0,20,100,0,1.554,NA,NA
+329,10,0,25,4,1,0.955,NA,NA
+329,10,0,25,180,0,1.918,NA,NA
+329,10,0,22,4,1,1.63,NA,NA
+329,10,0,22,100,0,1.305,NA,NA
+329,10,0,32,30,1,1.004,NA,NA
+329,10,0,28,100,0,1.38,NA,NA
+329,10,0,20,30,1,1.785,NA,NA
+329,10,0,15,100,0,1.919,NA,NA
+329,10,0,20,60,0,1.904,NA,NA
+329,10,0,20,4,1,0.869,NA,NA
+329,10,0,25,100,0,1.406,NA,NA
+329,10,0,18,60,0,1.532,NA,NA
+329,10,0,11,60,0,1.035,NA,NA
+329,10,0,22,60,0,1.874,NA,NA
+329,10,0,40,4,1,1.554,NA,NA
+329,10,0,28,60,1,2.411,NA,NA
+329,10,0,25,60,1,1.654,NA,NA
+329,10,0,22,30,1,1.333,NA,NA
+329,10,0,35,180,0,1.589,NA,NA
+329,10,0,28,7,1,1.159,NA,NA
+329,10,0,25,7,1,0.851,NA,NA
+329,10,0,11,7,0,1.623,NA,NA
+329,10,0,15,4,1,1.253,NA,NA
+329,10,0,11,30,0,1.252,NA,NA
+329,10,0,20,7,1,0.879,NA,NA
+329,10,0,25,100,0,3.026,"Positive non-mnemonic imagery",NA
+329,10,0,40,60,1,1.912,"Positive non-mnemonic imagery",NA
+329,10,0,20,30,1,2.11,"Positive non-mnemonic imagery",NA
+329,10,0,32,180,0,2.29,"Positive non-mnemonic imagery",NA
+329,10,0,28,60,1,2.71,"Positive non-mnemonic imagery",NA
+329,10,0,11,60,0,2.105,"Positive non-mnemonic imagery",NA
+329,10,0,28,7,1,1.735,"Positive non-mnemonic imagery",NA
+329,10,0,32,60,1,1.294,"Positive non-mnemonic imagery",NA
+329,10,0,25,7,1,1.642,"Positive non-mnemonic imagery",NA
+329,10,0,20,180,0,1.289,"Positive non-mnemonic imagery",NA
+329,10,0,22,4,0,1.373,"Positive non-mnemonic imagery",NA
+329,10,0,28,4,1,1.934,"Positive non-mnemonic imagery",NA
+329,10,0,28,30,1,1.298,"Positive non-mnemonic imagery",NA
+329,10,0,22,100,0,1.875,"Positive non-mnemonic imagery",NA
+329,10,0,25,30,1,1.256,"Positive non-mnemonic imagery",NA
+329,10,0,11,100,0,1.452,"Positive non-mnemonic imagery",NA
+329,10,0,20,60,1,1.886,"Positive non-mnemonic imagery",NA
+329,10,0,35,4,1,1.105,"Positive non-mnemonic imagery",NA
+329,10,0,40,100,0,2.738,"Positive non-mnemonic imagery",NA
+329,10,0,32,30,1,1.09,"Positive non-mnemonic imagery",NA
+329,10,0,18,60,0,1.484,"Positive non-mnemonic imagery",NA
+329,10,0,20,4,1,1.153,"Positive non-mnemonic imagery",NA
+329,10,0,11,30,0,1.593,"Positive non-mnemonic imagery",NA
+329,10,0,35,7,1,1.165,"Positive non-mnemonic imagery",NA
+329,10,0,32,100,1,1.752,"Positive non-mnemonic imagery",NA
+329,10,0,22,60,1,1.913,"Positive non-mnemonic imagery",NA
+329,10,0,18,30,1,1.083,"Positive non-mnemonic imagery",NA
+329,10,0,11,180,0,1.32,"Positive non-mnemonic imagery",NA
+329,10,0,15,60,1,1.535,"Positive non-mnemonic imagery",NA
+329,10,0,20,7,1,1.16,"Positive non-mnemonic imagery",NA
+329,10,0,32,100,0,1.836,"Positive non-mnemonic imagery",NA
+329,10,0,18,4,1,0.935,"Positive non-mnemonic imagery",NA
+329,10,0,15,60,0,1.239,"Positive non-mnemonic imagery",NA
+329,10,0,40,30,1,1.072,"Positive non-mnemonic imagery",NA
+329,10,0,32,180,0,1.097,"Positive non-mnemonic imagery",NA
+329,10,0,22,7,1,1.353,"Positive non-mnemonic imagery",NA
+329,10,0,20,180,0,1.278,"Positive non-mnemonic imagery",NA
+329,10,0,22,180,0,1.166,"Positive non-mnemonic imagery",NA
+329,10,0,35,7,1,1.057,"Positive non-mnemonic imagery",NA
+329,10,0,40,100,1,1.888,"Positive non-mnemonic imagery",NA
+329,10,0,28,4,1,1.15,"Positive non-mnemonic imagery",NA
+329,10,0,35,60,1,1.483,"Positive non-mnemonic imagery",NA
+329,10,0,11,4,0,1.596,"Positive non-mnemonic imagery",NA
+329,10,0,40,60,1,1.531,"Positive non-mnemonic imagery",NA
+329,10,0,40,7,1,1.015,"Positive non-mnemonic imagery",NA
+329,10,0,32,60,1,1.356,"Positive non-mnemonic imagery",NA
+329,10,0,40,180,0,1.052,"Positive non-mnemonic imagery",NA
+329,10,0,15,7,1,1.196,"Positive non-mnemonic imagery",NA
+329,10,0,35,30,1,1.025,"Positive non-mnemonic imagery",NA
+329,10,0,28,30,1,1.524,"Positive non-mnemonic imagery",NA
+329,10,0,15,30,0,1.328,"Positive non-mnemonic imagery",NA
+329,10,0,18,100,0,1.469,"Positive non-mnemonic imagery",NA
+329,10,0,11,180,0,1.408,"Positive non-mnemonic imagery",NA
+329,10,0,35,4,1,1.047,"Positive non-mnemonic imagery",NA
+329,10,0,25,30,1,2.064,"Positive non-mnemonic imagery",NA
+329,10,0,35,100,0,1.455,"Positive non-mnemonic imagery",NA
+329,10,0,18,30,0,1.718,"Positive non-mnemonic imagery",NA
+329,10,0,18,180,0,1.29,"Positive non-mnemonic imagery",NA
+329,10,0,18,7,1,0.98,"Positive non-mnemonic imagery",NA
+329,10,0,32,4,1,1.408,"Positive non-mnemonic imagery",NA
+330,10,0,40,30,1,2.391,NA,NA
+330,10,0,28,7,1,1.364,NA,NA
+330,10,0,40,4,1,0.97,NA,NA
+330,10,0,20,180,0,1.266,NA,NA
+330,10,0,35,30,1,2.026,NA,NA
+330,10,0,25,60,0,1.412,NA,NA
+330,10,0,15,60,0,2.223,NA,NA
+330,10,0,11,60,0,1.579,NA,NA
+330,10,0,15,30,0,1.487,NA,NA
+330,10,0,40,7,1,1.033,NA,NA
+330,10,0,15,100,0,0.829,NA,NA
+330,10,0,40,100,0,1.475,NA,NA
+330,10,0,11,100,0,1.642,NA,NA
+330,10,0,32,30,1,1.605,NA,NA
+330,10,0,25,30,1,1.286,NA,NA
+330,10,0,35,4,1,1.171,NA,NA
+330,10,0,35,60,1,1.025,NA,NA
+330,10,0,11,7,0,1.296,NA,NA
+330,10,0,28,100,0,1.381,NA,NA
+330,10,0,20,100,0,1.577,NA,NA
+330,10,0,32,100,0,1.421,NA,NA
+330,10,0,11,4,0,2.029,NA,NA
+330,10,0,35,100,1,2.332,NA,NA
+330,10,0,11,30,0,0.903,NA,NA
+330,10,0,25,180,0,2.089,NA,NA
+330,10,0,25,4,1,1.571,NA,NA
+330,10,0,35,7,1,1.196,NA,NA
+330,10,0,15,4,1,0.95,NA,NA
+330,10,0,15,7,1,1,NA,NA
+330,10,0,28,180,0,0.913,NA,NA
+330,10,0,35,180,0,1.484,NA,NA
+330,10,0,32,60,1,2.021,NA,NA
+330,10,0,25,30,1,1.996,NA,NA
+330,10,0,20,7,1,1.7,NA,NA
+330,10,0,20,180,0,1.431,NA,NA
+330,10,0,32,180,0,1.512,NA,NA
+330,10,0,25,60,1,2.384,NA,NA
+330,10,0,11,4,1,1.579,NA,NA
+330,10,0,40,100,1,2.353,NA,NA
+330,10,0,32,7,1,1.506,NA,NA
+330,10,0,22,7,1,1.082,NA,NA
+330,10,0,22,4,1,1.308,NA,NA
+330,10,0,15,100,0,2.045,NA,NA
+330,10,0,35,60,1,1.599,NA,NA
+330,10,0,18,30,1,1.204,NA,NA
+330,10,0,35,7,1,0.792,NA,NA
+330,10,0,18,180,0,0.855,NA,NA
+330,10,0,11,30,0,1.255,NA,NA
+330,10,0,20,60,1,1.413,NA,NA
+330,10,0,40,7,1,1.27,NA,NA
+330,10,0,22,180,0,0.748,NA,NA
+330,10,0,18,7,1,0.956,NA,NA
+330,10,0,15,180,0,1.476,NA,NA
+330,10,0,15,60,0,1.321,NA,NA
+330,10,0,11,180,0,1.774,NA,NA
+330,10,0,32,100,0,2.422,NA,NA
+330,10,0,15,4,1,1.557,NA,NA
+330,10,0,15,7,1,1.593,NA,NA
+330,10,0,28,7,1,1.287,NA,NA
+330,10,0,22,30,1,1.829,NA,NA
+330,10,0,40,60,1,2.176,"Positive non-mnemonic imagery",NA
+330,10,0,25,100,0,1.911,"Positive non-mnemonic imagery",NA
+330,10,0,25,7,1,1.473,"Positive non-mnemonic imagery",NA
+330,10,0,35,180,0,1.733,"Positive non-mnemonic imagery",NA
+330,10,0,22,7,1,1.397,"Positive non-mnemonic imagery",NA
+330,10,0,11,180,0,1.592,"Positive non-mnemonic imagery",NA
+330,10,0,32,180,0,1.442,"Positive non-mnemonic imagery",NA
+330,10,0,20,4,1,1.539,"Positive non-mnemonic imagery",NA
+330,10,0,20,30,0,0.192,"Positive non-mnemonic imagery",NA
+330,10,0,22,100,0,1.234,"Positive non-mnemonic imagery",NA
+330,10,0,18,60,0,1.95,"Positive non-mnemonic imagery",NA
+330,10,0,40,180,0,1.765,"Positive non-mnemonic imagery",NA
+330,10,0,22,30,1,1.787,"Positive non-mnemonic imagery",NA
+330,10,0,32,60,0,2.136,"Positive non-mnemonic imagery",NA
+330,10,0,22,60,0,2.203,"Positive non-mnemonic imagery",NA
+330,10,0,20,7,1,1.62,"Positive non-mnemonic imagery",NA
+330,10,0,18,100,0,1.411,"Positive non-mnemonic imagery",NA
+330,10,0,15,180,0,1.417,"Positive non-mnemonic imagery",NA
+330,10,0,20,60,0,2.348,"Positive non-mnemonic imagery",NA
+330,10,0,28,30,1,1.409,"Positive non-mnemonic imagery",NA
+330,10,0,18,180,0,0.871,"Positive non-mnemonic imagery",NA
+330,10,0,28,60,0,1.508,"Positive non-mnemonic imagery",NA
+330,10,0,22,180,0,1.214,"Positive non-mnemonic imagery",NA
+330,10,0,22,4,1,1.173,"Positive non-mnemonic imagery",NA
+330,10,0,32,4,1,1.594,"Positive non-mnemonic imagery",NA
+330,10,0,18,4,1,1.425,"Positive non-mnemonic imagery",NA
+330,10,0,28,4,1,1.52,"Positive non-mnemonic imagery",NA
+330,10,0,32,7,1,1.268,"Positive non-mnemonic imagery",NA
+330,10,0,18,7,1,1.233,"Positive non-mnemonic imagery",NA
+330,10,0,18,30,0,2.162,"Positive non-mnemonic imagery",NA
+330,10,0,35,100,0,1.699,"Positive non-mnemonic imagery",NA
+330,10,0,18,60,0,1.893,"Positive non-mnemonic imagery",NA
+330,10,0,40,30,1,0.918,"Positive non-mnemonic imagery",NA
+330,10,0,40,60,1,1.9,"Positive non-mnemonic imagery",NA
+330,10,0,28,4,1,1.092,"Positive non-mnemonic imagery",NA
+330,10,0,11,100,0,0.717,"Positive non-mnemonic imagery",NA
+330,10,0,18,4,1,1.283,"Positive non-mnemonic imagery",NA
+330,10,0,28,100,0,1.411,"Positive non-mnemonic imagery",NA
+330,10,0,28,30,1,2.258,"Positive non-mnemonic imagery",NA
+330,10,0,20,100,0,1.375,"Positive non-mnemonic imagery",NA
+330,10,0,25,100,0,0.858,"Positive non-mnemonic imagery",NA
+330,10,0,28,180,0,0.94,"Positive non-mnemonic imagery",NA
+330,10,0,35,30,1,1.419,"Positive non-mnemonic imagery",NA
+330,10,0,32,30,1,1.655,"Positive non-mnemonic imagery",NA
+330,10,0,11,60,0,1.472,"Positive non-mnemonic imagery",NA
+330,10,0,20,4,1,1.646,"Positive non-mnemonic imagery",NA
+330,10,0,20,30,1,1.783,"Positive non-mnemonic imagery",NA
+330,10,0,22,100,0,1.476,"Positive non-mnemonic imagery",NA
+330,10,0,40,180,0,2.433,"Positive non-mnemonic imagery",NA
+330,10,0,40,4,1,1.392,"Positive non-mnemonic imagery",NA
+330,10,0,25,4,1,1.485,"Positive non-mnemonic imagery",NA
+330,10,0,25,7,1,1.477,"Positive non-mnemonic imagery",NA
+330,10,0,11,7,0,1.551,"Positive non-mnemonic imagery",NA
+330,10,0,32,4,1,1.56,"Positive non-mnemonic imagery",NA
+330,10,0,18,100,0,1.767,"Positive non-mnemonic imagery",NA
+330,10,0,25,180,0,1.453,"Positive non-mnemonic imagery",NA
+330,10,0,15,30,0,2.49,"Positive non-mnemonic imagery",NA
+330,10,0,35,4,1,1.926,"Positive non-mnemonic imagery",NA
+330,10,0,22,60,0,1.427,"Positive non-mnemonic imagery",NA
+330,10,0,28,60,0,2.124,"Positive non-mnemonic imagery",NA
+332,10,0,28,100,1,2.718,NA,NA
+332,10,0,18,60,0,2.545,NA,NA
+332,10,0,18,30,0,3.664,NA,NA
+332,10,0,20,7,1,2,NA,NA
+332,10,0,18,7,1,1.842,NA,NA
+332,10,0,25,4,1,1.845,NA,NA
+332,10,0,22,30,0,3.629,NA,NA
+332,10,0,28,60,0,1.461,NA,NA
+332,10,0,28,30,0,2.179,NA,NA
+332,10,0,28,4,1,1.494,NA,NA
+332,10,0,22,7,1,2.549,NA,NA
+332,10,0,40,7,1,1.257,NA,NA
+332,10,0,22,4,1,2.032,NA,NA
+332,10,0,32,30,0,1.926,NA,NA
+332,10,0,35,100,0,1.463,NA,NA
+332,10,0,35,60,0,1.5,NA,NA
+332,10,0,15,30,0,2.444,NA,NA
+332,10,0,25,180,0,1.903,NA,NA
+332,10,0,11,7,1,2.435,NA,NA
+332,10,0,20,100,0,1.309,NA,NA
+332,10,0,28,7,1,1.097,NA,NA
+332,10,0,15,100,0,1.589,NA,NA
+332,10,0,25,60,0,1.464,NA,NA
+332,10,0,32,4,1,1.51,NA,NA
+332,10,0,15,60,0,1.888,NA,NA
+332,10,0,18,100,0,1.892,NA,NA
+332,10,0,11,30,0,2.258,NA,NA
+332,10,0,35,4,1,1.11,NA,NA
+332,10,0,20,4,1,1.322,NA,NA
+332,10,0,18,4,1,1.274,NA,NA
+332,10,0,32,7,1,1.665,NA,NA
+332,10,0,20,180,0,1.05,NA,NA
+332,10,0,28,4,1,1.046,NA,NA
+332,10,0,32,30,1,2.422,NA,NA
+332,10,0,40,7,1,0.963,NA,NA
+332,10,0,25,30,0,1.949,NA,NA
+332,10,0,32,4,1,1.581,NA,NA
+332,10,0,15,4,1,2.284,NA,NA
+332,10,0,11,7,0,1.844,NA,NA
+332,10,0,32,60,0,1.211,NA,NA
+332,10,0,35,7,1,1.533,NA,NA
+332,10,0,20,60,0,1.327,NA,NA
+332,10,0,20,30,0,2.043,NA,NA
+332,10,0,11,30,0,1.613,NA,NA
+332,10,0,20,4,1,1.172,NA,NA
+332,10,0,28,60,0,1.202,NA,NA
+332,10,0,40,180,0,1.414,NA,NA
+332,10,0,15,100,0,1.216,NA,NA
+332,10,0,11,180,0,1.618,NA,NA
+332,10,0,40,4,1,0.989,NA,NA
+332,10,0,11,100,0,2.186,NA,NA
+332,10,0,25,60,0,1.095,NA,NA
+332,10,0,25,4,1,1.364,NA,NA
+332,10,0,28,30,0,2.451,NA,NA
+332,10,0,25,100,0,1.966,NA,NA
+332,10,0,35,30,1,1.602,NA,NA
+332,10,0,25,7,1,1.083,NA,NA
+332,10,0,20,7,1,1.417,NA,NA
+332,10,0,22,4,1,1.29,NA,NA
+332,10,0,40,100,0,0.963,NA,NA
+332,10,0,22,60,0,2.091,"Positive non-mnemonic imagery",NA
+332,10,0,32,100,0,1.383,"Positive non-mnemonic imagery",NA
+332,10,0,40,100,0,2.11,"Positive non-mnemonic imagery",NA
+332,10,0,15,180,0,2.064,"Positive non-mnemonic imagery",NA
+332,10,0,20,30,0,2.024,"Positive non-mnemonic imagery",NA
+332,10,0,11,180,0,1.592,"Positive non-mnemonic imagery",NA
+332,10,0,40,4,1,2.18,"Positive non-mnemonic imagery",NA
+332,10,0,40,30,1,2.619,"Positive non-mnemonic imagery",NA
+332,10,0,11,60,0,1.609,"Positive non-mnemonic imagery",NA
+332,10,0,15,7,1,1.17,"Positive non-mnemonic imagery",NA
+332,10,0,40,60,0,1.23,"Positive non-mnemonic imagery",NA
+332,10,0,25,7,1,1.817,"Positive non-mnemonic imagery",NA
+332,10,0,35,30,0,2.001,"Positive non-mnemonic imagery",NA
+332,10,0,22,100,0,1.604,"Positive non-mnemonic imagery",NA
+332,10,0,28,180,0,1.706,"Positive non-mnemonic imagery",NA
+332,10,0,32,60,0,2.006,"Positive non-mnemonic imagery",NA
+332,10,0,15,4,1,1.758,"Positive non-mnemonic imagery",NA
+332,10,0,22,180,0,1.4,"Positive non-mnemonic imagery",NA
+332,10,0,35,180,0,1.767,"Positive non-mnemonic imagery",NA
+332,10,0,32,7,1,2.087,"Positive non-mnemonic imagery",NA
+332,10,0,11,4,1,2.309,"Positive non-mnemonic imagery",NA
+332,10,0,20,60,0,2.251,"Positive non-mnemonic imagery",NA
+332,10,0,25,100,0,1.804,"Positive non-mnemonic imagery",NA
+332,10,0,18,180,0,1.902,"Positive non-mnemonic imagery",NA
+332,10,0,25,30,1,2.592,"Positive non-mnemonic imagery",NA
+332,10,0,32,180,0,1.528,"Positive non-mnemonic imagery",NA
+332,10,0,11,100,0,1.329,"Positive non-mnemonic imagery",NA
+332,10,0,35,7,1,1.723,"Positive non-mnemonic imagery",NA
+332,10,0,40,180,0,1.377,"Positive non-mnemonic imagery",NA
+332,10,0,20,180,0,1.286,"Positive non-mnemonic imagery",NA
+332,10,0,22,7,1,2.275,"Positive non-mnemonic imagery",NA
+332,10,0,22,30,0,2.099,"Positive non-mnemonic imagery",NA
+332,10,0,40,30,1,1.738,"Positive non-mnemonic imagery",NA
+332,10,0,20,100,0,1.539,"Positive non-mnemonic imagery",NA
+332,10,0,22,100,0,1.54,"Positive non-mnemonic imagery",NA
+332,10,0,25,180,0,1.502,"Positive non-mnemonic imagery",NA
+332,10,0,11,60,0,1.223,"Positive non-mnemonic imagery",NA
+332,10,0,15,7,1,1.673,"Positive non-mnemonic imagery",NA
+332,10,0,18,180,0,0.953,"Positive non-mnemonic imagery",NA
+332,10,0,28,180,0,1.104,"Positive non-mnemonic imagery",NA
+332,10,0,28,100,0,0.993,"Positive non-mnemonic imagery",NA
+332,10,0,35,60,0,1.344,"Positive non-mnemonic imagery",NA
+332,10,0,35,4,1,1.338,"Positive non-mnemonic imagery",NA
+332,10,0,15,60,0,1.667,"Positive non-mnemonic imagery",NA
+332,10,0,18,100,0,1.205,"Positive non-mnemonic imagery",NA
+332,10,0,32,180,0,1.443,"Positive non-mnemonic imagery",NA
+332,10,0,32,100,0,0.99,"Positive non-mnemonic imagery",NA
+332,10,0,15,30,0,1.811,"Positive non-mnemonic imagery",NA
+332,10,0,15,180,0,1.677,"Positive non-mnemonic imagery",NA
+332,10,0,18,7,1,1.232,"Positive non-mnemonic imagery",NA
+332,10,0,11,4,0,2.092,"Positive non-mnemonic imagery",NA
+332,10,0,22,180,0,1.137,"Positive non-mnemonic imagery",NA
+332,10,0,28,7,1,1.251,"Positive non-mnemonic imagery",NA
+332,10,0,18,60,0,1.908,"Positive non-mnemonic imagery",NA
+332,10,0,35,100,0,1.247,"Positive non-mnemonic imagery",NA
+332,10,0,18,4,1,1.962,"Positive non-mnemonic imagery",NA
+332,10,0,40,60,0,1.43,"Positive non-mnemonic imagery",NA
+332,10,0,22,60,0,1.298,"Positive non-mnemonic imagery",NA
+332,10,0,35,180,0,1.044,"Positive non-mnemonic imagery",NA
+332,10,0,18,30,0,1.603,"Positive non-mnemonic imagery",NA
+333,10,0,18,60,0,2.349,NA,NA
+333,10,0,22,180,0,1.919,NA,NA
+333,10,0,32,7,1,2.012,NA,NA
+333,10,0,40,180,0,1.877,NA,NA
+333,10,0,28,60,1,3.856,NA,NA
+333,10,0,18,30,1,7.381,NA,NA
+333,10,0,18,100,0,2.035,NA,NA
+333,10,0,35,4,1,1.947,NA,NA
+333,10,0,32,100,0,2.047,NA,NA
+333,10,0,28,7,1,1.398,NA,NA
+333,10,0,11,180,0,1.451,NA,NA
+333,10,0,22,7,1,1.634,NA,NA
+333,10,0,28,4,1,1.732,NA,NA
+333,10,0,22,4,1,1.518,NA,NA
+333,10,0,28,100,0,1.836,NA,NA
+333,10,0,35,100,0,1.93,NA,NA
+333,10,0,40,7,1,1.902,NA,NA
+333,10,0,25,100,0,2.148,NA,NA
+333,10,0,20,30,1,4.306,NA,NA
+333,10,0,11,30,0,1.994,NA,NA
+333,10,0,11,7,0,1.476,NA,NA
+333,10,0,25,4,1,1.569,NA,NA
+333,10,0,35,60,1,8.926,NA,NA
+333,10,0,11,60,0,1.392,NA,NA
+333,10,0,18,180,0,1.847,NA,NA
+333,10,0,28,180,0,2.086,NA,NA
+333,10,0,32,60,1,3.295,NA,NA
+333,10,0,22,100,0,1.86,NA,NA
+333,10,0,28,30,1,1.65,NA,NA
+333,10,0,20,100,0,1.96,NA,NA
+333,10,0,35,30,1,1.771,NA,NA
+333,10,0,15,4,1,2.966,NA,NA
+333,10,0,15,60,0,2.615,NA,NA
+333,10,0,22,100,0,1.695,NA,NA
+333,10,0,40,4,1,2.014,NA,NA
+333,10,0,20,4,1,1.496,NA,NA
+333,10,0,40,60,1,1.853,NA,NA
+333,10,0,15,7,1,2.917,NA,NA
+333,10,0,28,7,1,1.446,NA,NA
+333,10,0,15,100,0,1.723,NA,NA
+333,10,0,15,30,0,2.525,NA,NA
+333,10,0,11,60,0,2.323,NA,NA
+333,10,0,18,180,0,1.789,NA,NA
+333,10,0,40,30,1,1.674,NA,NA
+333,10,0,35,100,0,2.136,NA,NA
+333,10,0,25,7,1,1.873,NA,NA
+333,10,0,32,180,0,1.628,NA,NA
+333,10,0,35,180,0,1.446,NA,NA
+333,10,0,28,4,1,2.268,NA,NA
+333,10,0,35,4,1,1.282,NA,NA
+333,10,0,18,60,0,1.311,NA,NA
+333,10,0,22,4,1,1.422,NA,NA
+333,10,0,18,7,1,1.556,NA,NA
+333,10,0,35,7,1,1.335,NA,NA
+333,10,0,20,30,1,1.852,NA,NA
+333,10,0,28,180,0,1.565,NA,NA
+333,10,0,40,100,0,1.67,NA,NA
+333,10,0,15,180,0,1.331,NA,NA
+333,10,0,40,180,0,2.188,NA,NA
+333,10,0,25,180,0,1.975,NA,NA
+333,10,0,35,7,1,4.023,"Positive non-mnemonic imagery",NA
+333,10,0,25,60,0,2.451,"Positive non-mnemonic imagery",NA
+333,10,0,15,30,0,2.937,"Positive non-mnemonic imagery",NA
+333,10,0,25,30,1,7.123,"Positive non-mnemonic imagery",NA
+333,10,0,15,100,0,2.072,"Positive non-mnemonic imagery",NA
+333,10,0,40,30,1,2.095,"Positive non-mnemonic imagery",NA
+333,10,0,11,4,0,3.398,"Positive non-mnemonic imagery",NA
+333,10,0,40,4,1,1.895,"Positive non-mnemonic imagery",NA
+333,10,0,15,4,1,4.893,"Positive non-mnemonic imagery",NA
+333,10,0,32,180,0,2.218,"Positive non-mnemonic imagery",NA
+333,10,0,11,100,0,1.669,"Positive non-mnemonic imagery",NA
+333,10,0,20,60,0,3.652,"Positive non-mnemonic imagery",NA
+333,10,0,32,4,1,1.998,"Positive non-mnemonic imagery",NA
+333,10,0,25,180,0,1.899,"Positive non-mnemonic imagery",NA
+333,10,0,15,60,0,2.102,"Positive non-mnemonic imagery",NA
+333,10,0,22,60,0,2.928,"Positive non-mnemonic imagery",NA
+333,10,0,18,7,1,4.007,"Positive non-mnemonic imagery",NA
+333,10,0,35,30,1,2.537,"Positive non-mnemonic imagery",NA
+333,10,0,40,60,1,2.949,"Positive non-mnemonic imagery",NA
+333,10,0,22,30,1,4.971,"Positive non-mnemonic imagery",NA
+333,10,0,32,30,1,2.157,"Positive non-mnemonic imagery",NA
+333,10,0,15,180,0,1.773,"Positive non-mnemonic imagery",NA
+333,10,0,40,100,1,3.696,"Positive non-mnemonic imagery",NA
+333,10,0,25,7,1,2.617,"Positive non-mnemonic imagery",NA
+333,10,0,20,4,1,2.664,"Positive non-mnemonic imagery",NA
+333,10,0,20,180,0,1.918,"Positive non-mnemonic imagery",NA
+333,10,0,35,180,0,2.359,"Positive non-mnemonic imagery",NA
+333,10,0,15,7,1,2.075,"Positive non-mnemonic imagery",NA
+333,10,0,18,4,1,1.76,"Positive non-mnemonic imagery",NA
+333,10,0,20,7,1,2.21,"Positive non-mnemonic imagery",NA
+333,10,0,22,7,1,1.588,"Positive non-mnemonic imagery",NA
+333,10,0,32,60,1,3.463,"Positive non-mnemonic imagery",NA
+333,10,0,18,30,0,2.413,"Positive non-mnemonic imagery",NA
+333,10,0,18,100,0,1.52,"Positive non-mnemonic imagery",NA
+333,10,0,20,60,0,2.469,"Positive non-mnemonic imagery",NA
+333,10,0,25,100,0,1.913,"Positive non-mnemonic imagery",NA
+333,10,0,11,100,0,1.711,"Positive non-mnemonic imagery",NA
+333,10,0,25,30,1,2.93,"Positive non-mnemonic imagery",NA
+333,10,0,28,30,1,2.532,"Positive non-mnemonic imagery",NA
+333,10,0,22,180,0,1.588,"Positive non-mnemonic imagery",NA
+333,10,0,32,30,1,2.092,"Positive non-mnemonic imagery",NA
+333,10,0,20,7,1,1.948,"Positive non-mnemonic imagery",NA
+333,10,0,22,60,0,2.501,"Positive non-mnemonic imagery",NA
+333,10,0,40,7,1,2.406,"Positive non-mnemonic imagery",NA
+333,10,0,32,100,0,1.586,"Positive non-mnemonic imagery",NA
+333,10,0,11,30,0,1.565,"Positive non-mnemonic imagery",NA
+333,10,0,11,7,0,1.539,"Positive non-mnemonic imagery",NA
+333,10,0,20,180,0,1.395,"Positive non-mnemonic imagery",NA
+333,10,0,28,100,0,1.826,"Positive non-mnemonic imagery",NA
+333,10,0,35,60,1,1.473,"Positive non-mnemonic imagery",NA
+333,10,0,20,100,0,1.683,"Positive non-mnemonic imagery",NA
+333,10,0,11,180,0,1.235,"Positive non-mnemonic imagery",NA
+333,10,0,25,60,0,4.191,"Positive non-mnemonic imagery",NA
+333,10,0,28,60,1,2.818,"Positive non-mnemonic imagery",NA
+333,10,0,22,30,0,5.951,"Positive non-mnemonic imagery",NA
+333,10,0,18,4,1,1.676,"Positive non-mnemonic imagery",NA
+333,10,0,32,4,1,1.802,"Positive non-mnemonic imagery",NA
+333,10,0,32,7,1,2.035,"Positive non-mnemonic imagery",NA
+333,10,0,25,4,1,1.257,"Positive non-mnemonic imagery",NA
+333,10,0,11,4,0,1.488,"Positive non-mnemonic imagery",NA
+334,10,0,40,30,1,5.322,NA,NA
+334,10,0,15,180,0,2.154,NA,NA
+334,10,0,22,30,1,2.189,NA,NA
+334,10,0,32,4,1,2.084,NA,NA
+334,10,0,20,30,1,2.47,NA,NA
+334,10,0,25,4,1,1.497,NA,NA
+334,10,0,28,60,1,4.086,NA,NA
+334,10,0,40,180,0,3.081,NA,NA
+334,10,0,18,30,1,1.804,NA,NA
+334,10,0,22,180,0,1.996,NA,NA
+334,10,0,18,180,0,2.584,NA,NA
+334,10,0,20,7,1,1.984,NA,NA
+334,10,0,18,100,0,2.042,NA,NA
+334,10,0,20,4,1,1.982,NA,NA
+334,10,0,25,7,1,1.515,NA,NA
+334,10,0,28,180,0,1.863,NA,NA
+334,10,0,15,30,1,2.18,NA,NA
+334,10,0,15,7,1,2.079,NA,NA
+334,10,0,35,60,1,3.736,NA,NA
+334,10,0,20,180,0,1.503,NA,NA
+334,10,0,22,4,1,1.531,NA,NA
+334,10,0,22,100,0,1.914,NA,NA
+334,10,0,28,4,1,1.619,NA,NA
+334,10,0,20,100,0,1.325,NA,NA
+334,10,0,32,30,1,2.121,NA,NA
+334,10,0,11,60,0,2.629,NA,NA
+334,10,0,40,60,1,2.702,NA,NA
+334,10,0,22,7,1,1.252,NA,NA
+334,10,0,28,100,0,1.583,NA,NA
+334,10,0,22,60,1,1.7,NA,NA
+334,10,0,35,7,1,3.104,NA,NA
+334,10,0,32,30,1,2.781,NA,NA
+334,10,0,40,100,0,1.951,NA,NA
+334,10,0,11,60,0,1.192,NA,NA
+334,10,0,32,60,1,1.958,NA,NA
+334,10,0,32,180,0,3.176,NA,NA
+334,10,0,40,180,0,2.417,NA,NA
+334,10,0,25,7,1,1.811,NA,NA
+334,10,0,25,30,1,2.435,NA,NA
+334,10,0,22,180,0,2.142,NA,NA
+334,10,0,22,30,1,2.318,NA,NA
+334,10,0,22,60,1,2.489,NA,NA
+334,10,0,22,100,0,2.091,NA,NA
+334,10,0,20,30,1,1.491,NA,NA
+334,10,0,28,100,0,2.283,NA,NA
+334,10,0,11,7,0,1.861,NA,NA
+334,10,0,40,4,1,2.347,NA,NA
+334,10,0,28,7,1,2.235,NA,NA
+334,10,0,35,60,1,3.071,NA,NA
+334,10,0,35,180,0,2.021,NA,NA
+334,10,0,11,180,0,1.797,NA,NA
+334,10,0,32,7,1,1.718,NA,NA
+334,10,0,35,4,1,1.476,NA,NA
+334,10,0,18,60,0,3.636,NA,NA
+334,10,0,15,60,0,2.426,NA,NA
+334,10,0,28,4,1,2.448,NA,NA
+334,10,0,40,7,1,4.65,NA,NA
+334,10,0,20,60,0,6.274,NA,NA
+334,10,0,28,60,0,3.951,NA,NA
+334,10,0,35,30,1,1.739,NA,NA
+334,10,0,28,30,1,3.96,"Positive non-mnemonic imagery",NA
+334,10,0,25,100,0,3.51,"Positive non-mnemonic imagery",NA
+334,10,0,35,30,1,2.057,"Positive non-mnemonic imagery",NA
+334,10,0,15,60,0,1.42,"Positive non-mnemonic imagery",NA
+334,10,0,32,60,1,2.519,"Positive non-mnemonic imagery",NA
+334,10,0,32,7,1,1.623,"Positive non-mnemonic imagery",NA
+334,10,0,20,60,0,3.398,"Positive non-mnemonic imagery",NA
+334,10,0,18,7,1,1.424,"Positive non-mnemonic imagery",NA
+334,10,0,40,7,1,0.907,"Positive non-mnemonic imagery",NA
+334,10,0,25,60,1,1.844,"Positive non-mnemonic imagery",NA
+334,10,0,28,7,1,0.883,"Positive non-mnemonic imagery",NA
+334,10,0,40,100,0,2.109,"Positive non-mnemonic imagery",NA
+334,10,0,11,180,0,2.738,"Positive non-mnemonic imagery",NA
+334,10,0,35,4,1,0.973,"Positive non-mnemonic imagery",NA
+334,10,0,32,100,0,1.889,"Positive non-mnemonic imagery",NA
+334,10,0,25,30,1,1.494,"Positive non-mnemonic imagery",NA
+334,10,0,40,4,1,2.469,"Positive non-mnemonic imagery",NA
+334,10,0,25,180,0,1.87,"Positive non-mnemonic imagery",NA
+334,10,0,11,7,0,1.748,"Positive non-mnemonic imagery",NA
+334,10,0,15,4,1,1.808,"Positive non-mnemonic imagery",NA
+334,10,0,35,180,0,1.439,"Positive non-mnemonic imagery",NA
+334,10,0,35,7,1,0.868,"Positive non-mnemonic imagery",NA
+334,10,0,11,4,0,1.72,"Positive non-mnemonic imagery",NA
+334,10,0,11,100,0,1.327,"Positive non-mnemonic imagery",NA
+334,10,0,18,4,1,1.637,"Positive non-mnemonic imagery",NA
+334,10,0,32,180,0,1.66,"Positive non-mnemonic imagery",NA
+334,10,0,15,100,0,1.118,"Positive non-mnemonic imagery",NA
+334,10,0,11,30,0,2.696,"Positive non-mnemonic imagery",NA
+334,10,0,35,100,0,1.585,"Positive non-mnemonic imagery",NA
+334,10,0,18,60,0,2.406,"Positive non-mnemonic imagery",NA
+334,10,0,18,30,1,3.606,"Positive non-mnemonic imagery",NA
+334,10,0,35,100,0,2.191,"Positive non-mnemonic imagery",NA
+334,10,0,40,60,1,2.504,"Positive non-mnemonic imagery",NA
+334,10,0,20,7,1,1.662,"Positive non-mnemonic imagery",NA
+334,10,0,18,180,0,3.066,"Positive non-mnemonic imagery",NA
+334,10,0,40,30,1,2.581,"Positive non-mnemonic imagery",NA
+334,10,0,18,7,1,4.901,"Positive non-mnemonic imagery",NA
+334,10,0,15,30,0,3.981,"Positive non-mnemonic imagery",NA
+334,10,0,11,30,0,4.62,"Positive non-mnemonic imagery",NA
+334,10,0,15,180,0,4.02,"Positive non-mnemonic imagery",NA
+334,10,0,11,100,0,5.578,"Positive non-mnemonic imagery",NA
+334,10,0,11,4,0,6.787,"Positive non-mnemonic imagery",NA
+334,10,0,28,180,0,1.85,"Positive non-mnemonic imagery",NA
+334,10,0,20,100,0,1.853,"Positive non-mnemonic imagery",NA
+334,10,0,25,180,0,1.436,"Positive non-mnemonic imagery",NA
+334,10,0,18,4,0,1.792,"Positive non-mnemonic imagery",NA
+334,10,0,28,30,1,3,"Positive non-mnemonic imagery",NA
+334,10,0,15,100,0,3.025,"Positive non-mnemonic imagery",NA
+334,10,0,15,4,1,1.845,"Positive non-mnemonic imagery",NA
+334,10,0,25,60,0,3.512,"Positive non-mnemonic imagery",NA
+334,10,0,15,7,1,2.175,"Positive non-mnemonic imagery",NA
+334,10,0,25,4,1,1.833,"Positive non-mnemonic imagery",NA
+334,10,0,20,4,1,2.682,"Positive non-mnemonic imagery",NA
+334,10,0,22,4,1,1.51,"Positive non-mnemonic imagery",NA
+334,10,0,25,100,0,1.77,"Positive non-mnemonic imagery",NA
+334,10,0,20,180,0,1.765,"Positive non-mnemonic imagery",NA
+334,10,0,22,7,1,1.677,"Positive non-mnemonic imagery",NA
+334,10,0,18,100,0,1.913,"Positive non-mnemonic imagery",NA
+334,10,0,32,4,1,1.673,"Positive non-mnemonic imagery",NA
+334,10,0,32,100,0,1.87,"Positive non-mnemonic imagery",NA
+335,10,0,15,180,0,1.371,NA,NA
+335,10,0,11,100,0,0.899,NA,NA
+335,10,0,32,7,1,0.811,NA,NA
+335,10,0,20,7,1,1.141,NA,NA
+335,10,0,15,100,0,1.134,NA,NA
+335,10,0,25,180,1,1.437,NA,NA
+335,10,0,18,60,1,1.026,NA,NA
+335,10,0,35,7,1,0.795,NA,NA
+335,10,0,28,100,1,0.891,NA,NA
+335,10,0,20,100,1,1.049,NA,NA
+335,10,0,35,180,1,1.221,NA,NA
+335,10,0,28,4,1,1.152,NA,NA
+335,10,0,15,7,1,0.88,NA,NA
+335,10,0,35,100,1,0.844,NA,NA
+335,10,0,40,180,1,1.239,NA,NA
+335,10,0,40,30,1,0.887,NA,NA
+335,10,0,15,60,0,1.098,NA,NA
+335,10,0,28,30,1,0.944,NA,NA
+335,10,0,40,4,1,0.727,NA,NA
+335,10,0,40,100,1,1.059,NA,NA
+335,10,0,15,4,1,1.122,NA,NA
+335,10,0,22,60,1,1.014,NA,NA
+335,10,0,35,60,1,1.053,NA,NA
+335,10,0,28,180,1,0.9,NA,NA
+335,10,0,18,7,1,0.828,NA,NA
+335,10,0,40,60,1,0.882,NA,NA
+335,10,0,20,60,1,0.921,NA,NA
+335,10,0,18,180,0,1.036,NA,NA
+335,10,0,22,7,1,1.035,NA,NA
+335,10,0,25,60,1,0.919,NA,NA
+335,10,0,32,180,1,0.827,NA,NA
+335,10,0,40,4,1,0.932,NA,NA
+335,10,0,15,7,1,0.943,NA,NA
+335,10,0,20,7,1,0.941,NA,NA
+335,10,0,25,30,1,0.95,NA,NA
+335,10,0,11,4,0,0.973,NA,NA
+335,10,0,18,4,1,0.843,NA,NA
+335,10,0,40,180,1,0.858,NA,NA
+335,10,0,11,30,0,1.439,NA,NA
+335,10,0,35,100,1,1.218,NA,NA
+335,10,0,22,4,1,0.99,NA,NA
+335,10,0,28,30,1,0.845,NA,NA
+335,10,0,25,60,1,0.808,NA,NA
+335,10,0,35,60,1,0.895,NA,NA
+335,10,0,35,30,1,0.75,NA,NA
+335,10,0,18,180,1,1.147,NA,NA
+335,10,0,15,60,0,1.009,NA,NA
+335,10,0,15,100,0,1.157,NA,NA
+335,10,0,35,7,1,0.797,NA,NA
+335,10,0,11,7,0,0.794,NA,NA
+335,10,0,11,100,0,0.95,NA,NA
+335,10,0,35,180,1,0.879,NA,NA
+335,10,0,32,30,0,1.347,NA,NA
+335,10,0,25,100,1,1.306,NA,NA
+335,10,0,15,4,1,0.94,NA,NA
+335,10,0,32,4,1,0.892,NA,NA
+335,10,0,22,30,1,0.923,NA,NA
+335,10,0,40,100,1,0.874,NA,NA
+335,10,0,28,4,1,0.593,NA,NA
+335,10,0,15,180,1,1.17,NA,NA
+335,10,0,18,100,0,1.128,"Positive non-mnemonic imagery",NA
+335,10,0,25,4,1,1.306,"Positive non-mnemonic imagery",NA
+335,10,0,28,7,1,1.163,"Positive non-mnemonic imagery",NA
+335,10,0,35,4,1,1.048,"Positive non-mnemonic imagery",NA
+335,10,0,35,30,1,1.187,"Positive non-mnemonic imagery",NA
+335,10,0,32,60,0,1.3,"Positive non-mnemonic imagery",NA
+335,10,0,22,30,0,1.322,"Positive non-mnemonic imagery",NA
+335,10,0,22,180,0,1.41,"Positive non-mnemonic imagery",NA
+335,10,0,22,100,0,1.357,"Positive non-mnemonic imagery",NA
+335,10,0,28,60,1,1.342,"Positive non-mnemonic imagery",NA
+335,10,0,32,180,0,1.37,"Positive non-mnemonic imagery",NA
+335,10,0,25,100,1,1.182,"Positive non-mnemonic imagery",NA
+335,10,0,32,30,1,1.03,"Positive non-mnemonic imagery",NA
+335,10,0,22,4,1,1.344,"Positive non-mnemonic imagery",NA
+335,10,0,11,7,1,1.305,"Positive non-mnemonic imagery",NA
+335,10,0,11,60,1,1.358,"Positive non-mnemonic imagery",NA
+335,10,0,18,30,1,1.076,"Positive non-mnemonic imagery",NA
+335,10,0,15,30,0,1.08,"Positive non-mnemonic imagery",NA
+335,10,0,40,7,1,0.93,"Positive non-mnemonic imagery",NA
+335,10,0,25,30,1,1.394,"Positive non-mnemonic imagery",NA
+335,10,0,11,30,0,1.044,"Positive non-mnemonic imagery",NA
+335,10,0,32,100,1,1.091,"Positive non-mnemonic imagery",NA
+335,10,0,25,7,1,1.161,"Positive non-mnemonic imagery",NA
+335,10,0,20,30,1,1.114,"Positive non-mnemonic imagery",NA
+335,10,0,20,180,1,0.902,"Positive non-mnemonic imagery",NA
+335,10,0,11,180,0,0.866,"Positive non-mnemonic imagery",NA
+335,10,0,32,4,1,1.093,"Positive non-mnemonic imagery",NA
+335,10,0,20,4,1,1.033,"Positive non-mnemonic imagery",NA
+335,10,0,18,4,0,1.211,"Positive non-mnemonic imagery",NA
+335,10,0,11,4,0,1.307,"Positive non-mnemonic imagery",NA
+335,10,0,22,180,1,1.009,"Positive non-mnemonic imagery",NA
+335,10,0,18,100,1,1.286,"Positive non-mnemonic imagery",NA
+335,10,0,18,30,1,1.023,"Positive non-mnemonic imagery",NA
+335,10,0,20,30,1,1.139,"Positive non-mnemonic imagery",NA
+335,10,0,25,180,1,1.448,"Positive non-mnemonic imagery",NA
+335,10,0,25,7,1,1.01,"Positive non-mnemonic imagery",NA
+335,10,0,22,60,1,0.834,"Positive non-mnemonic imagery",NA
+335,10,0,20,100,1,1.512,"Positive non-mnemonic imagery",NA
+335,10,0,40,60,1,0.944,"Positive non-mnemonic imagery",NA
+335,10,0,40,7,1,0.993,"Positive non-mnemonic imagery",NA
+335,10,0,20,180,1,1.16,"Positive non-mnemonic imagery",NA
+335,10,0,18,60,0,1.019,"Positive non-mnemonic imagery",NA
+335,10,0,15,30,1,0.734,"Positive non-mnemonic imagery",NA
+335,10,0,28,180,1,1.058,"Positive non-mnemonic imagery",NA
+335,10,0,35,4,1,0.878,"Positive non-mnemonic imagery",NA
+335,10,0,22,100,0,1.026,"Positive non-mnemonic imagery",NA
+335,10,0,22,7,1,0.965,"Positive non-mnemonic imagery",NA
+335,10,0,28,100,1,0.75,"Positive non-mnemonic imagery",NA
+335,10,0,40,30,1,0.794,"Positive non-mnemonic imagery",NA
+335,10,0,20,60,1,1.026,"Positive non-mnemonic imagery",NA
+335,10,0,11,180,0,0.861,"Positive non-mnemonic imagery",NA
+335,10,0,20,4,1,0.943,"Positive non-mnemonic imagery",NA
+335,10,0,32,60,1,0.989,"Positive non-mnemonic imagery",NA
+335,10,0,32,7,1,0.783,"Positive non-mnemonic imagery",NA
+335,10,0,18,7,1,0.924,"Positive non-mnemonic imagery",NA
+335,10,0,11,60,0,1.212,"Positive non-mnemonic imagery",NA
+335,10,0,28,60,1,0.973,"Positive non-mnemonic imagery",NA
+335,10,0,32,100,1,1.193,"Positive non-mnemonic imagery",NA
+335,10,0,25,4,1,1.01,"Positive non-mnemonic imagery",NA
+335,10,0,28,7,1,1.067,"Positive non-mnemonic imagery",NA
+336,10,0,40,4,1,2.79,NA,NA
+336,10,0,35,7,1,3.345,NA,NA
+336,10,0,25,60,0,3.177,NA,NA
+336,10,0,28,30,1,4.581,NA,NA
+336,10,0,40,180,0,2.417,NA,NA
+336,10,0,20,180,0,1.811,NA,NA
+336,10,0,18,30,0,2.959,NA,NA
+336,10,0,18,180,0,1.626,NA,NA
+336,10,0,22,4,1,2.581,NA,NA
+336,10,0,28,180,0,5.702,NA,NA
+336,10,0,15,7,1,2.784,NA,NA
+336,10,0,40,100,1,3.571,NA,NA
+336,10,0,18,4,1,3.017,NA,NA
+336,10,0,11,30,0,2.09,NA,NA
+336,10,0,15,100,0,2.354,NA,NA
+336,10,0,28,4,1,2.071,NA,NA
+336,10,0,15,4,1,2.089,NA,NA
+336,10,0,35,100,0,2.588,NA,NA
+336,10,0,22,60,1,3.84,NA,NA
+336,10,0,28,100,0,1.885,NA,NA
+336,10,0,18,60,0,4.003,NA,NA
+336,10,0,32,4,1,2.356,NA,NA
+336,10,0,32,180,0,3.035,NA,NA
+336,10,0,15,180,0,3.933,NA,NA
+336,10,0,25,4,1,2.218,NA,NA
+336,10,0,11,100,0,1.671,NA,NA
+336,10,0,11,4,0,2.699,NA,NA
+336,10,0,22,30,0,5.223,NA,NA
+336,10,0,20,100,0,1.682,NA,NA
+336,10,0,20,4,1,2.038,NA,NA
+336,10,0,11,7,0,3.334,NA,NA
+336,10,0,32,60,1,3.581,NA,NA
+336,10,0,20,180,0,2.819,NA,NA
+336,10,0,20,60,1,2.915,NA,NA
+336,10,0,11,30,0,2.093,NA,NA
+336,10,0,20,30,0,3.236,NA,NA
+336,10,0,40,7,1,2.293,NA,NA
+336,10,0,25,7,1,1.762,NA,NA
+336,10,0,15,100,0,2.543,NA,NA
+336,10,0,11,60,0,3.868,NA,NA
+336,10,0,18,180,0,1.826,NA,NA
+336,10,0,32,4,1,2.888,NA,NA
+336,10,0,25,30,1,2.509,NA,NA
+336,10,0,22,60,0,2.518,NA,NA
+336,10,0,22,7,1,1.779,NA,NA
+336,10,0,28,100,0,2.992,NA,NA
+336,10,0,11,180,0,1.567,NA,NA
+336,10,0,15,30,0,2.71,NA,NA
+336,10,0,35,7,1,1.536,NA,NA
+336,10,0,15,4,1,1.58,NA,NA
+336,10,0,11,4,0,2.59,NA,NA
+336,10,0,35,4,1,3.226,NA,NA
+336,10,0,25,60,0,3.512,NA,NA
+336,10,0,35,60,1,2.253,NA,NA
+336,10,0,40,4,1,1.5,NA,NA
+336,10,0,18,60,0,1.757,NA,NA
+336,10,0,40,30,1,1.373,NA,NA
+336,10,0,28,60,0,1.739,NA,NA
+336,10,0,15,7,1,3.321,NA,NA
+336,10,0,28,7,1,2.548,NA,NA
+336,10,0,32,100,1,5.949,"Positive non-mnemonic imagery",NA
+336,10,0,25,100,0,1.998,"Positive non-mnemonic imagery",NA
+336,10,0,20,60,0,5.007,"Positive non-mnemonic imagery",NA
+336,10,0,25,30,1,3.592,"Positive non-mnemonic imagery",NA
+336,10,0,32,60,1,4.151,"Positive non-mnemonic imagery",NA
+336,10,0,25,7,1,1.968,"Positive non-mnemonic imagery",NA
+336,10,0,25,180,0,3.553,"Positive non-mnemonic imagery",NA
+336,10,0,40,60,1,1.858,"Positive non-mnemonic imagery",NA
+336,10,0,35,30,1,2.144,"Positive non-mnemonic imagery",NA
+336,10,0,35,180,0,1.757,"Positive non-mnemonic imagery",NA
+336,10,0,28,60,0,2.757,"Positive non-mnemonic imagery",NA
+336,10,0,22,180,0,2.434,"Positive non-mnemonic imagery",NA
+336,10,0,40,7,1,2.847,"Positive non-mnemonic imagery",NA
+336,10,0,11,7,0,2.295,"Positive non-mnemonic imagery",NA
+336,10,0,32,7,1,3.401,"Positive non-mnemonic imagery",NA
+336,10,0,32,30,1,1.558,"Positive non-mnemonic imagery",NA
+336,10,0,15,30,0,1.87,"Positive non-mnemonic imagery",NA
+336,10,0,18,100,0,1.223,"Positive non-mnemonic imagery",NA
+336,10,0,20,7,1,1.803,"Positive non-mnemonic imagery",NA
+336,10,0,18,7,0,2.993,"Positive non-mnemonic imagery",NA
+336,10,0,22,7,1,3.777,"Positive non-mnemonic imagery",NA
+336,10,0,11,180,0,1.383,"Positive non-mnemonic imagery",NA
+336,10,0,35,4,1,2.809,"Positive non-mnemonic imagery",NA
+336,10,0,20,30,0,3.645,"Positive non-mnemonic imagery",NA
+336,10,0,35,60,1,1.804,"Positive non-mnemonic imagery",NA
+336,10,0,22,100,0,2.605,"Positive non-mnemonic imagery",NA
+336,10,0,28,7,1,2.87,"Positive non-mnemonic imagery",NA
+336,10,0,40,30,1,3.251,"Positive non-mnemonic imagery",NA
+336,10,0,15,60,0,2.478,"Positive non-mnemonic imagery",NA
+336,10,0,11,60,0,1.518,"Positive non-mnemonic imagery",NA
+336,10,0,15,60,0,2.112,"Positive non-mnemonic imagery",NA
+336,10,0,32,30,1,1.979,"Positive non-mnemonic imagery",NA
+336,10,0,25,180,0,2.92,"Positive non-mnemonic imagery",NA
+336,10,0,20,7,1,2.2,"Positive non-mnemonic imagery",NA
+336,10,0,18,30,0,3.894,"Positive non-mnemonic imagery",NA
+336,10,0,20,100,0,1.479,"Positive non-mnemonic imagery",NA
+336,10,0,28,4,1,1.888,"Positive non-mnemonic imagery",NA
+336,10,0,22,100,0,2.071,"Positive non-mnemonic imagery",NA
+336,10,0,32,7,1,2.298,"Positive non-mnemonic imagery",NA
+336,10,0,35,180,0,2.232,"Positive non-mnemonic imagery",NA
+336,10,0,40,100,1,5.139,"Positive non-mnemonic imagery",NA
+336,10,0,32,180,0,2.362,"Positive non-mnemonic imagery",NA
+336,10,0,35,30,1,2.046,"Positive non-mnemonic imagery",NA
+336,10,0,22,180,0,2.164,"Positive non-mnemonic imagery",NA
+336,10,0,22,30,1,2.036,"Positive non-mnemonic imagery",NA
+336,10,0,28,30,1,1.71,"Positive non-mnemonic imagery",NA
+336,10,0,28,180,0,1.311,"Positive non-mnemonic imagery",NA
+336,10,0,15,180,0,2.965,"Positive non-mnemonic imagery",NA
+336,10,0,40,60,1,1.25,"Positive non-mnemonic imagery",NA
+336,10,0,40,180,0,1.759,"Positive non-mnemonic imagery",NA
+336,10,0,35,100,0,1.592,"Positive non-mnemonic imagery",NA
+336,10,0,20,4,1,2.516,"Positive non-mnemonic imagery",NA
+336,10,0,25,100,0,1.727,"Positive non-mnemonic imagery",NA
+336,10,0,18,4,1,2.065,"Positive non-mnemonic imagery",NA
+336,10,0,32,100,0,1.444,"Positive non-mnemonic imagery",NA
+336,10,0,11,100,0,4.146,"Positive non-mnemonic imagery",NA
+336,10,0,22,4,1,1.404,"Positive non-mnemonic imagery",NA
+336,10,0,18,100,0,2.749,"Positive non-mnemonic imagery",NA
+336,10,0,18,7,1,1.501,"Positive non-mnemonic imagery",NA
+336,10,0,25,4,1,2.141,"Positive non-mnemonic imagery",NA
+337,10,0,28,180,0,6.479,NA,NA
+337,10,0,18,30,0,6.731,NA,NA
+337,10,0,25,180,0,2.111,NA,NA
+337,10,0,32,4,1,1.647,NA,NA
+337,10,0,28,4,1,1.344,NA,NA
+337,10,0,22,60,0,1.463,NA,NA
+337,10,0,28,100,0,3.415,NA,NA
+337,10,0,40,180,1,15.58,NA,NA
+337,10,0,11,180,0,1.265,NA,NA
+337,10,0,11,60,0,1.842,NA,NA
+337,10,0,40,100,1,3.457,NA,NA
+337,10,0,18,7,1,2.312,NA,NA
+337,10,0,20,4,1,2.473,NA,NA
+337,10,0,18,4,1,1.38,NA,NA
+337,10,0,22,100,0,5.67,NA,NA
+337,10,0,32,7,1,1.758,NA,NA
+337,10,0,28,60,0,15.825,NA,NA
+337,10,0,25,100,0,2.858,NA,NA
+337,10,0,15,180,0,1.557,NA,NA
+337,10,0,32,100,1,6.241,NA,NA
+337,10,0,40,60,1,2.426,NA,NA
+337,10,0,18,180,0,1.005,NA,NA
+337,10,0,25,60,1,9.486,NA,NA
+337,10,0,20,180,0,1.32,NA,NA
+337,10,0,35,180,1,20.797,NA,NA
+337,10,0,18,100,0,0.934,NA,NA
+337,10,0,11,30,0,1.291,NA,NA
+337,10,0,11,4,0,1.438,NA,NA
+337,10,0,20,60,1,11.951,NA,NA
+337,10,0,11,100,0,1.106,NA,NA
+337,10,0,18,30,0,4.142,NA,NA
+337,10,0,40,100,1,1.375,NA,NA
+337,10,0,11,100,0,1.223,NA,NA
+337,10,0,40,30,1,1.501,NA,NA
+337,10,0,22,4,1,1.206,NA,NA
+337,10,0,22,7,1,0.929,NA,NA
+337,10,0,25,7,1,1.318,NA,NA
+337,10,0,28,30,1,1.522,NA,NA
+337,10,0,25,100,1,5.698,NA,NA
+337,10,0,20,180,0,1.953,NA,NA
+337,10,0,18,100,0,0.94,NA,NA
+337,10,0,18,7,1,2.664,NA,NA
+337,10,0,32,7,1,1.089,NA,NA
+337,10,0,40,60,1,1.558,NA,NA
+337,10,0,11,180,0,1.116,NA,NA
+337,10,0,20,30,1,3.142,NA,NA
+337,10,0,22,100,0,7.734,NA,NA
+337,10,0,20,60,0,2.993,NA,NA
+337,10,0,28,180,1,5.601,NA,NA
+337,10,0,35,60,1,0.959,NA,NA
+337,10,0,35,4,1,0.756,NA,NA
+337,10,0,28,7,1,1.379,NA,NA
+337,10,0,25,180,1,6.297,NA,NA
+337,10,0,25,4,1,0.835,NA,NA
+337,10,0,11,7,0,1.024,NA,NA
+337,10,0,32,180,1,6.187,NA,NA
+337,10,0,20,7,1,1.534,NA,NA
+337,10,0,32,4,1,0.913,NA,NA
+337,10,0,20,100,0,13.035,NA,NA
+337,10,0,20,4,1,1.128,NA,NA
+337,10,0,25,4,1,2.703,"Positive non-mnemonic imagery",NA
+337,10,0,32,60,0,12.576,"Positive non-mnemonic imagery",NA
+337,10,0,22,180,0,1.745,"Positive non-mnemonic imagery",NA
+337,10,0,20,100,0,2.158,"Positive non-mnemonic imagery",NA
+337,10,0,11,7,0,3.44,"Positive non-mnemonic imagery",NA
+337,10,0,15,30,0,2.205,"Positive non-mnemonic imagery",NA
+337,10,0,15,100,0,1.476,"Positive non-mnemonic imagery",NA
+337,10,0,40,7,1,2.027,"Positive non-mnemonic imagery",NA
+337,10,0,32,180,0,3.909,"Positive non-mnemonic imagery",NA
+337,10,0,32,30,1,3.596,"Positive non-mnemonic imagery",NA
+337,10,0,15,7,1,3.499,"Positive non-mnemonic imagery",NA
+337,10,0,18,60,0,1.406,"Positive non-mnemonic imagery",NA
+337,10,0,35,60,1,4.834,"Positive non-mnemonic imagery",NA
+337,10,0,25,30,1,11.787,"Positive non-mnemonic imagery",NA
+337,10,0,35,4,1,1.811,"Positive non-mnemonic imagery",NA
+337,10,0,25,7,1,2.24,"Positive non-mnemonic imagery",NA
+337,10,0,22,30,1,8.954,"Positive non-mnemonic imagery",NA
+337,10,0,20,7,1,2.167,"Positive non-mnemonic imagery",NA
+337,10,0,22,7,1,1.683,"Positive non-mnemonic imagery",NA
+337,10,0,20,30,0,1.935,"Positive non-mnemonic imagery",NA
+337,10,0,40,30,1,2.179,"Positive non-mnemonic imagery",NA
+337,10,0,28,7,1,1.983,"Positive non-mnemonic imagery",NA
+337,10,0,40,4,1,2.567,"Positive non-mnemonic imagery",NA
+337,10,0,15,4,1,4.32,"Positive non-mnemonic imagery",NA
+337,10,0,15,60,0,3.49,"Positive non-mnemonic imagery",NA
+337,10,0,35,100,0,22.175,"Positive non-mnemonic imagery",NA
+337,10,0,28,30,1,2.673,"Positive non-mnemonic imagery",NA
+337,10,0,35,30,1,2.208,"Positive non-mnemonic imagery",NA
+337,10,0,22,4,1,1.069,"Positive non-mnemonic imagery",NA
+337,10,0,35,7,1,0.995,"Positive non-mnemonic imagery",NA
+337,10,0,18,60,0,5.427,"Positive non-mnemonic imagery",NA
+337,10,0,25,60,1,3.108,"Positive non-mnemonic imagery",NA
+337,10,0,15,100,0,1.347,"Positive non-mnemonic imagery",NA
+337,10,0,22,30,1,2.463,"Positive non-mnemonic imagery",NA
+337,10,0,25,30,1,1.906,"Positive non-mnemonic imagery",NA
+337,10,0,18,180,0,3.642,"Positive non-mnemonic imagery",NA
+337,10,0,35,180,1,3.949,"Positive non-mnemonic imagery",NA
+337,10,0,35,100,1,3.494,"Positive non-mnemonic imagery",NA
+337,10,0,32,100,1,3.197,"Positive non-mnemonic imagery",NA
+337,10,0,32,60,1,1.032,"Positive non-mnemonic imagery",NA
+337,10,0,35,7,1,1.724,"Positive non-mnemonic imagery",NA
+337,10,0,15,60,0,1.865,"Positive non-mnemonic imagery",NA
+337,10,0,40,180,1,3.364,"Positive non-mnemonic imagery",NA
+337,10,0,15,30,0,3.342,"Positive non-mnemonic imagery",NA
+337,10,0,15,180,0,1.62,"Positive non-mnemonic imagery",NA
+337,10,0,40,7,1,1.518,"Positive non-mnemonic imagery",NA
+337,10,0,35,30,1,2.319,"Positive non-mnemonic imagery",NA
+337,10,0,28,100,1,9.265,"Positive non-mnemonic imagery",NA
+337,10,0,28,60,1,12.297,"Positive non-mnemonic imagery",NA
+337,10,0,11,30,0,1.608,"Positive non-mnemonic imagery",NA
+337,10,0,15,7,1,1.345,"Positive non-mnemonic imagery",NA
+337,10,0,11,60,0,1.712,"Positive non-mnemonic imagery",NA
+337,10,0,40,4,1,1.524,"Positive non-mnemonic imagery",NA
+337,10,0,18,4,1,1.425,"Positive non-mnemonic imagery",NA
+337,10,0,32,30,1,2.147,"Positive non-mnemonic imagery",NA
+337,10,0,22,180,0,1.441,"Positive non-mnemonic imagery",NA
+337,10,0,22,60,0,14.353,"Positive non-mnemonic imagery",NA
+337,10,0,11,4,0,1.612,"Positive non-mnemonic imagery",NA
+337,10,0,28,4,1,0.862,"Positive non-mnemonic imagery",NA
+337,10,0,15,4,1,1.333,"Positive non-mnemonic imagery",NA
+338,10,0,35,60,0,4.559,NA,NA
+338,10,0,25,7,1,1.457,NA,NA
+338,10,0,35,7,1,2.391,NA,NA
+338,10,0,28,4,1,2.102,NA,NA
+338,10,0,20,4,1,1.903,NA,NA
+338,10,0,11,7,0,1.548,NA,NA
+338,10,0,15,30,1,2.534,NA,NA
+338,10,0,20,180,0,1.521,NA,NA
+338,10,0,20,100,0,1.792,NA,NA
+338,10,0,35,4,1,2.208,NA,NA
+338,10,0,25,100,0,1.316,NA,NA
+338,10,0,25,30,0,1.574,NA,NA
+338,10,0,32,60,0,1.569,NA,NA
+338,10,0,40,30,1,1.908,NA,NA
+338,10,0,18,180,0,1.166,NA,NA
+338,10,0,28,180,0,1.227,NA,NA
+338,10,0,15,100,0,1.09,NA,NA
+338,10,0,11,180,0,1.302,NA,NA
+338,10,0,40,180,0,1.495,NA,NA
+338,10,0,20,30,0,1.669,NA,NA
+338,10,0,28,30,1,1.841,NA,NA
+338,10,0,18,7,1,1.637,NA,NA
+338,10,0,18,4,1,1.28,NA,NA
+338,10,0,20,7,1,1.177,NA,NA
+338,10,0,22,60,0,1.454,NA,NA
+338,10,0,22,100,0,1.037,NA,NA
+338,10,0,22,7,1,1.359,NA,NA
+338,10,0,15,4,1,1.092,NA,NA
+338,10,0,35,100,0,0.928,NA,NA
+338,10,0,40,7,1,1.002,NA,NA
+338,10,0,32,7,1,1.201,NA,NA
+338,10,0,20,7,1,1.061,NA,NA
+338,10,0,11,180,0,1.006,NA,NA
+338,10,0,15,7,1,0.902,NA,NA
+338,10,0,15,100,0,0.797,NA,NA
+338,10,0,35,100,0,0.907,NA,NA
+338,10,0,18,180,0,1.112,NA,NA
+338,10,0,22,30,1,1.503,NA,NA
+338,10,0,20,30,0,1.506,NA,NA
+338,10,0,35,60,0,1.06,NA,NA
+338,10,0,40,7,1,0.736,NA,NA
+338,10,0,25,4,1,1.081,NA,NA
+338,10,0,28,60,0,1.536,NA,NA
+338,10,0,20,60,0,1.287,NA,NA
+338,10,0,32,180,0,1.2,NA,NA
+338,10,0,22,180,0,1.128,NA,NA
+338,10,0,25,180,0,0.988,NA,NA
+338,10,0,40,30,1,1.036,NA,NA
+338,10,0,40,60,1,2.358,NA,NA
+338,10,0,28,30,1,2.062,NA,NA
+338,10,0,28,180,0,1.014,NA,NA
+338,10,0,18,100,0,1.079,NA,NA
+338,10,0,35,7,1,0.831,NA,NA
+338,10,0,35,30,1,1.152,NA,NA
+338,10,0,28,100,0,1.143,NA,NA
+338,10,0,15,30,0,1.586,NA,NA
+338,10,0,18,30,0,0.841,NA,NA
+338,10,0,15,60,0,1.121,NA,NA
+338,10,0,18,7,1,1.057,NA,NA
+338,10,0,20,100,0,1.175,NA,NA
+338,10,0,28,100,0,1.463,"Positive non-mnemonic imagery",NA
+338,10,0,35,180,0,1.057,"Positive non-mnemonic imagery",NA
+338,10,0,18,60,0,1.445,"Positive non-mnemonic imagery",NA
+338,10,0,22,180,0,1.155,"Positive non-mnemonic imagery",NA
+338,10,0,32,7,1,1.125,"Positive non-mnemonic imagery",NA
+338,10,0,28,7,1,1.023,"Positive non-mnemonic imagery",NA
+338,10,0,15,60,0,1.057,"Positive non-mnemonic imagery",NA
+338,10,0,18,30,0,1.503,"Positive non-mnemonic imagery",NA
+338,10,0,25,60,0,1.137,"Positive non-mnemonic imagery",NA
+338,10,0,20,60,0,1.663,"Positive non-mnemonic imagery",NA
+338,10,0,15,180,0,0.884,"Positive non-mnemonic imagery",NA
+338,10,0,22,4,1,1.084,"Positive non-mnemonic imagery",NA
+338,10,0,32,30,1,1.973,"Positive non-mnemonic imagery",NA
+338,10,0,40,4,1,0.897,"Positive non-mnemonic imagery",NA
+338,10,0,40,60,1,1.397,"Positive non-mnemonic imagery",NA
+338,10,0,32,180,0,1.263,"Positive non-mnemonic imagery",NA
+338,10,0,32,100,0,0.984,"Positive non-mnemonic imagery",NA
+338,10,0,11,30,0,1.22,"Positive non-mnemonic imagery",NA
+338,10,0,11,4,1,1.352,"Positive non-mnemonic imagery",NA
+338,10,0,32,4,1,0.832,"Positive non-mnemonic imagery",NA
+338,10,0,18,100,0,0.986,"Positive non-mnemonic imagery",NA
+338,10,0,40,100,0,1.074,"Positive non-mnemonic imagery",NA
+338,10,0,25,4,1,0.958,"Positive non-mnemonic imagery",NA
+338,10,0,28,60,0,0.984,"Positive non-mnemonic imagery",NA
+338,10,0,25,180,0,1.121,"Positive non-mnemonic imagery",NA
+338,10,0,15,7,1,1.062,"Positive non-mnemonic imagery",NA
+338,10,0,11,100,0,0.967,"Positive non-mnemonic imagery",NA
+338,10,0,11,60,0,0.834,"Positive non-mnemonic imagery",NA
+338,10,0,22,30,1,1.229,"Positive non-mnemonic imagery",NA
+338,10,0,35,30,1,1.548,"Positive non-mnemonic imagery",NA
+338,10,0,28,4,1,1.233,"Positive non-mnemonic imagery",NA
+338,10,0,32,100,0,0.801,"Positive non-mnemonic imagery",NA
+338,10,0,11,7,0,1.319,"Positive non-mnemonic imagery",NA
+338,10,0,25,60,0,1.502,"Positive non-mnemonic imagery",NA
+338,10,0,15,180,0,0.894,"Positive non-mnemonic imagery",NA
+338,10,0,22,4,1,0.94,"Positive non-mnemonic imagery",NA
+338,10,0,20,4,1,1.236,"Positive non-mnemonic imagery",NA
+338,10,0,11,4,0,1.626,"Positive non-mnemonic imagery",NA
+338,10,0,11,100,0,1.033,"Positive non-mnemonic imagery",NA
+338,10,0,32,60,0,1.05,"Positive non-mnemonic imagery",NA
+338,10,0,25,100,0,0.993,"Positive non-mnemonic imagery",NA
+338,10,0,35,4,1,0.989,"Positive non-mnemonic imagery",NA
+338,10,0,25,30,1,1.005,"Positive non-mnemonic imagery",NA
+338,10,0,25,7,1,1.129,"Positive non-mnemonic imagery",NA
+338,10,0,22,7,1,1.179,"Positive non-mnemonic imagery",NA
+338,10,0,32,30,0,1.284,"Positive non-mnemonic imagery",NA
+338,10,0,22,100,0,0.978,"Positive non-mnemonic imagery",NA
+338,10,0,15,4,1,0.958,"Positive non-mnemonic imagery",NA
+338,10,0,18,4,1,1.226,"Positive non-mnemonic imagery",NA
+338,10,0,20,180,0,1.489,"Positive non-mnemonic imagery",NA
+338,10,0,11,30,0,1.155,"Positive non-mnemonic imagery",NA
+338,10,0,18,60,0,0.878,"Positive non-mnemonic imagery",NA
+338,10,0,32,4,1,0.766,"Positive non-mnemonic imagery",NA
+338,10,0,22,60,0,1.024,"Positive non-mnemonic imagery",NA
+338,10,0,40,4,1,1.17,"Positive non-mnemonic imagery",NA
+338,10,0,35,180,0,1.444,"Positive non-mnemonic imagery",NA
+338,10,0,40,100,0,1.008,"Positive non-mnemonic imagery",NA
+338,10,0,40,180,0,0.929,"Positive non-mnemonic imagery",NA
+338,10,0,11,60,0,1.014,"Positive non-mnemonic imagery",NA
+338,10,0,28,7,1,0.814,"Positive non-mnemonic imagery",NA
