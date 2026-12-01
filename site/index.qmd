@@ -7,7 +7,7 @@ page-layout: full
 stats <- readRDS("stats.rds")
 repo <- Sys.getenv("GITHUB_REPOSITORY", "OWNER/REPO")
 version <- Sys.getenv("DB_VERSION", "unreleased")
-concept_doi <- "10.5281/zenodo.XXXXXXX"
+concept_doi <- Sys.getenv("CONCEPT_DOI")
 release_url <- sprintf("https://github.com/%s/releases/latest/download", repo)
 fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
 stat_block <- function(value, label) {
@@ -19,10 +19,10 @@ stat_block <- function(value, label) {
 ```
 
 
-<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - -->
-<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - -->
-<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - -->
-<!-- UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION -->
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION -
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION -
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION -
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
 
 
 ```{r}
@@ -36,7 +36,7 @@ cat(sprintf(
 ### Welcome to our ITC Database!
 The ITC Database serves as a centralized repository for data pertaining to choices and response times derived from intertemporal choice studies, implementing a standardized formatting approach.
 
-The ITC Database is distributed under the CC-BY-SA (Creative Commons Attribution-ShareAlike 4.0 International) license. Therefore, when utilizing any data from the database, it is essential to cite the release  (DOI:) along with the paper that describes the database. This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`), which should be cited when the exact version matters.
+The ITC Database is distributed under the CC-BY-SA (Creative Commons Attribution-ShareAlike 4.0 International) license. Therefore, when utilizing any data from the database, it is essential to cite the release  (DOI:) along with the paper that describes the database. This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`).
 
 Pongratz, H., & Schoemann, M. (2026). A large-scale dataset of choice and response-time data in intertemporal choice. *Scientific Data*, 13(1), 323.
 
