@@ -66,7 +66,7 @@ cat(sprintf(
   '<p>
 <a class="btn btn-primary btn-lg me-2 mb-2" href="%s/all_data.csv">Download CSV</a>
 <a class="btn btn-primary btn-lg me-2 mb-2" href="%s/all_data.RData">Download RData</a>
-<a class="btn btn-outline-secondary btn-lg mb-2" href="https://github.com/%s/tree/main/data">Individual studies on GitHub</a>
+<a class="btn btn-outline-secondary btn-lg mb-2" href="https://github.com/%s/tree/main/data">GitHub repository</a>
 </p>',
   release_url, release_url, repo
 ))
