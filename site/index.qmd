@@ -1,5 +1,5 @@
 ---
-title: "DATABASE NAME"
+title: "ITC Database"
 format:
   html:
     theme: cosmo
@@ -19,7 +19,10 @@ release_url <- sprintf("https://github.com/%s/releases/latest/download", repo)
 fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
 ```
 
-Short description of the database goes here.
+Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
+Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
+Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
+Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
 
 ```{r}
 #| results: asis
@@ -56,7 +59,95 @@ Descriptions of all variables go here.
 
 ## How to contribute
 
-New studies are welcome. To contribute, fork the repository, add a folder for your study to the `data` folder containing the data file (`data_<foldername>.csv`) and a text file with the meta-data, add the study's row to `data/data_readme.xlsx`, and open a pull request. Every submission is checked by the maintainers before it is merged. Once a study is accepted, the aggregated files, this overview and a new version of the database are created automatically. Questions can be sent to EMAIL ADDRESS.
+If you would like to contribute, please check first the eligibility of your study.
+
+Our **eligible criteria** require that:
+
+ 1. The study is published in a peer-reviewed journal. 
+ 2. The study was run using a computerized procedure with a somewhat reliable RT data collection.
+ 3. Subjects are human.
+ 4. Subjects have no neurological abnormalities or psychiatric disorders, defined as a confirmed DSM or ICD (chapter F/6) diagnosis or interventions affecting normal brain function (e.g. TMS, drug administration) If your study includes both participants with and without these, please exclude or mark these participants (see below).
+ 5. Each trial of your ITC procedure consists of a two-alternative forced choice task with well-specified (i.e., non-probabilistic or ambiguous) monetary rewards (no losses) and time delays; while one trial is shown no other trial may be visible on the screen.
+ 6. Delays are stated as intervals and not as dates (if your study includes both, please exclude or mark these trials; see below).
+
+
+## Format of the data
+
+If and only if your study meets the above criteria, please submit your data in **.csv-file** and structure your data in **long-format** such that each column represents different features of the data and each row represents a single observation.
+In long-format, all related measurements or values are stored in a single column, with additional columns used to specify the different categories or conditions.
+
+All **data must have** the following columns:
+
+ 1. `Subj_idx` (the subject index, preferably as Integer in a 1:N format; do not use participant initials, emails, or other identifying information)
+ 2. `SS_value` (the reward value of the soon-small option, preferably as Double)
+ 3. `SS_time` (the delay of the soon-small option, preferably as Double; take 0 if the option was made available *now*)
+ 4. `LL_value` (the reward value of the late-large option, preferably as Double)
+ 5. `LL_time` (the delay of the late-large option, preferably as Double)
+ 6. `Choice` (the chosen option, preferably as Integer or String with the mapping : 0 = 'SS' and 1 = 'LL')
+ 7. `RT` (RT of the decision in seconds)
+
+In addition, if available/applicable, **data may have** the following extra columns:
+
+ 1. `Trial_idx` (the trial index, preferably as Integer in a 1:n format; if this is not included, then it is assumed that the choices per subject were made in the given order)
+ 2. `Subj_excl` (flag for finally excluded subjects, preferably as Boolean with TRUE if excluded)
+ 2. `Subj_excl_ind` (reason for subject exclusion; should match those listed in the readme.txt)
+ 2. `Trial_excl` (flag for finally excluded trials, preferably as Boolean with TRUE if excluded)
+ 3. `Trial_excl_ind` (reason for trial exclusion; should match those listed in the readme.txt)
+ 3. `Age` (age of the subject)
+ 4. `Additional_Conditions` (any special conditions of subjects such as smoking, pregnancy, medical conditions (not neurological or psychiatric))
+
+Importantly, all raw data should be included exactly in the order in which it was obtained.
+For example, even if a subject did not respond on time on a given trial, this trial should still be included in the data (this could be important, for example, in analyses on serial dependence).
+Missing values should be coded with `'NaN'`.
+
+**Data should be as complete as possible.**
+Even if you excluded subjects for any reasons, all subjects who completed the experiment should be included in the data.
+
+
+## Accompanying readme.txt file
+Each dataset should be accompanied by a **readme.txt file**. 
+This file should give some basic details regarding the publication and the experiment/study.
+Contributors are welcome to make this file as detailed as they see fit. 
+However, at a minimum, the **file should contain** the following information:
+
+- DOI Publication: The identifier of your publication in which your where used first
+- Link Data: The link of the published data (if the dataset is openly available)
+- DOI Data: The DOI of the published data (if the dataset is openly available and has a DOI)
+- Country: The country in which the experiment was conducted or from which the participants were recruitedin the case of online studies
+- Currency: The currency in which the monetary values are presented (USD, EUR, etc.)
+- Time unit: The unit in which delays are given (days, months, etc.)
+- Procedure: How were the trials constructed? (Titration Procedure, Full Cross, Random Choice, (Kirby) Questionnaire, etc.)
+- Incentivization: How were the subjects incentivized (Real Choices, Potentially Real, Hypothetical, etc.)
+- Presentation of Information: How was the attribute information presented within a trial (Simultaneous, Sequential, etc.)
+- Additional Methods: Any additional methods used (EEG, fMRI, Mouse cursor tracking, Eye tracking, TMS, etc.)
+- Additional Interventions: Any additional intervention applied to the subjects (Explicit Zero Framing, Episodic Future Thinking, etc.)
+- Fixed attribute: Attribute that was fixed for the whole duration of the experiment (`SS_value`, `SS_time`, `LL_value`, `LL_time`, `None`)
+- Time Pressure: Was there a time limit for the response? (Yes/No; if yes - what time limit?)
+- Exclusion criteria for subjects 
+- Exclusion criteria for trials
+- Missing Trials: Absolute number and percentage (rounded to the second decimal place)
+- Online Study: Was the study conducted as an online study? (Yes/No)
+- RT in Full Seconds: Whether the response times were recorded in full seconds 
+- RT Data Analyzed: Whether response time data have been analyzed in the original publication (Yes/No)
+- Comments: Any comments about the study / data
+- Included in datadescriptor: Is this dataset included in the published datadescriptor; Always no for new additions
+
+
+If any of these factors vary between participants and/or trials, please include an additional variable in the dataset to indicate which applies to which.
+
+
+## Naming the files
+The files should be named `'data_FirstAuthorLastName_year.csv'` and `'readme_FirstAuthorLastName_year.txt'`, where the year [in YYYY format] indicates the year of the corresponding publication.
+If you contribute more than one dataset of the same corresponding publication, please add a suffix `'_ExpN'`, where *N* matches the number of the experiment in the publication (e.g., `'_Exp3'`, `'_Exp1b'`, etc).
+
+
+## Where to send the files
+To contribute, send an email to [itc_database@tu-dresden.de](mailto:itc_database@tu-dresden.de) with:
+
+-  The dataset files (in .csv format)
+-  The readme files (in .txt format)
+-  A clear confirmation (within the email) that you wish your data to be included in the ITC Database
+
 
 ## How to cite
 
