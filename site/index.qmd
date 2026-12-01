@@ -18,6 +18,26 @@ stat_block <- function(value, label) {
 }
 ```
 
+
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
+UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION
+
+```{r}
+#| results: asis
+cat('<div style="display:flex; flex-wrap:wrap; justify-content:center; margin:1.5rem 0;">')
+cat(
+  stat_block(fmt(stats$n_studies), "studies"),
+  stat_block(fmt(stats$n_participants), "subjects"),
+  stat_block(fmt(stats$n_trials), "trials"),
+  sep = ""
+)
+cat('</div>')
+```
+
+![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
+
 ```{r}
 #| results: asis
 cat(sprintf(
@@ -33,22 +53,6 @@ cat(sprintf(
   release_url, release_url, repo
 ))
 ```
-
-## Overview
-
-```{r}
-#| results: asis
-cat('<div style="display:flex; flex-wrap:wrap; justify-content:center; margin:1.5rem 0;">')
-cat(
-  stat_block(fmt(stats$n_studies), "studies"),
-  stat_block(fmt(stats$n_participants), "subjects"),
-  stat_block(fmt(stats$n_trials), "trials"),
-  sep = ""
-)
-cat('</div>')
-```
-
-![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
 
 ## How to cite
 

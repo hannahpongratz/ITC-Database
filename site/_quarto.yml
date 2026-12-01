@@ -3,17 +3,18 @@ project:
   output-dir: _site
 
 website:
-  title: "DATABASE NAME"
+  title: "ITC Database"
   sidebar:
     style: docked
     search: false
     contents:
       - href: index.qmd
         text: Overview
-      - href: contribute.qmd
-        text: How to contribute
       - href: utilize.qmd
         text: How to utilize
+      - href: contribute.qmd
+        text: How to contribute
+
 
 format:
   html:

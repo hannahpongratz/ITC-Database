@@ -4,15 +4,7 @@ title: "How to utilize"
 
 ## Downloading the data
 
-The aggregated database is available on the [main page](index.qmd) as an RData file (recommended) and as a CSV file with one row per trial. The CSV file is large (several hundred MB), so loading it takes a while.
-
-```r
-load("all_data.RData")
-```
-
-```r
-all_data <- read.csv("all_data.csv")
-```
+The aggregated database is available on the [main page](index.qmd) as an RData file (recommended) and as a CSV file with one row per trial. The CSV file is large, so loading it takes a while.
 
 Every version has a version number, which should be reported when the data are used. Earlier versions are available on the releases page of the GitHub repository. Please see the [main page](index.qmd#how-to-cite) for how to cite the database.
 
@@ -20,30 +12,12 @@ Every version has a version number, which should be reported when the data are u
 
 The `data` folder of the GitHub repository contains one folder per study with the original trial data (`data_<foldername>.csv`) and a text file with the meta-data. Study-level information on all studies, such as procedure, incentivization, country and exclusion criteria, is collected in `data/data_readme.xlsx`.
 
-## Excluded subjects and trials
+The aggregated files can be rebuilt from the individual study folders. To do so, please clone the repository and run `scripts/combine_all.R` from the root folder of the repository. The script creates `data/all_data.csv` and `data/all_data.RData`.
 
-The columns `subj_excl` and `trial_excl` mark subjects and trials that were excluded according to the criteria described in `subj_excl_criteria` and `trial_excl_criteria`. These rows are kept in the aggregated data. For analyses that should leave them out, filter them out:
+## Codebook
 
-```r
-valid_data <- subset(all_data, !subj_excl %in% TRUE & !trial_excl %in% TRUE)
-```
+For a codebook, please refer to our [data descriptor][1]: Pongratz & Schoemann (2025). The ITC database: A large-scale compilation of choice-rt data in intertemporal choice. OSF Preprint. DOI: [10.31219/osf.io/nezgk_v1][2]
 
-## Variables
 
-| Variable | Description |
-|:---------|:------------|
-| `paper` | Foldername of the study |
-| `subj_ident` | Subject identifier that is unique across the database (differs from `subj_idx` in the original study files) |
-| `sess_ident` | Session identifier that is unique across the database |
-| `trial_idx` | Trial number |
-| `ss_value`, `ss_time` | Value and delay (in days) of the smaller-sooner option |
-| `ll_value`, `ll_time` | Value and delay (in days) of the larger-later option |
-| `choice` | `1` if the larger-later option was chosen, `0` if the smaller-sooner option was chosen |
-| `rt` | Response time |
-| `subj_excl`, `trial_excl` | Exclusion flags for subjects and trials |
-
-A complete description of all variables goes here.
-
-## Rebuilding the aggregated files
-
-The aggregated files can be rebuilt from the individual study folders. Clone the repository, install the R packages `plyr`, `dplyr`, `readxl` and `stringr`, and run `scripts/combine_all.R` from the root folder of the repository. The script writes `data/all_data.csv` and `data/all_data.RData`.
+  [1]: https://osf.io/3wsae/
+  [2]: https://doi.org/10.31219/osf.io/nezgk_v1
