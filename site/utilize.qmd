@@ -20,7 +20,7 @@ The aggregated files can be rebuilt from the individual study folders. To do so,
 
 ## Codebook
 
-For a codebook, please refer to our [data descriptor][1]: Pongratz, H., Schoemann, M. A large-scale dataset of choice and response-time data in intertemporal choice. *Sci Data* **13**, 323 (2026). https://doi.org/10.1038/s41597-026-06947-4
+For a codebook, please refer to our [data descriptor][1]: Pongratz, H., & Schoemann, M. (2026). A large-scale dataset of choice and response-time data in intertemporal choice. *Scientific Data*, 13(1), 323.
 
 
   [1]: https://www.nature.com/articles/s41597-026-06947-4
