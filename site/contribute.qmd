@@ -1,0 +1,35 @@
+---
+title: "How to contribute"
+---
+
+```{r}
+repo <- Sys.getenv("GITHUB_REPOSITORY", "OWNER/REPO")
+```
+
+New studies are welcome. Every study in the database is a folder in the [`data` folder of the GitHub repository](https://github.com/`r repo`/tree/main/data), named after the study (the *foldername*). The folder contains the trial data as `data_<foldername>.csv` and a text file with the meta-data.
+
+## Preparing the data
+
+The data file has one row per trial. The following columns are required:
+
+- `subj_idx`: subject identifier within the study
+- `ss_value`, `ss_time`: value and delay of the smaller-sooner option
+- `ll_value`, `ll_time`: value and delay of the larger-later option
+- `choice`: `1` or `LL` if the larger-later option was chosen, `0` or `SS` if the smaller-sooner option was chosen
+- `rt`: response time
+
+The columns `trial_idx`, `session`, `subset`, `subj_excl` and `trial_excl` are optional. The last two mark subjects and trials that were excluded according to the study's exclusion criteria. Delays are given in the unit stated in the study information (see below) and are converted to days in the aggregated data. Trials with a missing value in any of the required columns are removed from the aggregated data.
+
+In addition, add the study to `data/data_readme.xlsx`. This file has one row per study, or one row per subset if a study consists of several subsets, with the foldername in the column `Foldername`. Fill in all columns; the existing rows serve as examples.
+
+## Submitting the study
+
+1. Create a GitHub account if you do not have one, and fork the repository.
+2. Add the study folder to the `data` folder of your fork and add the study's row to `data/data_readme.xlsx`.
+3. Open a pull request to the main repository.
+
+Alternatively, questions or files can be sent to EMAIL ADDRESS.
+
+## What happens next
+
+Every submission is checked by the maintainers before it is merged, and they may ask for changes in the pull request. Once a study is accepted, the aggregated files, the overview and a new version of the database are created automatically.

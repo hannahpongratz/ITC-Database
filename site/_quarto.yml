@@ -4,3 +4,21 @@ project:
 
 website:
   title: "ITC Database"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: contribute.qmd
+        text: How to contribute
+      - href: utilize.qmd
+        text: How to utilize
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+
+execute:
+  echo: false
+  warning: false
+  message: false

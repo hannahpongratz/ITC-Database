@@ -1,35 +1,27 @@
 ---
-title: "ITC Database"
-format:
-  html:
-    theme: cosmo
-    toc: false
-execute:
-  echo: false
-  warning: false
-  message: false
+title: "DATABASE NAME"
 ---
 
 ```{r}
 stats <- readRDS("stats.rds")
-repo <- Sys.getenv("GITHUB_REPOSITORY", "hannahpongratz/ITC-database")
+repo <- Sys.getenv("GITHUB_REPOSITORY", "OWNER/REPO")
 version <- Sys.getenv("DB_VERSION", "unreleased")
 concept_doi <- "10.5281/zenodo.XXXXXXX"
 release_url <- sprintf("https://github.com/%s/releases/latest/download", repo)
 fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
+stat_block <- function(value, label) {
+  sprintf(
+    '<div style="text-align:center; margin:0 2rem 1rem;"><div style="font-size:4rem; font-weight:700; line-height:1.1;">%s</div><div style="font-size:1.5rem;">%s</div></div>',
+    value, label
+  )
+}
 ```
-
-Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
-Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
-Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
-Under Construction - Under Construction - Under Construction - Under Construction - Under Construction  
 
 ```{r}
 #| results: asis
 cat(sprintf(
-  '<p><strong>Version %s</strong> &middot; %s studies &middot; %s participants &middot; %s trials &middot; updated %s</p>',
-  version, fmt(stats$n_studies), fmt(stats$n_participants), fmt(stats$n_trials),
-  format(Sys.Date(), "%d %B %Y")
+  '<p>Version %s &middot; updated %s</p>',
+  version, format(Sys.Date(), "%d %B %Y")
 ))
 cat(sprintf(
   '<p>
@@ -43,114 +35,22 @@ cat(sprintf(
 
 ## Overview
 
-![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
-
-## How to use
-
-The database combines the data of all included studies in one table with one row per trial. The aggregated data are available as an RData file (recommended) and as a CSV file. The CSV file is large (several hundred MB), so loading it can take a while.
-
-```r
-load("all_data.RData")
+```{r}
+#| results: asis
+cat('<div style="display:flex; flex-wrap:wrap; justify-content:center; margin:1.5rem 0;">')
+cat(
+  stat_block(fmt(stats$n_studies), "studies"),
+  stat_block(fmt(stats$n_participants), "subjects"),
+  stat_block(fmt(stats$n_trials), "trials"),
+  sep = ""
+)
+cat('</div>')
 ```
 
-Every study is also available individually in the `data` folder on GitHub, as a CSV file with the trial data and a text file with the meta-data. The script `scripts/combine_all.R` rebuilds the aggregated files from these individual files. Every release has a version number, which should be reported when the data are used.
-
-Descriptions of all variables go here.
-
-## How to contribute
-
-If you would like to contribute, please check first the eligibility of your study.
-
-Our **eligible criteria** require that:
-
- 1. The study is published in a peer-reviewed journal. 
- 2. The study was run using a computerized procedure with a somewhat reliable RT data collection.
- 3. Subjects are human.
- 4. Subjects have no neurological abnormalities or psychiatric disorders, defined as a confirmed DSM or ICD (chapter F/6) diagnosis or interventions affecting normal brain function (e.g. TMS, drug administration) If your study includes both participants with and without these, please exclude or mark these participants (see below).
- 5. Each trial of your ITC procedure consists of a two-alternative forced choice task with well-specified (i.e., non-probabilistic or ambiguous) monetary rewards (no losses) and time delays; while one trial is shown no other trial may be visible on the screen.
- 6. Delays are stated as intervals and not as dates (if your study includes both, please exclude or mark these trials; see below).
-
-
-## Format of the data
-
-If and only if your study meets the above criteria, please submit your data in **.csv-file** and structure your data in **long-format** such that each column represents different features of the data and each row represents a single observation.
-In long-format, all related measurements or values are stored in a single column, with additional columns used to specify the different categories or conditions.
-
-All **data must have** the following columns:
-
- 1. `Subj_idx` (the subject index, preferably as Integer in a 1:N format; do not use participant initials, emails, or other identifying information)
- 2. `SS_value` (the reward value of the soon-small option, preferably as Double)
- 3. `SS_time` (the delay of the soon-small option, preferably as Double; take 0 if the option was made available *now*)
- 4. `LL_value` (the reward value of the late-large option, preferably as Double)
- 5. `LL_time` (the delay of the late-large option, preferably as Double)
- 6. `Choice` (the chosen option, preferably as Integer or String with the mapping : 0 = 'SS' and 1 = 'LL')
- 7. `RT` (RT of the decision in seconds)
-
-In addition, if available/applicable, **data may have** the following extra columns:
-
- 1. `Trial_idx` (the trial index, preferably as Integer in a 1:n format; if this is not included, then it is assumed that the choices per subject were made in the given order)
- 2. `Subj_excl` (flag for finally excluded subjects, preferably as Boolean with TRUE if excluded)
- 2. `Subj_excl_ind` (reason for subject exclusion; should match those listed in the readme.txt)
- 2. `Trial_excl` (flag for finally excluded trials, preferably as Boolean with TRUE if excluded)
- 3. `Trial_excl_ind` (reason for trial exclusion; should match those listed in the readme.txt)
- 3. `Age` (age of the subject)
- 4. `Additional_Conditions` (any special conditions of subjects such as smoking, pregnancy, medical conditions (not neurological or psychiatric))
-
-Importantly, all raw data should be included exactly in the order in which it was obtained.
-For example, even if a subject did not respond on time on a given trial, this trial should still be included in the data (this could be important, for example, in analyses on serial dependence).
-Missing values should be coded with `'NaN'`.
-
-**Data should be as complete as possible.**
-Even if you excluded subjects for any reasons, all subjects who completed the experiment should be included in the data.
-
-
-## Accompanying readme.txt file
-Each dataset should be accompanied by a **readme.txt file**. 
-This file should give some basic details regarding the publication and the experiment/study.
-Contributors are welcome to make this file as detailed as they see fit. 
-However, at a minimum, the **file should contain** the following information:
-
-- DOI Publication: The identifier of your publication in which your where used first
-- Link Data: The link of the published data (if the dataset is openly available)
-- DOI Data: The DOI of the published data (if the dataset is openly available and has a DOI)
-- Country: The country in which the experiment was conducted or from which the participants were recruitedin the case of online studies
-- Currency: The currency in which the monetary values are presented (USD, EUR, etc.)
-- Time unit: The unit in which delays are given (days, months, etc.)
-- Procedure: How were the trials constructed? (Titration Procedure, Full Cross, Random Choice, (Kirby) Questionnaire, etc.)
-- Incentivization: How were the subjects incentivized (Real Choices, Potentially Real, Hypothetical, etc.)
-- Presentation of Information: How was the attribute information presented within a trial (Simultaneous, Sequential, etc.)
-- Additional Methods: Any additional methods used (EEG, fMRI, Mouse cursor tracking, Eye tracking, TMS, etc.)
-- Additional Interventions: Any additional intervention applied to the subjects (Explicit Zero Framing, Episodic Future Thinking, etc.)
-- Fixed attribute: Attribute that was fixed for the whole duration of the experiment (`SS_value`, `SS_time`, `LL_value`, `LL_time`, `None`)
-- Time Pressure: Was there a time limit for the response? (Yes/No; if yes - what time limit?)
-- Exclusion criteria for subjects 
-- Exclusion criteria for trials
-- Missing Trials: Absolute number and percentage (rounded to the second decimal place)
-- Online Study: Was the study conducted as an online study? (Yes/No)
-- RT in Full Seconds: Whether the response times were recorded in full seconds 
-- RT Data Analyzed: Whether response time data have been analyzed in the original publication (Yes/No)
-- Comments: Any comments about the study / data
-- Included in datadescriptor: Is this dataset included in the published datadescriptor; Always no for new additions
-
-
-If any of these factors vary between participants and/or trials, please include an additional variable in the dataset to indicate which applies to which.
-
-
-## Naming the files
-The files should be named `'data_FirstAuthorLastName_year.csv'` and `'readme_FirstAuthorLastName_year.txt'`, where the year [in YYYY format] indicates the year of the corresponding publication.
-If you contribute more than one dataset of the same corresponding publication, please add a suffix `'_ExpN'`, where *N* matches the number of the experiment in the publication (e.g., `'_Exp3'`, `'_Exp1b'`, etc).
-
-
-## Where to send the files
-To contribute, send an email to [itc_database@tu-dresden.de](mailto:itc_database@tu-dresden.de) with:
-
--  The dataset files (in .csv format)
--  The readme files (in .txt format)
--  A clear confirmation (within the email) that you wish your data to be included in the ITC Database
-
+![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
 
 ## How to cite
 
-Please cite the database as: Hannah Pongratz & Martin Schomeann (2026). ITC Database. Zenodo. [https://doi.org/`r concept_doi`](https://doi.org/`r concept_doi`)
+Please cite the database as: AUTHORS (YEAR). DATABASE NAME [Data set]. Zenodo. [https://doi.org/`r concept_doi`](https://doi.org/`r concept_doi`)
 
 This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`), which should be cited when the exact version matters.
