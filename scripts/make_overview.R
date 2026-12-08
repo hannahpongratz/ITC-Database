@@ -7,6 +7,7 @@ library(ggplot2)
 library(countrycode)
 library(ggpubr)
 library(cowplot)
+library(PNWColors)
 
 fam <- if (Sys.info()[["sysname"]] == "Windows") "Calibri" else "Carlito"
 
@@ -18,11 +19,11 @@ tick_sz <- lab_sz * 0.65
 theme_bw_custom <- function(base_family = fam) {
   theme_bw(base_family = base_family) +
     theme(
-      panel.border = element_rect(color = "#404040", fill = NA, linewidth = 1),
-      axis.line = element_line(color = "#404040", linewidth = 0),
-      axis.ticks = element_line(color = "#404040"),
-      axis.text = element_text(color = "#404040"),
-      axis.title = element_text(color = "#404040"),
+      panel.border = element_rect(color = "#000000", fill = NA, linewidth = 1),
+      axis.line = element_line(color = "#000000", linewidth = 0),
+      axis.ticks = element_line(color = "#000000"),
+      axis.text = element_text(color = "#000000"),
+      axis.title = element_text(color = "#000000"),
       panel.grid = element_blank()
     )
 }
@@ -33,8 +34,8 @@ pie_theme <- function(legend_x) {
       legend.position = c(legend_x, 0.5),
       legend.key.size = unit(0.2, "cm"),
       legend.title = element_blank(),
-      legend.text = element_text(size = lgnd_fts, family = fam, colour = "#404040"),
-      plot.title = element_text(hjust = 0.5, size = ttl_tts, face = "bold", margin = margin(b = 0), vjust = -5, family = fam, colour = "#404040"),
+      legend.text = element_text(size = lgnd_fts, family = fam, colour = "#000000"),
+      plot.title = element_text(hjust = 0.5, size = ttl_tts, face = "bold", margin = margin(b = 0), vjust = -5, family = fam, colour = "#000000"),
       plot.margin = margin(t = 0, r = 0, b = 0, l = 0, unit = "pt")
     )
 }
@@ -108,8 +109,8 @@ centroids <- world |>
   dplyr::inner_join(country_counts, by = "iso_a3")
 
 worldmap <- ggplot() +
-  geom_sf(data = world, fill = "#404040", color = "#404040", size = 0.2) +
-  geom_sf(data = centroids, aes(size = sqrt_n), color = "red", alpha = 0.9) +
+  geom_sf(data = world, fill = "#000000", color = "#000000", size = 0.2) +
+  geom_sf(data = centroids, aes(size = sqrt_n), color = "#dd4124", alpha = 0.9) +
   scale_size_continuous(range = c(2, 5) * 1.25) +
   theme_void() +
   theme(
@@ -123,8 +124,14 @@ worldmap <- ggplot() +
     expand = FALSE
   )
 
-dark2_colors <- RColorBrewer::brewer.pal(6, "Dark2")
-names(dark2_colors) <- levels(all_data$procedure)
+# PNWColors "Bay" palettes
+proc_colors <- as.character(PNWColors::pnw_palette("Bay", 13, type = "continuous"))[seq(2,12,2)]
+names(proc_colors) <- levels(all_data$procedure)
+
+inc_colors <- as.character(PNWColors::pnw_palette("Bay", 6, type = "continuous"))[c(2, 3, 5)]
+names(inc_colors) <- levels(all_data$incentivization)
+
+binary_colors <- as.character(PNWColors::pnw_palette("Bay", 4, type = "continuous"))[c(2, 3)]
 
 proc_pie <- all_data |>
   dplyr::distinct(paper, procedure) |>
@@ -133,7 +140,7 @@ proc_pie <- all_data |>
   ggplot(aes(x = 1, y = fraction, fill = procedure)) +
   geom_col(width = 1) +
   coord_polar(theta = "y") +
-  scale_fill_manual(values = dark2_colors) +
+  scale_fill_manual(values = proc_colors) +
   annotate("rect", xmin = 0.4, xmax = 1.2, ymin = -Inf, ymax = Inf, fill = "white", color = NA) +
   ggtitle("Procedure") +
   pie_theme(0.51)
@@ -145,7 +152,7 @@ inc_pie <- all_data |>
   ggplot(aes(x = 1, y = fraction, fill = incentivization)) +
   geom_col(width = 1) +
   coord_polar(theta = "y") +
-  scale_fill_brewer(palette = "Set2") +
+  scale_fill_manual(values = inc_colors) +
   annotate("rect", xmin = 0.4, xmax = 1.2, ymin = -Inf, ymax = Inf, fill = "white", color = NA) +
   ggtitle("Incentivization") +
   pie_theme(0.51)
@@ -160,7 +167,7 @@ rta_pie <- all_data |>
   ggplot(aes(x = 1, y = fraction, fill = rt_data_analyzed)) +
   geom_col(width = 1) +
   coord_polar(theta = "y") +
-  scale_fill_brewer(palette = "Set2") +
+  scale_fill_manual(values = binary_colors) +
   annotate("rect", xmin = 0.4, xmax = 1.2, ymin = -Inf, ymax = Inf, fill = "white", color = NA) +
   ggtitle("RTs analyzed previously") +
   pie_theme(0.5)
@@ -175,7 +182,7 @@ os_pie <- all_data |>
   ggplot(aes(x = 1, y = fraction, fill = online_study)) +
   geom_col(width = 1) +
   coord_polar(theta = "y") +
-  scale_fill_brewer(palette = "Set2") +
+  scale_fill_manual(values = binary_colors) +
   annotate("rect", xmin = 0.4, xmax = 1.2, ymin = -Inf, ymax = Inf, fill = "white", color = NA) +
   ggtitle("Online Study") +
   pie_theme(0.525)
@@ -203,8 +210,8 @@ dist_theme <- theme_bw_custom() +
     panel.grid.minor = element_blank(),
     axis.text.y = element_blank(),
     axis.ticks.y = element_blank(),
-    axis.title = element_text(size = lab_sz, family = fam, colour = "#404040"),
-    axis.text = element_text(size = tick_sz, family = fam, colour = "#404040")
+    axis.title = element_text(size = lab_sz, family = fam, colour = "#000000"),
+    axis.text = element_text(size = tick_sz, family = fam, colour = "#000000")
   )
 
 rt_dist <- ggplot(
@@ -213,7 +220,7 @@ rt_dist <- ggplot(
 ) +
   geom_jitter(width = 0, height = 0, size = 0.5) +
   scale_y_continuous(expand = c(0, 0), name = "Study") +
-  scale_color_brewer(type = "qual", palette = "Dark2", direction = 1) +
+  scale_color_manual(values = proc_colors) +
   scale_x_continuous(
     name = "Median RT per subject",
     limits = c(0, quantile(sub_sess_data$rt_median, probs = 0.975)),
@@ -227,7 +234,7 @@ choice_dist <- ggplot(
 ) +
   geom_jitter(width = 0, height = 0, size = 0.5) +
   scale_y_continuous(expand = c(0, 0), name = "Study") +
-  scale_color_brewer(type = "qual", palette = "Dark2", direction = 1) +
+  scale_color_manual(values = proc_colors) +
   scale_x_continuous(
     name = "Proportion of LL Choices per subject",
     labels = scales::label_percent(scale = 1),

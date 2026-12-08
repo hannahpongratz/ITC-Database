@@ -1,7 +1,11 @@
 ---
-title: "ITC Database"
+title: "ITC Database: Choice-RT data in intertemporal choice"
+subtitle: "Hannah Pongratz & Martin Schoemann"
 page-layout: full
+
 ---
+
+
 
 ```{r}
 stats <- readRDS("stats.rds")
@@ -12,11 +16,12 @@ release_url <- sprintf("https://github.com/%s/releases/latest/download", repo)
 fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
 stat_block <- function(value, label) {
   sprintf(
-    '<div style="text-align:center; margin:0 2rem 1rem;"><div style="font-size:4rem; font-weight:700; line-height:1.1;">%s</div><div style="font-size:1.25rem;">%s</div></div>',
+    '<div style="text-align:center; margin:0 0 1rem;"><div style="font-size:4rem; font-weight:700; line-height:1.1;">%s</div><div style="font-size:1.25rem;">%s</div></div>',
     value, label
   )
 }
 ```
+
 
 
 UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION -
@@ -27,26 +32,7 @@ UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTION - UNDER CONSTRUCTIO
 
 ```{r}
 #| results: asis
-cat(sprintf(
-  '<p>Version %s &middot; updated %s</p>',
-  version, format(Sys.Date(), "%d %B %Y")
-))
-```
-
-### Welcome to our ITC Database!
-The ITC Database serves as a centralized repository for data pertaining to choices and response times derived from intertemporal choice studies, implementing a standardized formatting approach.
-
-The ITC Database is distributed under the CC-BY-SA (Creative Commons Attribution-ShareAlike 4.0 International) license. Therefore, when utilizing any data from the database, it is essential to cite the release  (DOI: `r concept_doi`). This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`). Please also cite the paper that describes the database:  
-
-- Pongratz, H., & Schoemann, M. (2026). A large-scale dataset of choice and response-time data in intertemporal choice. *Scientific Data*, 13(1), 323.
-
-Additionally, it is advisable to reference the specific publications from which the data originated, which can be found in the README files. Preregistration of future secondary analyses is strongly recommended. Preregistration templates for these analyses can be accessed on the [OSF](osf.io/x4gzt). 
-
-For more information on how to utilize or contribute to the database, please refer to the corresponding pages.
-
-```{r}
-#| results: asis
-cat('<div style="display:flex; flex-wrap:wrap; justify-content:center; margin:1.5rem 0;">')
+cat('<div style="display:flex; flex-wrap:wrap; justify-content:space-around; gap:1rem; width:100%; margin:1.5rem 0;">')
 cat(
   stat_block(fmt(stats$n_studies), "studies"),
   stat_block(fmt(stats$n_participants), "subjects"),
@@ -58,6 +44,17 @@ cat('</div>')
 
 ![](overview.png){width="100%" fig-alt="Overview of the studies in the database: countries, procedures, incentivization, and distributions of response times and choices."}
 
+
+### Welcome to our ITC Database!
+The ITC Database serves as a centralized repository for data pertaining to choices and response times derived from intertemporal choice studies, implementing a standardized formatting approach.
+
+The ITC Database is distributed under the CC-BY-SA (Creative Commons Attribution-ShareAlike 4.0 International) license. Therefore, when utilizing any data from the database, it is essential to cite the release  (DOI: `r concept_doi`). This DOI always points to the latest version. Each version also has its own DOI, listed on the [Zenodo record](https://doi.org/`r concept_doi`). Please also cite the paper that describes the database:  
+
+- Pongratz, H., & Schoemann, M. (2026). A large-scale dataset of choice and response-time data in intertemporal choice. *Scientific Data*, 13(1), 323.
+
+Additionally, it is advisable to reference the specific publications from which the data originated, which can be found in the README files. Preregistration of future secondary analyses is strongly recommended. Preregistration templates for these analyses can be accessed on the [OSF](osf.io/x4gzt). 
+
+For more information on how to utilize or contribute to the database, please refer to the corresponding pages.
 
 
 ```{r}
@@ -72,4 +69,12 @@ cat(sprintf(
 ))
 ```
 
+
+```{r}
+#| results: asis
+cat(sprintf(
+  '<p>Version %s &middot; updated %s</p>',
+  version, format(Sys.Date(), "%d %B %Y")
+))
+```
 

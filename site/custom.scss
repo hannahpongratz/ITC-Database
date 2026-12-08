@@ -1,0 +1,49 @@
+/*-- scss:defaults --*/
+$bayblue:   #00496f;
+$white:   #ffffff;
+
+// Page text & background
+$body-bg:        #ffffff;
+$body-color:     #000000;
+$headings-color: #000000;
+$link-color:     $bayblue;
+
+// Primary color (styles buttons, active badges, and accents)
+$primary:        $bayblue;
+
+// Sidebar (left navigation)
+$sidebar-bg:     $bayblue;
+$sidebar-fg:     #ffffff;
+$sidebar-hl:     $white;
+
+// Top navbar (if your site uses one)
+$navbar-bg:      $bayblue;
+$navbar-fg:      #ffffff;
+$navbar-hl:      $white;
+
+$code-color:$bayblue;
+
+/*-- scss:rules --*/
+// Ensure all primary and default buttons have white text and a clear hover state
+.btn-primary {
+  background-color: $bayblue;
+  border-color: $bayblue;
+  color: #ffffff;
+
+  &:hover, &:focus {
+    background-color: $white;
+    border-color: $white;
+    color: #ffffff;
+  }
+}
+
+// Keep sidebar section headers and links crisp white
+.sidebar-navigation a,
+.sidebar-title {
+  color: #ffffff !important;
+}
+
+.sidebar-navigation a.active,
+.sidebar-navigation a:hover {
+  color: $white !important;
+}
