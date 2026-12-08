@@ -7,7 +7,7 @@ library(ggplot2)
 library(countrycode)
 library(ggpubr)
 library(cowplot)
-library(PNWColors)
+
 
 fam <- if (Sys.info()[["sysname"]] == "Windows") "Calibri" else "Carlito"
 
@@ -124,14 +124,14 @@ worldmap <- ggplot() +
     expand = FALSE
   )
 
-# PNWColors "Bay" palettes
-proc_colors <- as.character(PNWColors::pnw_palette("Bay", 13, type = "continuous"))[seq(2,12,2)]
+
+proc_colors <-c("#055D7F", "#0F85A0", "#A3BB64", "#EDBD2E", "#ED8B00", "#E25917")  
 names(proc_colors) <- levels(all_data$procedure)
 
-inc_colors <- as.character(PNWColors::pnw_palette("Bay", 6, type = "continuous"))[c(2, 3, 5)]
+inc_colors <- c("#0C7996", "#94B669", "#E97C07")
 names(inc_colors) <- levels(all_data$incentivization)
 
-binary_colors <- as.character(PNWColors::pnw_palette("Bay", 4, type = "continuous"))[c(2, 3)]
+binary_colors <- c( "#59A082", "#EDA417")
 
 proc_pie <- all_data |>
   dplyr::distinct(paper, procedure) |>
